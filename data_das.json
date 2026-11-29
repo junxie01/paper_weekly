@@ -1,7 +1,85 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 14:01",
+  "last_update": "2026-11-22 至 2026-11-29 15:48",
   "topic_name": "分布式光纤传感",
+  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "source_status": {
+    "crossref": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 10
+    },
+    "arxiv": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 5
+    }
+  },
   "papers": [
+    {
+      "id": "2611.34731v1",
+      "title": "Is Gravitational-Wave Waveform Systematics a Bottleneck for Formation Channel Inferences using Effective-Spin and Mass-Ratio?",
+      "url": "http://arxiv.org/abs/2611.34731v1",
+      "first_author": "Upasana Das",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Gravitational-wave measurements of the effective spin $χ_\\text{eff}$ and mass ratio $q$ help distinguish binary black hole formation channels, motivating a search for structure in the $χ_\\text{eff} - q$ plane. However, both these quantities are known to be strongly correlated in GW parameter estimation since both enter the leading-order spin-orbit term together, and thus, the detectors cannot easily tell them apart. In this work, we harness the susceptibility of such measurements to waveform systematics by using injection-recovery studies with NRSur7dq4 as the true signal and SEOBNRv5PHM and IMRPhenomTPHM for parameter inferences. Our study shows that, though there can be some parameter space in the $χ_\\text{eff} - q$ plane, primarily in the unequal-mass regime, there can be some impacts from waveform systematics; overall, at a population level, the waveform systematics for the current detectors at their design sensitivity are not a bottleneck in recovering the underlying true population properties. We find that astrophysical properties such as $χ_\\text{eff} - q$ correlations, which are signatures of different formation channels, are unlikely to be spuriously induced by waveform systematics, and inferences about formation channels based on such correlations are likely robust to waveform systematics at present, though some events that are in the parameter space of large impact can show some outlier behaviour. We find that some of the GW events such as GW190403$\\_$051519 and GW240527$\\_$230910 are in the vicinity of the $χ_\\text{eff} - q$ parameter space, where large waveform systematics can arise, and these events are more susceptible to waveform systematics than others in GWTC-5. This study will play a vital role in precision astrophysical population inference from GW data in the future and in assessing the possibility of waveform systematics.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "2611.34660v1",
+      "title": "Entire function related to shift and difference operator",
+      "url": "http://arxiv.org/abs/2611.34660v1",
+      "first_author": "Sujoy Majumder",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "In this paper, we investigate the uniqueness problems of entire functions involving difference operators. First, we examine the case where $f-a$, $Δ_c^n f-b$, and $Δ_c^{n+2}f-b$ share $0$ CM (counting multiplicities), where $a$ and $b$ are two entire small functions of $f$ such that $Δ_c^m a \\equiv 0$ ($1 \\le m \\le n$), and $b$ is $c$-periodic. As a consequence, we establish two main results, one of which resolves a conjecture posed by Farissi et al. \\cite{FLBA1}. Second, we obtain a uniqueness theorem for an entire function $f(z)$ when $f(z)$, $f(z+c)$, and $Δ_c f(z)$ share a single value, thereby improving and generalizing the corresponding result of Farissi et al. \\cite{FLA1} by removing the growth restriction on the order of $f$. Third, we establish uniqueness results for $f(z)$ when $f(z)$ and $Δ_c^k f(z)$ share a value, which improve and generalize the findings of Chen et al. \\cite{CCL2} and Huang and Zhang \\cite{HZ1}. Finally, we provide several examples to demonstrate that our results are best possible in certain senses.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "2611.34654v1",
+      "title": "Connectedness Principle in the Complex Analytic Setting",
+      "url": "http://arxiv.org/abs/2611.34654v1",
+      "first_author": "Swapnajit Das",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "We show that if $(X,B)$ is a normal compact Kähler pair and $f:X\\to Z$ is a proper morphism with connected fibers to a normal compact Kähler variety $Z$ such that $(-K_X+B)$ is nef over $Z$, then $\\mathrm{Nklt}(X,B)\\cap f^{-1}(z)$ has at most two connected components for every $z\\in Z$. More generally, we prove the result for generalized pairs whose nef part is allowed to be transcendental. Moreover, we record that the same result holds for projective morphism between analytic varieties (possibly non-compact).",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "2611.34448v1",
+      "title": "Quantum dynamics of a charged particle on rotating curved surfaces and space curves in electromagnetic fields",
+      "url": "http://arxiv.org/abs/2611.34448v1",
+      "first_author": "Long Du",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "We develop a gauge-consistent framework for a charged particle confined to a rotating curved manifold in an electromagnetic field, starting from the covariant Klein--Gordon equation. The non-relativistic reduction casts the rotational effects as effective gauge potentials while preserving the $U(1)$ symmetry, so that rotation and the external field enter alike, the geometry entering separately as the da Costa potential. The obstruction to dimensional reduction is gauge--geometry entanglement: transverse magnetic fields on a two-dimensional (2D) surface and structural torsion on a one-dimensional (1D) curve couple the tangential dynamics to the transverse degrees of freedom. We remove this entanglement by three mechanisms---a generalized transverse Poincaré gauge, the rotation-minimizing Bishop frame, and the parity of the transverse ground state, the last of which annihilates the residual first-order magnetic coupling for a single inversion-symmetric well. On a torus, an axial field generates a joint Sagnac--Aharonov--Bohm residual of tunable sign without spoiling the poloidal--azimuthal separability, whereas an in-plane field couples only through the out-of-plane extent of the structure: it breaks the axial symmetry there but leaves a planar curve unaffected to first order. The same torus shows the axial field tuning the curvature-induced localization, and a corrugated quantum ring converts periodic geometric and flux modulations into an artificial superlattice whose in-plane-field immunity follows from planarity and parity, not from the smallness of the field. Non-inertial quantum dynamics on surfaces and curves of arbitrary shape is thus reduced, within the thin-layer regime, to two ingredients: an effective gauge potential and a geometric potential.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "2611.34310v1",
+      "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+      "url": "http://arxiv.org/abs/2611.34310v1",
+      "first_author": "Kanhaiya Lal Chaurasiya",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "The inverse problem of identifying spatially varying material properties of heterogeneous solids using experimentally available displacement fields and boundary reaction forces alone remains challenging. Being able to characterize heterogeneous and graded solids would be advantageous in the design and manufacturing of functionally graded materials and composites. Additionally, an efficient technique for identifying heterogeneous material properties from in vivo measurements would be useful in biomedical contexts to characterize heterogeneous biological tissues. Although several techniques developed over the past two decades have addressed inverse identification for homogeneous materials, including linear elastic, hyperelastic, viscoelastic, and elastoplastic solids, comparatively fewer studies have considered heterogeneous and graded materials. Furthermore, several recent approaches to characterizing heterogeneous and graded materials employ parameter-heavy, deep learning-based frameworks trained to enforce force equilibrium at specified collocation points within the material. In this work, we propose an interpretable and time-efficient framework that predicts the three-dimensional relative spatial variation of a constitutive parameter field for multiple parameters of a heterogeneous hyperelastic material, using only displacement-field data. In this work, we validate our framework on 3D synthetic and 2D experimental benchmarks involving heterogeneous, graded, and anisotropic hyperelastic materials. By leveraging the linear nature of the inverse problem for hyperelastic materials and directly optimizing for the constitutive parameters at the finite-element level, we achieve acceptable prediction accuracy with significantly lower computational time compared to recently reported deep-learning-based frameworks.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
     {
       "id": "10.1126/science.aei0507",
       "title": "Millisecond-scale imaging of fragmented earthquake rupture by near-source fiber-optic sensing",
@@ -9,7 +87,9 @@
       "first_author": "Sangwoo Han",
       "corr_author": "Jonathan Ajo-Franklin",
       "affiliation": "Center for Deep-Surface Coupling of Earth, Seoul, Republic of Korea.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Small earthquakes [i.e., those of magnitude ( M ) &lt;3] are commonly modeled as simple circular ruptures, leaving the fine-scale spatial attributes of rupture dynamics unresolved. We used near-source distributed acoustic sensing to image the millisecond-scale rupture of an M 2 earthquake within a swarm sequence in California’s Brawley Seismic Zone. Inverting fiber-derived apparent source time functions revealed two distinct rupture episodes separated by 42 milliseconds, reflecting rupture arrest followed by dynamic renucleation. Analysis of a 3-hour sequence showed adjacent, largely nonoverlapping fault patches activated in succession, forming complementary slip partitioning. These fragmented failure patterns within the M 2 rupture and its sequence limited rupture growth, consistent with the absence of a dominant mainshock. Microearthquakes, which are now accessible by fiber-optic sensing, provide direct constraints on fault mechanics across scales bridging laboratory experiments and large earthquakes.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science",
       "published": "2026"
     },
@@ -20,7 +100,9 @@
       "first_author": "Nicolas Luca Celli",
       "corr_author": "Liam Kennedy",
       "affiliation": "1Geophysics Section, Dublin Institute for Advanced Studies, Dublin, Ireland",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "With millions of kilometers of optical fiber cables worldwide, fiber sensing technology has the potential to turn telecommunication infrastructure into the largest global network of geosensors. Most studies sensing telecom infrastructure, however, focus on short (&amp;lt;50 km) cables, due to instrumentation range limitations, the presence of line amplifiers, and, importantly, difficulty in accessing commercially valuable fibers. This has so far hampered the use of fiber sensing to study low-frequency signals, key for large earthquakes and tsunami monitoring, and deep Earth imaging, which require large interchannel distances to reach the target depths and spatial stacking to improve the signal-to-noise ratio beneath 1 Hz. Here, we demonstrate, for the first time, geophysical sensing on long, onshore, and traffic-carrying telecom fibers. Using 114 km of commercial roadside fibers in Ireland, we detected five out of six teleseisms over 12 days, including the devastating 28 March 2025 Mw 7.7 Myanmar event, extracted interchannel cross-correlations of oceanic microseisms, sensed vehicular traffic, and detected broadband seismic signal caused by localized rainfall. Our results establish the feasibility of shared-use sensing on terrestrial fibers actively used for communication, showcasing their performance as potential global teleseismic sensors, and paving the way for large-scale live telecom infrastructure to be leveraged as a platform for continuous, global, geophysical and environmental sensing, and early warning.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"
     },
@@ -31,7 +113,9 @@
       "first_author": "Sébastien Kuchly",
       "corr_author": "Antonin Eddi",
       "affiliation": "1PMMH Laboratory, ESPCI, CNRS, PSL University, Sorbonne Université, Université Paris Cité, Paris, France",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Sea ice mechanical properties govern dynamical processes spanning scales from meters to several hundred kilometers. The rapid changes affecting polar sea ice require a better understanding and modeling of these processes and accurate measurements of properties including ice thickness, density, Young’s modulus, and Poisson’s ratio. These properties can be measured by tracking elastic wave propagation within the ice. Recent technological advances have enabled the use of fiber-optic cables as cost-effective, dense seismic arrays. Connected to an interrogator unit and mechanically coupled to the ice cover, these cables monitor strain field propagation using distributed acoustic sensing (DAS). Here, we describe the use of a 600 m long fiber deployed across three different morphological sea ice conditions in the coastal ice of the St. Lawrence Estuary, Canada. During one-hour recordings, we measured multimodal seismic signals generated by active sources and hydroelastic waves. We computed dispersion curves of active signals and used a continuous wavelet transform to track hydroelastic wave characteristics across the different ice areas with a spatial resolution of 30 m. The dispersion curves were successfully inverted to measure the spatial evolution of ice thickness, Young’s modulus, and flexural rigidity. We obtained ice thicknesses from 25 to 68 cm and Young’s modulus values between 4.5 and 5.7 GPa, in good agreement with collocated geophone arrays and drill hole measurements. Therefore, DAS systems appear effective for evaluating heterogeneous sea ice mechanical properties and tracking the history of sea ice formation and dynamics.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"
     },
@@ -42,7 +126,9 @@
       "first_author": "Md Farhad Hassan",
       "corr_author": "Yasser Khan",
       "affiliation": "Ming Hsieh Department of Electrical and Computer Engineering, University of Southern California, Los Angeles, CA 90089, USA.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Electrodermal activity (EDA), a primary stress-sensing signal in today’s wearables, requires skin-electrode contact that drifts and degrades over time, limiting long-term use. Here, we present an artificial intelligence (AI)–powered ring for all-optical sensing of dermal activity (ODA), using light rather than electrodes to track sweat gland activation, thereby enhancing durability and comfort. An optimized dual-wavelength design (960 and 1250 nanometers) captures perspiration dynamics while concurrently recording photoplethysmography. The ODA ring integrates temperature and motion sensors for multimodal monitoring with on-device inference. In correlation studies, ODA and EDA signals showed 86% agreement. In classification tasks, the ODA ring achieved 92.3% binary accuracy versus 77.95% for EDA. In multiclass tasks, ODA outperforms EDA by 100 to 74.58% (short term) and 89.72 to 43.20% (long term). On-device one-dimensional convolutional neural network inference enabled 87.53% autonomous accuracy. This electrode-free modality establishes a scalable, all-optical platform for rings, watches, and patches for accurate, robust, and long-term stress monitoring.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     },
@@ -53,7 +139,9 @@
       "first_author": "Zhenghong Song",
       "corr_author": "Sidao Ni",
       "affiliation": "State Key Laboratory of Precision Geodesy Innovation Academy for Precision Measurement Science and Technology Chinese Academy of Sciences  Wuhan China",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Blind fault mapping requires dense observations over large areas, and distributed acoustic sensing (DAS) provides a viable solution using dark fibers. Seismic attenuation is sensitive to fault‐related structure but relies on reliable amplitude measurements. In DAS data, amplitudes are distorted by non‐attenuation effects, including non‐uniform coupling and small‐scale heterogeneity, limiting their direct use for attenuation imaging. Here, we propose an attenuation imaging method based on ambient noise cross‐correlation functions, in which double virtual shot gathers are used to separate attenuation‐related and non‐attenuation‐related amplitude contributions. Using 6 hr of noise data, we obtain an attenuation coefficient profile along a 7.2‐km DAS array with sub‐kilometer resolution. The image reveals three strong‐attenuation zones, two of which are likely associated with fault‐related structures characterized by strong scattered waves, while the third is more likely associated with a low‐velocity structure. These results highlight the potential of DAS‐based ambient‐noise attenuation imaging for large‐scale, high‐resolution fault exploration.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -64,7 +152,9 @@
       "first_author": "Clara Vernet",
       "corr_author": "Marie Baillet",
       "affiliation": "Université Côte d’Azur Observatoire de la Côte d’Azur CNRS IRD Géoazur  Valbonne France",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "In subduction zones, shallow crustal faults accommodate part of the tectonic deformation and modulate the distribution of marine sediments. The interplay between active faults and sedimentary basins influences seismic hazards and submarine landslides, making imaging these structures essential to constrain their geometry, physical properties, and contributions to regional geodynamic processes. Distributed acoustic sensing (DAS) offers an opportunity to passively image offshore sediments at high spatial resolution by converting submarine telecom cables into dense seismic arrays. DAS enables ambient seismic noise tomography with a hundred‐meter resolution, revealing detailed velocity structures with strong impedance contrasts and localizing diffracting structures, such as faults and basin edges. In this study, we combine different imaging techniques that rely on both ambient noise and earthquake records from over 2 years of continuous DAS data to investigate marine sediment structures offshore central Chile. We first analyze the scattered wavefields in earthquake recordings to locate structures of strong impedance contrast along the cable at sub‐kilometer scales. We then apply autocorrelation and cross‐correlation of ambient noise to associate those features with faults and basin edges that both produce scattering patterns. Finally, we analyze high‐resolution power spectral density to investigate the relationship between high‐frequency resonances, shallow sedimentary deposits, local attenuation, and basin‐edge effects, and we validate our interpretations using numerical simulations. Together, these methods reveal sedimentary accumulations within basins and fault‐related structures, consistent with regional geological constraints, demonstrating the ability of DAS to resolve fine‐scale structures and its potential for studying offshore faults, sediment dynamics, and site effects.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Journal of Geophysical Research: Solid Earth",
       "published": "2026"
     },
@@ -75,7 +165,9 @@
       "first_author": "Michael G. Baker",
       "corr_author": "Jennifer M. Frederick",
       "affiliation": "1Sandia National Laboratories, Albuquerque, New Mexico, U.S.A.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Seismic methods for estimating sea ice thickness traditionally rely on surface-sited instrumentation and, consequentially, are limited in duration and spatial extent by the inherent logistical challenges of polar field deployments. We present a novel method for measuring sea ice thickness from the seafloor, utilizing distributed acoustic sensing (DAS) on a trenched seafloor telecommunications cable in the Beaufort Sea, Alaska. We apply a frequency–slowness transformation to DAS observations of flexural-gravity (FG) waves to extract phase velocity dispersion curves, which we then invert to estimate sea ice thickness using a simple grid search across ice thickness and rigidity space. We show that this method yields equivalent results for broadband FG waves generated by windstorms, hovercraft traffic, and thermal fracturing. DAS-derived estimates obtained throughout January to March 2023 are consistent with sea ice thicknesses measured at collocated ice boreholes, and with estimates from an air temperature cumulative freezing-day model. This novel method enables continuous, high resolution, multiyear seismic monitoring of sea ice thickness without the risk or burden of annual surface deployments.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"
     },
@@ -86,7 +178,9 @@
       "first_author": "Junwei Ma",
       "corr_author": "Lipeng He",
       "affiliation": "1Department of Ocean Science and Engineering, Southern University of Science and Technology, Shenzhen, China",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Distributed acoustic sensing (DAS) provides unprecedentedly dense wavefield observations for high-resolution near-surface structural imaging, yet its application often relies on specific active sources or ideal noise conditions. To address this limitation, this study proposes a workflow that leverages localized seismic signals, with human footsteps used as a representative source type. Our approach integrates an object detection algorithm to automatically identify and extract footstep signals from continuous DAS recordings. We then construct datasets from numerous events, extract and stack the dispersion spectra of subarrays using multichannel analysis of surface waves, and obtain fundamental-mode surface-wave dispersion curves. Finally, the near-surface velocity structure underneath the study area is obtained. The imaging results reveal distinct velocity variations along different cable segments that are broadly consistent with outcropped geological conditions, supporting the feasibility of the workflow. This approach provides a cost-effective and environmentally adaptive imaging solution that operates without relying on conventional sources. Although demonstrated using footstep signals, the workflow may be adapted to other suitable localized anthropogenic or controlled sources, potentially expanding DAS applicability in complex settings.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"
     },
@@ -97,7 +191,9 @@
       "first_author": "Zhizhi Wu",
       "corr_author": "Zijian Zheng",
       "affiliation": "Department of Chemistry, Faculty of Science, The Hong Kong Polytechnic University, Hong Kong SAR, China.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Accurate and real-time monitoring of blood electrolyte composition, particularly sodium (Na + ) and potassium (K + ), is crucial for guiding intraoperative and postoperative decisions, as these ions regulate critical bodily functions such as cardiac rhythm and fluid balance. Current blood analysis relies on ex vivo blood sampling, which introduces substantial time delays and can be susceptible to inaccuracies caused by temperature fluctuations. To address these challenges, we report here a multiplexed and implantable fiber sensor (MIFS) capable of monitoring Na + and K + ions in real time directly in the bloodstream. MIFS integrates three parallel liquid metal channels with a multilayer surface-electrode architecture, which synergistically enhances sensitivity, minimizes sensing drift, ensures mechanical flexibility, and offers outstanding biocompatibility for vascular implantation. In vivo testing in rabbit models and validation in human blood samples demonstrate MIFS’s superior sensing accuracy, real-time, and stable sensing in agreement with conventional ex vivo measurements. This work paves the way for real-time blood monitoring in clinical practice.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     },
@@ -108,7 +204,9 @@
       "first_author": "Eduardo Valero Cano",
       "corr_author": "Gregor Hillers",
       "affiliation": "1Institute of Seismology, University of Helsinki, Helsinki, Finland",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Characterizing the physical properties of frozen lakes, such as ice thickness and water depth, is essential for diverse applications, including ice safety assessment and climate change monitoring. Typically, these properties are measured through labor-intensive field surveys, limiting their spatial and temporal coverage. Alternatively, frozen lake environments can be investigated using seismology. Seismic waves propagating on floating ice travel at velocities that depend on physical properties of the ice–water system, including the elastic properties and thickness of the ice and the water depth. Because seismic waves are frequently generated and can propagate through entire lake systems, they have greater spatiotemporal coverage than field measurements. In this study, we investigate the use of wind-generated flexural waves recorded by a distributed acoustic sensing (DAS) system to infer ice thickness and water depth along a 1000 m fiber-optic cable installed on Lake Pääjärvi, southern Finland. We detect flexural waves in the 0.01–0.5 Hz frequency band, measure their phase-velocity dispersion curves, estimate ice thickness and water depth along four cable intervals, and compare the estimates with field measurements and the lake bathymetry. The ice-thickness estimates are comparable to field measurements, with differences ranging from 2% to 34%, whereas the water-depth estimates underestimate bathymetry values by 22%–60% while resolving the increasing water-depth trend along the cable. We find that water-depth estimates tend to become less robust as the water depth increases because the measured dispersion curves lack sufficiently low wavenumbers to resolve the water column. We illustrate that flexural waves can refract toward the shore as they approach shallow water. This effect must be considered when estimating true phase velocities from apparent velocities measured along the cable to avoid bias in the estimated ice thickness and water depth. Our results demonstrate the potential of DAS to leverage ambient signals for monitoring frozen lakes.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"
     }

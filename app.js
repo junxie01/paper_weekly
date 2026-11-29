@@ -44,6 +44,7 @@ function switchTopic(topic) {
 
 async function loadPapers(topic) {
     showLoading();
+    renderSourceStatus();
     const fileName = topicFiles[topic];
 
     try {
@@ -52,7 +53,9 @@ async function loadPapers(topic) {
             throw new Error('无法加载该专题的数据文件');
         }
         const data = await response.json();
+        if (topic !== currentTopic) return;
         papers = data.papers;
+        renderSourceStatus(data.source_status);
 
         // 更新最后更新时间
         document.getElementById('last-update').textContent = data.last_update || '未知';
@@ -78,6 +81,7 @@ async function loadPapers(topic) {
 
         renderPapersList();
     } catch (error) {
+        if (topic !== currentTopic) return;
         console.error('加载论文失败:', error);
         const container = document.getElementById('papers-list');
         container.innerHTML = `
@@ -87,8 +91,32 @@ async function loadPapers(topic) {
             </div>
         `;
     } finally {
-        hideLoading();
+        if (topic === currentTopic) hideLoading();
     }
+}
+
+function renderSourceStatus(status = {}) {
+    const line = document.getElementById('source-update-status');
+    if (!line) return;
+    const messages = Object.entries({ crossref: 'Crossref', arxiv: 'arXiv' }).flatMap(([key, label]) => {
+        const info = status[key];
+        if (info?.state === 'stale') return [`${label} 未刷新，显示上次数据`];
+        if (info?.state === 'unavailable') return [`${label} 抓取失败，暂无可沿用数据`];
+        return [];
+    });
+    line.hidden = !messages.length;
+    line.textContent = messages.join('；');
+}
+
+function paperAbstract(paper) {
+    const placeholder = ['翻译失败', '无摘要详情', '点击链接查看原文。'];
+    if (paper.abs_zh && !placeholder.includes(paper.abs_zh)) {
+        return { title: '摘要翻译', text: paper.abs_zh, original: false };
+    }
+    if (paper.abs_original) {
+        return { title: '摘要原文', text: paper.abs_original, original: true };
+    }
+    return { title: '摘要', text: '暂无摘要，请查看原文链接。', original: false };
 }
 
 function renderPapersList() {
@@ -97,33 +125,33 @@ function renderPapersList() {
     if (!papers || papers.length === 0) {
         const emptyMsg = currentTopic === 'citations'
             ? `<div class="empty-state"><h2>暂无引用数据</h2><p>如果这是首次初始化，请先运行一次完整引用扫描；之后每周更新会保留历史引用并标记新增引用。</p></div>`
-            : `<div class="empty-state"><h2>📚 暂无论文</h2><p>目前没有找到相关的论文。</p></div>`;
+            : `<div class="empty-state"><h2>📚 暂无论文</h2><p>如有来源抓取失败，请查看上方更新状态。</p></div>`;
         container.innerHTML = emptyMsg;
         return;
     }
     
-    container.innerHTML = papers.map(paper => `
-        <div class="paper-card" onclick="loadPaperDetail('${paper.id}')">
-            <span class="source-tag ${paper.source.toLowerCase()}">${paper.source}</span>
+    container.innerHTML = papers.map((paper, index) => {
+        const abstract = paperAbstract(paper);
+        return `
+        <div class="paper-card" data-paper-index="${index}">
+            <span class="source-tag ${String(paper.source).toLowerCase().replace(/[^a-z0-9-]/g, '')}">${escapeHtml(paper.source)}</span>
             <h3>${escapeHtml(paper.title)}</h3>
             <div class="paper-meta">
                 <span>👤 <b>${escapeHtml(paper.first_author)}</b> (${escapeHtml(paper.affiliation)})</span>
             </div>
-            <div class="paper-abstract-preview">${escapeHtml(paper.abs_zh ? paper.abs_zh.substring(0, 150) : "无摘要预览")}...</div>
+            <div class="paper-abstract-preview">${abstract.original ? '原文：' : ''}${escapeHtml(abstract.text.slice(0, 150))}${abstract.text.length > 150 ? '…' : ''}</div>
             <div class="view-detail-btn">查看详细信息 &rarr;</div>
         </div>
-    `).join('');
-}
-
-function loadPaperDetail(paperId) {
-    const paper = papers.find(p => p.id === paperId);
-    if (paper) {
-        showModal(paper);
-    }
+        `;
+    }).join('');
+    container.querySelectorAll('[data-paper-index]').forEach(card => {
+        card.addEventListener('click', () => showModal(papers[Number(card.dataset.paperIndex)]));
+    });
 }
 
 function showModal(paper) {
     document.getElementById('modal-title').textContent = paper.title;
+    const abstract = paperAbstract(paper);
     const modalBody = document.getElementById('modal-body');
     
     modalBody.innerHTML = `
@@ -137,8 +165,8 @@ function showModal(paper) {
         </div>
 
         <div class="analysis-section">
-            <h3>📖 摘要翻译</h3>
-            <div class="abs-content">${escapeHtml(paper.abs_zh || "暂无翻译内容")}</div>
+            <h3>📖 ${abstract.title}</h3>
+            <div class="abs-content">${escapeHtml(abstract.text)}</div>
         </div>
 
         ${paper.cited_paper ? `

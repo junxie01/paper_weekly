@@ -1,6 +1,19 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 14:01",
+  "last_update": "2026-11-22 至 2026-11-29 15:48",
   "topic_name": "面波研究",
+  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "source_status": {
+    "crossref": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 10
+    },
+    "arxiv": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 5
+    }
+  },
   "papers": [
     {
       "id": "2611.34058v1",
@@ -9,7 +22,9 @@
       "first_author": "Akshay Patil",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "We present a Cartesian staggered-grid large-eddy simulation framework for modelling coastal ocean waves using the Dopamine solver. The framework combines a geometric volume-of-fluid method for simulating free-surface wave evolution with one-way-coupled Lagrangian point-particle tracking for heavy and buoyant particles. A ghost-cell immersed-boundary method represents stationary solid boundaries, including the seabed and coastal obstacles, and their interaction with free-surface waves. The framework includes the Vreman and anisotropic minimum-dissipation (AMD) sub-grid-scale models for simulating near-wall turbulence. Comparisons with analytical solutions and established experimental and numerical benchmarks illustrate the framework's ability to reproduce wave dynamics and particle motion. The results provide promising insights into the framework's capabilities for coastal ocean modelling applications focused on investigating small-scale turbulent physics using a low-numerical-dissipation approach. The solver runs on multi-CPU architectures, with two-fluid strong- and weak-scaling efficiencies at 512 ranks relative to 64 ranks of up to 77% and 73%, respectively, and a single-GPGPU build has been verified against the CPU solver.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-11-25"
     },
@@ -20,7 +35,9 @@
       "first_author": "Delia Ionescu-Kruse",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "We study a coupled system of differential equations, which models the dynamics of fluid with a free surface and a point vortex in the body of the fluid. For long surface waves of small amplitude, the effects of the interaction between the waves and the point vortex are modeled within the framework of the Boussinesq regime. It turns out that the solitary waves on the surface are not destroyed by the interaction with the vortex, and, as a matter of fact, the solitary waves remain practically unaffected for a significant range of the vortex strength. As a result, a further simplification of the model is proposed, where the vortex motion under solitons propagating on the surface is determined from a system of decoupled ordinary differential equations.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-11-24"
     },
@@ -31,7 +48,9 @@
       "first_author": "Sayali N. Jadhav",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Oceanic wind-wave genesis via shear-induced linear instability and the propagation and breaking of finite-amplitude waves have traditionally been studied as decoupled problems. While experimental evidence indicates connection between the two regimes, a first principles demonstration that the latter can emerge from the former remains challenging. Here, we bridge this gap by investigating gravity-dominated surface waves arising from an inviscid, shear-driven Holmboe instability. The background state comprises a uniform air current and a constant-vorticity water drift layer of finite thickness overlying deep irrotational water. In the high-Bond-number and low-Froude-number regime, this configuration supports Holmboe-unstable modes beyond a critical Froude number. Two-phase simulations of the incompressible Navier-Stokes equations, initialised with the fastest-growing eigenmode, exhibit initial exponential growth in excellent agreement with linear theory. In the subsequent nonlinear stage preceding breaking, finite-amplitude propagating waveforms develop. Spatio-temporal spectral analysis reveals bound harmonics locked to the primary carrier wave, coexisting with residual free-wave components. This indicates that an infinitesimal, linearly unstable mode can evolve into a nonlinear propagating waveform of approximately permanent form under background shear. To characterise these waveforms theoretically, we formulate an exact nonlinear boundary-value problem for steady-state propagating waves including background shear. The resulting wave profiles show very good agreement with time-averaged profiles extracted from the transient simulations in the nonlinear stage. These findings extend the existing theory and complement the wind-wave observations, demonstrating that sheared Stokes-like waves, can naturally emerge during the nonlinear evolution of a wind-drift-induced linear instability.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-11-23"
     },
@@ -42,7 +61,9 @@
       "first_author": "Yuan Xu",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Surface acoustic waves (SAWs) are widely used to probe near-surface material properties and microstructure, but their potential to drive permanent structural modification remains largely unexplored. Large-scale molecular dynamics simulations reveal the mechanisms of defect generation and evolution induced by nonlinear Rayleigh waves in Pt. Strong crystallographic dependence of the nonlinear evolution is observed. SAWs on Pt(111) undergo rapid nonlinear sharpening and shock formation, with localized elastic energy and increasing near-surface stresses, whereas much weaker sharpening on Pt(001) allows dissipation to compete effectively with shock formation. For sufficiently strong SAWs on Pt(111), Shockley partial dislocations are emitted from the surface when the resolved shear stress approaches the theoretical shear strength. The highly localized and rapidly changing stress field at the shock front activates multiple slip systems and promotes crossslip and reactions between Shockley partials, producing complex dislocation structures with sessile stair-rod segments. Subsequent SAW interactions activate dislocation sources on slip systems where the stress is insufficient for homogeneous nucleation, leading, in one case, to sequential emission of Shockley partials and formation of a subsurface twinned domain. Repeated SAW passages progressively reduce dislocation density, demonstrating SAW-driven nonthermal annealing. Dislocation interactions with the free surface generate atomic-scale steps, terraces, and other under-coordinated configurations, providing a microscopic pathway for permanent surface modification that may contribute to the acoustically enhanced catalytic activity observed on Pt surfaces. These results establish nonlinear SAWs as drivers of nonthermal defect generation, restructuring, and annealing, opening opportunities for acoustic processing of near-surface microstructure.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-11-23"
     },
@@ -53,7 +74,9 @@
       "first_author": "Adam Joseph Hall",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Large-eddy simulations with high near-surface grid resolution are used to investigate the diurnal modulation of the ocean surface boundary layer (OSBL) at various latitudes for Coriolis frequencies corresponding to 15-70$^\\circ$N. The OSBL, which is driven here by a low wind, surface waves and a diurnally varying heat flux, exhibits a diurnal warm layer (DWL) during daytime and a convective mixing layer at night. The DWL exhibits enhanced shear leading to daytime turbulence that is found in this study to exist in a state of marginal instability (MI) over a wide range of latitudes and convective heat fluxes. The MI is characterized by an intricate balance between the momentum input by wind, stable stratification owing to solar radiation and turbulent mixing in the DWL, such that the gradient Richardson number is maintained around the critical value of 0.25 from morning to late afternoon. The enhanced shear and stratification sustained by MI leads to a substantial deviation from Monin-Obukhov Similarity Theory. Turbulent mixing induced by MI is shown to be similar to isolated local Kelvin-Helmholtz shear instability events and to share a similar range of flux coefficients and flux Richardson numbers. The impacts of increasing rotation and nightly convection on OSBL variability at the inertial and diurnal timescales are quantified through a turbulent kinetic energy analysis. The interaction between inertial oscillations and diurnal shear is an important feature of the DWL at mid and high latitudes.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-11-20"
     },
@@ -64,7 +87,9 @@
       "first_author": "Chance B. Ronemus",
       "corr_author": "Lucas Lothari",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -75,7 +100,9 @@
       "first_author": "Nadia Paneva",
       "corr_author": "Max W. Schmidt",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -86,7 +113,9 @@
       "first_author": "Marie Baïsset",
       "corr_author": "Alexandre Schubnel",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -97,7 +126,9 @@
       "first_author": "Jin-Gen Dai",
       "corr_author": "Cheng-Shan Wang",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -108,7 +139,9 @@
       "first_author": "B. Raimbault",
       "corr_author": "C. Emmanuel",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -119,7 +152,9 @@
       "first_author": "Jen‐Ping Peng",
       "corr_author": "Ananda Pascual",
       "affiliation": "Mediterranean Institute for Advanced Studies (IMEDEA, UIB‐CSIC)  Esporles Spain",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Small mesoscale intrathermocline eddies (ITEs), spanning a few tens of kilometers, pose a key challenge for data‐assimilative ocean modeling due to their small spatial scale, weak surface expression, and subsurface velocity and hydrographic anomalies. Here, we evaluate the impact of assimilating daily wide‐swath SWOT altimetry observations, alongside glider and CTD profiles, to reconstruct a small mesoscale ITE in an operational regional ocean modeling system for the western Mediterranean Sea. Independent validation shows that, relative to the reference simulation, SWOT assimilation reduces sea surface height and hydrographic errors by 22% and 32%, respectively, but reconstructs a surface‐intensified eddy. Sea level corrections occur across all spatial scales, with the largest contribution at 20–50 km. Relative to SWOT assimilation alone, synergistic assimilation further reduces hydrographic and velocity errors by 23% and 20%, respectively, improving subsurface structure. These results demonstrate the value of combining wide‐swath altimetry and in situ observations for high‐resolution digital ocean forecasting.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -130,7 +165,9 @@
       "first_author": "Xin Fang",
       "corr_author": "Meiwen Chen",
       "affiliation": "State Key Laboratory of Opto‐Electronic Information Acquisition and Protection Technology Anhui University  Hefei China",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Resolving the deep crustal architecture of the Songliao Basin is critical for understanding the mechanisms of Mesozoic lithospheric thinning, yet traditional seismic methods often fail to resolve fine‐scale structures like the Moho due to sediment reverberations or limited coverage. To overcome these limitations, we introduce SeisDualNet, a novel dual‐input deep learning framework designed to extract weak body‐wave signals from surface‐wave‐dominated passive seismic noise. By employing a physics‐guided training strategy with Hybrid data sets, the model mitigates the scarcity of high‐quality labels and improves body‐wave classification performance on field data. Applying SeisDualNet to 14.9 days of passive data from the Songke‐2 well site successfully yielded a high‐resolution deep reflection profile extending to 16 s two‐way travel time. The fidelity of this imaging method is ultimately highlighted by its revelation of a distinct “Doublet Moho” structure—two coherent reflectors at 10.5 and 11.4 s two‐way travel time which are otherwise obscured in conventional brute‐force stacks. We interpret this feature as a 3‐km‐thick Crust‐Mantle Transition Zone that may be related to magmatic underplating associated with the Cretaceous extension driven by the Paleo‐Pacific Plate rollback. This result demonstrates that our deep learning‐enhanced workflow provides a reliable, cost‐effective pathway for uncovering complex lithospheric modifications.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Journal of Geophysical Research: Solid Earth",
       "published": "2026"
     },
@@ -141,7 +178,9 @@
       "first_author": "Feiyang Fang",
       "corr_author": "Jianjun Liu",
       "affiliation": "Key Laboratory of Lunar and Deep Space Exploration National Astronomical Observatories Chinese Academy of Sciences  Beijing China",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Based on Chang'e‐6 Lunar Mineralogical Spectrometer (LMS) multispectral data, this study achieves the first single‐digit‐meter‐scale mapping of lunar surface water contents. To address water content underestimation from sparse spectral sampling, we developed a principal component analysis (PCA) method that reconstructs hyperspectral‐resolution spectra from multispectral data. Leave‐one‐out validation gives a mean full‐spectrum R 2 of 0.9935 over 900–3,200 nm. Applied to 158 LMS multispectral measurement areas, the method reveals warm/dry regolith near the lander (proximal erosion zones) and cool/wet regolith outward (distal deposition zones), with a mean temperature difference of ∼25 K and a mean water‐content difference of ∼47 ppm between proximal erosion zones and distal deposition zones. Temperatures and water contents exhibit a strong negative correlation. Comparison of the Chang'e‐6 and Chang'e‐5 landing sites indicates that single‐digit‐meter‐scale topography critically influences water distribution, advancing lunar surface water investigations to higher spatiotemporal observations.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -152,7 +191,9 @@
       "first_author": "Qingju Wang",
       "corr_author": "Sheng Dai",
       "affiliation": "Department of Chemistry, Institute for Advanced Materials and Manufacturing, University of Tennessee, Knoxville, TN 37996, USA.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Dry reforming of methane (DRM) enables the co-valorization of CO 2 and CH 4 into syngas, yet the development of sintering- and coking-resistant catalysts that suppress CH 4 cracking while accelerating coke gasification without compromising reaction efficiency remains a major challenge. Here, we address this challenge by employing surface-passivated catalysts derived from high-entropy oxides (HEOs) for stable DRM operation. Alkaline earth metal cation (M 2+ )-doped HEOs were designed to function without pretreatment and exhibited resistance to sintering and coking. This robustness arises from the in situ exsolution of NiCuCo alloy nanoparticles encapsulated within a multifunctional BaCO 3 overlayer, enabled by HEO-stabilized Ba incorporation and Ba-mediated surface reconstruction during DRM. This adaptive architecture passivates deep CH 4 cracking, promotes CO 2 activation, accelerates coke gasification, and thereby sustains catalytic efficiency and durability. Comprehensive spectroscopic, microscopic, and diffraction analyses revealed the structural dynamics and mechanistic pathways governing catalyst evolution under DRM conditions.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     },
@@ -163,7 +204,9 @@
       "first_author": "Guangyu Gary Yang",
       "corr_author": "Dong Wang",
       "affiliation": "School of Marine Sciences, Sun Yat-Sen University, Zhuhai, China.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Simulating ocean surface waves is essential for understanding Earth’s climate and marine environments, but numerical wave models solving directional wave spectrum remain computationally prohibitive for climate applications. Data-driven deep learning approaches struggle to capture wave physics with high dimensionality, failing to generalize beyond their training domains. To bridge this divide, we present the neural spectral wave model (NeuralSWM), a hybrid physics-AI framework. By embedding a differentiable numerical solver to govern universal wave propagation alongside a neural network that learns complex energy source terms, NeuralSWM efficiently simulates full directional wave spectra. The model demonstrates true zero-shot transferability: Trained exclusively on wind-sea dominated semienclosed South China Sea, it can simulate wave dynamics across the swell-dominated Eastern Tropical Pacific and the high-wind, long-fetch regimes of the Southern Indian Ocean. Validated against satellite altimetry, NeuralSWM maintains high accuracy (∼96% of the performance) at a fraction of traditional computational costs, providing a scalable foundation for integrating explicit wave dynamics into global Earth system models.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     }

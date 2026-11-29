@@ -1,7 +1,46 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 14:01",
+  "last_update": "2026-11-22 至 2026-11-29 15:48",
   "topic_name": "人工智能",
+  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "source_status": {
+    "crossref": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 10
+    },
+    "arxiv": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 5
+    }
+  },
   "papers": [
+    {
+      "id": "2603.03079v1",
+      "title": "Probabilistic and Alarm-Based Evaluation of a b-Value-Driven Deep Learning Earthquake Forecast",
+      "url": "http://arxiv.org/abs/2603.03079v1",
+      "first_author": "Jonas Köhler",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "We evaluate the forecasting performance of a deep learning model, originally introduced as a pattern-extraction framework, that operates on the spatiotemporal evolution of seismic b-values in a short-term forecasting context. Model output is rescaled to account for training on balanced datasets and evaluated relative to a spatial base-rate model using the Brier Skill Score (BSS). Absolute skill values are small, but mean BSS values are consistently positive, including at locations where Mw geq 5 earthquakes occurred during the test period, indicating information content beyond historical seismicity alone. Alarm-based evaluation using Molchan diagrams shows elevated event capture rates at low alarm fractions (5.88 percent of events captured at 1 percent area under alarm), indicating discrimination exceeding random and purely spatial reference models under constrained alarm conditions. Comparison with ETAS-derived triggered probabilities further reveals a weak positive correlation, suggesting partial sensitivity of the model output to seismic regimes characterized by enhanced clustering and recent activity, while remaining distinct from classical aftershock-based descriptions. Together, these results indicate that spatiotemporal variations in b-values contain a persistent, though limited, signal relevant to probabilistic earthquake forecasting, yielding marginal but consistent improvements over baseline models across complementary evaluation frameworks.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-03-03"
+    },
+    {
+      "id": "2602.09792v1",
+      "title": "Variability in Performance of a Machine-Learning Seismicity Catalog: Central Italy, 2016-2017",
+      "url": "http://arxiv.org/abs/2602.09792v1",
+      "first_author": "Jaehong Chung",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Machine learning (ML) catalogs contain many more earthquakes than routine catalogs, but their performance in phase picking and earthquake detection has not been fully evaluated. We develop station-level detection probabilities using logistic regression and combine them across a seismic network to compute spatial magnitude-of-completeness fields. We apply this approach to two catalogs from the 2016-2017 Central Italy sequence that were constructed from the same seismic network, one routine and one ML based. At the station level, the ML picker increases detection sensitivity by identifying smaller magnitude events and detecting earthquakes at greater distances. Spatially, the magnitude-of-completeness decreases substantially, with median values shifting from 1.6 to 0.5 for P waves and from 1.7 to 0.5 for S waves. However, the ML catalog also shows greater variability in station-level performance than the routine catalog. These results demonstrate that ML-based improvements in detectability are widespread but spatially non-uniform, highlighting their benefits, their limitations, and the potential for further improvements.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-02-10"
+    },
     {
       "id": "10.1016/j.epsl.2026.120401",
       "title": "Diagnosing machine learning for continental heat flow prediction: Insights from synthetic experiments",
@@ -9,7 +48,9 @@
       "first_author": "Yijun Liu",
       "corr_author": "Yufei Xi",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -20,7 +61,9 @@
       "first_author": "Giuseppe Petrillo",
       "corr_author": "Luca Dal Zilio",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -31,7 +74,9 @@
       "first_author": "Zhenyu Wang",
       "corr_author": "Anthony B. Watts",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -42,7 +87,9 @@
       "first_author": "Xin Fang",
       "corr_author": "Meiwen Chen",
       "affiliation": "State Key Laboratory of Opto‐Electronic Information Acquisition and Protection Technology Anhui University  Hefei China",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Resolving the deep crustal architecture of the Songliao Basin is critical for understanding the mechanisms of Mesozoic lithospheric thinning, yet traditional seismic methods often fail to resolve fine‐scale structures like the Moho due to sediment reverberations or limited coverage. To overcome these limitations, we introduce SeisDualNet, a novel dual‐input deep learning framework designed to extract weak body‐wave signals from surface‐wave‐dominated passive seismic noise. By employing a physics‐guided training strategy with Hybrid data sets, the model mitigates the scarcity of high‐quality labels and improves body‐wave classification performance on field data. Applying SeisDualNet to 14.9 days of passive data from the Songke‐2 well site successfully yielded a high‐resolution deep reflection profile extending to 16 s two‐way travel time. The fidelity of this imaging method is ultimately highlighted by its revelation of a distinct “Doublet Moho” structure—two coherent reflectors at 10.5 and 11.4 s two‐way travel time which are otherwise obscured in conventional brute‐force stacks. We interpret this feature as a 3‐km‐thick Crust‐Mantle Transition Zone that may be related to magmatic underplating associated with the Cretaceous extension driven by the Paleo‐Pacific Plate rollback. This result demonstrates that our deep learning‐enhanced workflow provides a reliable, cost‐effective pathway for uncovering complex lithospheric modifications.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Journal of Geophysical Research: Solid Earth",
       "published": "2026"
     },
@@ -53,7 +100,9 @@
       "first_author": "Andrzej Górszczyk",
       "corr_author": "Serge Sambolian",
       "affiliation": "Institute of Geophysics Polish Academy of Sciences  Warsaw Poland",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Petit‐spot volcanoes form on top of bending oceanic lithosphere near subduction trenches and provide a window into melt migration and crustal‐scale deformation in intraplate settings. Despite extensive geological and geochemical studies, the deep‐crustal structures associated with petit‐spot formation remain poorly constrained. In this study, we leverage a multi‐technique seismic imaging analysis of dense wide‐angle ocean‐bottom seismometer data acquired in the outer‐rise region of the Japan Trench. Our workflow is designed to make comprehensive use of the seismic information recorded in wide‐angle data set. It integrates first‐arrival traveltime tomography, followed by full‐waveform inversion to produce a high‐resolution P‐wave velocity model of the crust and upper mantle. The velocity model is further validated and interpreted using reverse‐time migration and kinematic migration, which provide complementary reflectivity images and structural constraints. The resulting models resolve the sedimentary cover, oceanic crust, Moho discontinuity, and the uppermost mantle. In addition, we identify several faults and fault‐zone structures extending from the seafloor or abyssal hill morphology down to the Moho and below. The strong agreement among velocity anomalies, reflectivity images, and migrated reflector geometries indicates that some of these structures represent preexisting lithosphere‐scale pseudofault system associated with fossilized propagating‐spreading ridge. These structures may have provided mechanically weak pathways for fluid and magma migration, with plate‐bending–related extensional stresses potentially enhancing their permeability and facilitating petit‐spot volcanism.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Journal of Geophysical Research: Solid Earth",
       "published": "2026"
     },
@@ -64,7 +113,9 @@
       "first_author": "Musi Xie",
       "corr_author": "Xilin Zhang",
       "affiliation": "Key Laboratory of Brain, Cognition and Education Sciences, Ministry of Education, South China Normal University, 510631 Guangzhou, China.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Visual learning, like other kinds of learning, has classically been attributed to intensive, active training; however, whether it can be achieved via effortless, passive reactivation remains unresolved. Here, we triggered targeted reactivation using auditory tones that had acquired contextual meaning through preceding visual–auditory associative learning. Re-exposure to learned tones improved subsequent visual performance during both wakefulness and slow-wave sleep. Wake reactivation matched training in both improvement and improvement per trial, whereas sleep reactivation surpassed both wake reactivation and training. By contrast, re-exposure to unlearned tones impaired performance only during slow-wave sleep. Reactivation-induced improvement and impairment were strictly orientation- and location-specific and were associated with a convergent auditory–visual coupling pathway. Beyond this shared pathway, auditory reactivation during wakefulness and sleep unfolded through distinct coupling architectures linking sensory and higher-order cortical regions. Collectively, our findings establish auditory reactivation as a highly efficient route to visual learning, identify sleep as its most potent state, and reveal a double-edged, state-dependent neuroplastic architecture.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     },
@@ -75,7 +126,9 @@
       "first_author": "Runze Zhu",
       "corr_author": "Hong-Bo Sun",
       "affiliation": "State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing 100084, China.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Deep learning–based computer-generated holography is essential for creating lifelike three-dimensional (3D) visuals in extended reality and immersive human-digital interaction. However, current data-driven approaches predominantly rely on a 3D-solution search strategy that couples scene representation with physical parameters. This paradigm leads to physical overfitting, restricting models to fixed wavelengths and depths and preventing generalization across diverse 3D data formats. Here, we report a 2D-solution search technique, wavefront-aware neural encoding (WNE). This method is a universal framework that overcomes these limitations via domain-adaptive wavefront learning. By compensating for feature distribution shifts induced by varying data formats and physical parameters, WNE maps various wavefronts into a unified feature domain compatible with a frozen, pretrained encoder. This mechanism enables ultra-generalized hologram synthesis: A single pretrained network can encode high-fidelity phase-only holograms for diverse 3D representations, from conventional layer-based data to emerging Gaussian splatting. Outperforming previous analytical and neural encoding methods in image quality, WNE establishes a robust, plug-and-play engine for diverse holographic applications.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     },
@@ -86,7 +139,9 @@
       "first_author": "Elise Meyer",
       "corr_author": "Wilnelly Ventura-Valentin",
       "affiliation": "1Department of Civil and Environmental Engineering, Tufts University, Medford, Massachusetts, U.S.A.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "In the last 25 yr, the seismology field has expanded as datasets, computational tools, and broad student access have all grown tremendously. In 2020, the EarthScope Consortium and Miami University launched the Seismology Skill Building Workshop (SSBW) in response to the COVID-19 pandemic to allow students access to seismology education during lockdowns. The SSBW is a 12-week, fully online, hands-on set of tutorials for learning coding, software, and analysis strategies common in seismology. The course has three primary goals: to help students gain scientific computing skills, to increase interest in seismology, and to prepare students for graduate programs and give them a competitive edge in the application process. The enrollment numbers have far exceeded expectations based on prior in-person workshops, from 760 students enrolled in the first workshop to over 2300 in the fifth iteration (2025), such that the SSBW has become a de facto Massive Open Online Course. To fully understand the relevance and impact of the SSBW and ensure the optimization of this course for students, we need to understand its position within the current seismology learning ecosystem. We explore the content, the instructional methods used, and the scientific computing taught in introductory seismology courses, focusing on whether these classes are preparing students for success in this expanding, ever-changing field. This is accomplished through an analysis of a convenience sample of seven introductory seismology course syllabi, combined with follow-up surveys to professors to gain a deeper understanding of the introductory seismology courses. Using the results, we examine the role and success of the SSBW in filling gaps with the seismology learning ecosystem. The goal of this work is to promote discussion and reflection within the field on seismology pedagogy and offer suggestions for development.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"
     },
@@ -97,7 +152,9 @@
       "first_author": "Shinya Katoh",
       "corr_author": "Yoshihisa Iio",
       "affiliation": "1Earthquake Research Institute, The University of Tokyo, 1-1-1 Yayoi, Bunkyo-ku, Tokyo, Japan",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Deep low-frequency earthquakes are seismic events generated by slow fault slips, and their unique source processes have attracted considerable attention. Deep low-frequency earthquakes (DLFs) in the nonvolcanic inland areas of Japan are related to subsurface structures and large inland earthquakes. Therefore, the accurate detection of DLFs in nonvolcanic inland areas of Japan is essential for understanding their generation mechanisms and their relation to subsurface structures and large inland earthquakes. Recently, deep learning-based methods have been developed to detect low-frequency events. Most of these models use data from a single seismic station, which may limit their ability to detect weak signals such as DLFs. In this study, we developed a new deep-learning model, MultiDLFormer, which uses waveform data from multiple stations and can integrate spatial information. This model is based on the vision transformer architecture and extracts both local and global waveform features using self-attention and convolutional layers. The model was trained and evaluated using labeled data of DLFs, regular earthquakes, and noise observed in northern Kyoto and western Tottori, Japan. The model achieved a classification accuracy of 96.78% and demonstrated high performance, particularly in distinguishing DLFs from regular earthquakes. Analysis of the attention maps suggested that the model focused on the S-wave duration. When applied to one month of continuous waveform data from western Tottori, the model detected approximately 2.6 times more DLFs compared with the matched-filter method, which was highly consistent with the existing catalog. In addition, this model demonstrates the ability to generalize DLFs in the Osaka Bay area, which were not included in the training data. Overall, the MultiDLFormer model provides a novel, accurate, and efficient solution for DLF detection, demonstrating strong potential for future seismic monitoring applications.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"
     },
@@ -108,9 +165,50 @@
       "first_author": "Wen Xie",
       "corr_author": "Zhichuan J. Xu",
       "affiliation": "Energy Research Institute@NTU (ERI@N), Interdisciplinary Graduate Programme, Nanyang Technological University, 639798, Singapore.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Spinel oxides have emerged as promising catalysts for polysulfide conversion, yet a comprehensive design strategy that elucidates the underlying structure–property relationship across diverse spinel oxides remains elusive. The complex multistep conversion processes make single descriptors insufficient to capture the full catalytic behavior, whereas identifying cooperative descriptors introduces additional complexity that challenges manual analysis. Here, we employ a machine-learning–assisted approach to uncover universal cooperative descriptors and accelerate the discovery of high-performance spinel catalysts. We reveal that the intrinsic polysulfide conversion efficiency of spinel oxides is cooperatively governed by two structural features. Further screening of promising catalysts is conducted using the extreme gradient boosting (XGBoost) algorithm, achieving rapid and accurate prediction of these features on spinel oxides. The model identifies Fe 2 CoO 4 and Fe 2 NiO 4 as superior catalysts, which are experimentally validated to exhibit excellent performance. This work provides deep mechanistic insights and a powerful data-driven framework for the rational design of spinel catalysts, with potential extension to other applications.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
+    },
+    {
+      "id": "2508.04925v2",
+      "title": "Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks",
+      "url": "http://arxiv.org/abs/2508.04925v2",
+      "first_author": "Sigma Jahan",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Attention mechanisms are at the core of modern neural architectures, powering systems ranging from ChatGPT to autonomous vehicles and driving a major economic impact. However, high-profile failures, such as ChatGPT's nonsensical outputs or Google's suspension of Gemini's image generation due to attention weight errors, highlight a critical gap: existing deep learning fault taxonomies might not adequately capture the unique failures introduced by attention mechanisms. This gap leaves practitioners without actionable diagnostic guidance. To address this gap, we present the first comprehensive empirical study of faults in attention-based neural networks (ABNNs). Our work is based on a systematic analysis of 555 real-world faults collected from 96 projects across ten frameworks, including GitHub, Hugging Face, and Stack Overflow. Through our analysis, we develop a novel taxonomy comprising seven attention-specific fault categories, not captured by existing work. Our results show that over half of the ABNN faults arise from mechanisms unique to attention architectures. We further analyze the root causes and manifestations of these faults through various symptoms. Finally, by analyzing symptom-root cause associations, we identify four evidence-based diagnostic heuristics that explain 33.0% of attention-specific faults, offering the first systematic diagnostic guidance for attention-based models.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2025-08-06"
+    },
+    {
+      "id": "2412.16336v2",
+      "title": "Real Faults in Deep Learning Fault Benchmarks: How Real Are They?",
+      "url": "http://arxiv.org/abs/2412.16336v2",
+      "first_author": "Gunel Jahangirova",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "As the adoption of Deep Learning (DL) systems continues to rise, an increasing number of approaches are being proposed to test these systems, localise faults within them, and repair those faults. The best attestation of effectiveness for such techniques is an evaluation that showcases their capability to detect, localise and fix real faults. To facilitate these evaluations, the research community has collected multiple benchmarks of real faults in DL systems. In this work, we perform a manual analysis of 490 faults from five different benchmarks and identify that 305 of them are eligible for our study. Our investigation focuses specifically on how well the bugs correspond to the sources they were extracted from, which fault types are represented, and whether the bugs are reproducible. Our findings indicate that only 15.4% of the faults satisfy our realism conditions. Our attempts to reproduce these faults were successful only in 54% of cases.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2024-12-20"
+    },
+    {
+      "id": "2411.17707v1",
+      "title": "A Composite Fault Diagnosis Model for NPPs Based on Bayesian-EfficientNet Module",
+      "url": "http://arxiv.org/abs/2411.17707v1",
+      "first_author": "Siwei Li",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "This article focuses on the faults of important mechanical components such as pumps, valves, and pipelines in the reactor coolant system, main steam system, condensate system, and main feedwater system of nuclear power plants (NPPs). It proposes a composite multi-fault diagnosis model based on Bayesian algorithm and EfficientNet large model using data-driven deep learning fault diagnosis technology. The aim is to evaluate the effectiveness of automatic deep learning-based large model technology through transfer learning in nuclear power plant scenarios.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2024-11-13"
     }
   ]
 }

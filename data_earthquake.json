@@ -1,7 +1,85 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 14:01",
+  "last_update": "2026-11-22 至 2026-11-29 15:48",
   "topic_name": "地震研究",
+  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "source_status": {
+    "crossref": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 10
+    },
+    "arxiv": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 5
+    }
+  },
   "papers": [
+    {
+      "id": "2610.36775v1",
+      "title": "On dependence of the source deactivation factor on the magnitude of main earthquake shock",
+      "url": "http://arxiv.org/abs/2610.36775v1",
+      "first_author": "A. V. Guglielmi",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "We have discovered an inverse relationship between the earthquake source deactivation coefficient and the magnitude of the main shock. Recently, this pattern was confirmed through an analysis of earthquakes in the Central Himalayas (Poudel et al., 2026). On the one hand, independent confirmation of a previously unknown pattern strengthens our confidence in the relevance of the phenomenological theory of aftershocks, upon which we have based our method for processing and analyzing aftershocks. On the other hand, Poudel et al. (2026) presented our method in a distorted manner. Poudel et al. mistakenly believe that our method is based on a modified Omori law. Both circumstances provide an occasion and a basis for a simple and clear explanation of the essence of our approach to the study of aftershocks. First and foremost, our approach to the problem is diametrically opposed to Omori approach. Omori law and its modification, proposed by Hirano and Utsu, describe the decay of aftershocks. In contrast, we formulated and solved the inverse problem. The essence of the inverse problem lies in the need to calculate the source deactivation coefficient based on aftershock observation data, without making any prior assumptions regarding the law governing the decay of aftershocks. A crucial concept in our theory is the rather complex notion of the proper time of a source. Proper time differs radically from astronomical time. The paper describes the continuous and discrete representations of proper time. This paper is methodological in nature and may prove useful to researchers studying the dynamics of an earthquake source following the formation of a main rupture within the rock mass. Keywords: earthquake source, main shock, relaxation, deactivation coefficient, proper time, inverse problem.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-10-27"
+    },
+    {
+      "id": "2610.09568v1",
+      "title": "Spectral Element Extension for Direct Simulation of Rotational Ground Motions",
+      "url": "http://arxiv.org/abs/2610.09568v1",
+      "first_author": "Anjali C. Dhabu",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "A complete characterization of earthquake induced ground motions require three translational and three rotational components, together with the six components of the strain tensor. Despite the importance of rotational ground motions, their characteristics are not yet completely recognized. Limited observational database and challenges of simulating them in realistic geological media has primarily constrained the research in this domain. In the present study, we develop an extension of the spectral-element package SPECFEM3D that directly evaluates rotational ground motion from spatial gradients of displacements at the Gauss-Lobatto-Legendre integration points during the numerical solution. The implementation is validated against analytical solutions for a homogeneous elastic medium, showing good agreement in arrival times, amplitudes, waveform characteristics, and spatial propagation. For analyzing the propagation patterns of rotational ground motions, we introduce Peak Ground Rotation Rate (PGRR) maps, analogous to Peak Ground Velocity (PGV) maps. Comparison of PGRR and PGV maps revealed that the critical locations of translations and rotations do not coincide. Rotational ground motions are subsequently simulated in a layered medium for two earthquake source mechanisms, demonstrating the variation in PGRR maps for different source characteristics. Finally, a three-dimensional (3D) model of the Indo-Gangetic Basin is developed to show that low-velocity sedimentary deposits substantially amplify and redistribute rotational ground motions. The spatial distribution of PGRRs in the basin changes significantly relative to the corresponding generic layered medium. The developed framework provides a basis for investigating rotational ground motions in complex geological environments and assessing its potential relevance to sensor deployment strategies, seismic hazard and earthquake engineering.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-10-07"
+    },
+    {
+      "id": "2609.10249v1",
+      "title": "Holistic law of aftershocks",
+      "url": "http://arxiv.org/abs/2609.10249v1",
+      "first_author": "A. V. Guglielmi",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "The paper is devoted to the phenomenological theory of aftershocks occurring in the source of a tectonic earthquake following the main shock. The theory was developed by the author jointly with A.D. Zavyalov and O.D. Zotov during the course of a long-term study of aftershocks. The theory is based on the concepts of source deactivation and the source's proper time. The holistic law governing the decay of aftershock activity over proper time follows from the theory. The damping decrement is equal to the source deactivation coefficient. The main focus of this paper is the analysis of the logical structure of the theory. The paper also contains a brief description of the experimental results obtained using the theory. Keywords: earthquake source, aftershocks, Omori's law, Utsu's law, deactivation coefficient, proper time, underground clock, foreshock convergence, aftershock divergence.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-09-09"
+    },
+    {
+      "id": "2609.07983v1",
+      "title": "Solving the Elastic Wave Equation with Physics-Informed Neural Networks: A Robust and Critical Assessment",
+      "url": "http://arxiv.org/abs/2609.07983v1",
+      "first_author": "Davide Staub",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Physics-Informed Neural Networks (PINNs) have recently emerged as a promising approach for solving Partial Differential Equations (PDEs), offering a meshfree alternative that integrates physical principles into the learning process. This presents a new paradigm compared to traditional discretization methods and purely data-driven machine learning techniques. While promising, PINNs are not a panacea; they inherit challenges such as spectral bias and unstable convergence. Moreover, their potential in seismology remains largely unexplored. In this work, we provide a robust and critical assessment of PINNs for solving the elastic wave equation in seismology. We investigate the performance of PINNs on problems with varying degrees of complexity across various seismic sources and parameter models, from constant to highly heterogeneous settings. A pivotal aspect of our work involves investigating whether embedding physical principles directly into the network architecture enhances convergence and accuracy. We test an extensive range of neural architecture designs, from unrestricted, uninformed PINNs to highly specialized ones. We find that integrating an understanding of wave physics into the network design significantly improves accuracy. For instance, introducing a custom wavelet or plane wave layer, coupled with encoder and decoder layers, consistently yields a relative $L_2$ error approximately half that of the standard PINN, as evidenced across numerous experiments. We further demonstrate that this novel architecture enhances accuracy when applied to the acoustic wave equation, underlying the versatility of our network. Another key contribution of our research is the successful conditioning of PINNs on seismic source locations. This signifies a considerable advancement towards rapid seismic hazard detection and seismic analysis.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-09-07"
+    },
+    {
+      "id": "2607.29381v1",
+      "title": "On four representations of the law of aftershock evolution",
+      "url": "http://arxiv.org/abs/2607.29381v1",
+      "first_author": "A. V. Guglielmi",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "The relaxation of the earthquake source following the main shock has been investigated both theoretically and experimentally, based on data regarding the evolution of aftershocks. It is shown that Omori picture of aftershock evolution is not holistic, whereas the Hirano-Utsu representation contradicts observations. Linear and discrete representations are proposed. They are based on original concepts regarding deactivation and the proper time of the source. The difference between the linear and discrete representations lies in the procedure for processing experimental data on aftershocks. In the linear representation, proper time is calculated based on the frequency of aftershocks. In a discrete representation, the source's proper time is measured by an imaginary underground clock, the rate of which differs radically from that of universal time. In the linear representation, the frequency of aftershocks is described by the simplest nonlinear differential equation. In the discrete representation, the aftershock frequency is described by a first-order linear differential equation. It has been found that aftershock activity decays exponentially with the source's proper time. Keywords: earthquake source, foreshocks, mainshock, aftershock theory, Omori law, Utsu's law, proper time, underground clock, deactivation coefficient, source relaxation.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-07-31"
+    },
     {
       "id": "10.1016/j.epsl.2026.120452",
       "title": "Miocene surface uplift and moisture-source evolution resolved by stable-isotope proxies in the southern Central Andean foreland basin ( ∼ 32∘S)",
@@ -9,7 +87,9 @@
       "first_author": "Chance B. Ronemus",
       "corr_author": "Lucas Lothari",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -20,7 +100,9 @@
       "first_author": "Yuhe Guo",
       "corr_author": "Mang Lin",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -31,7 +113,9 @@
       "first_author": "Ömer Bodur",
       "corr_author": "Hejun Zhu",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
@@ -42,7 +126,9 @@
       "first_author": "Stephan König",
       "corr_author": "Carlos J. Garrido",
       "affiliation": "Instituto Andaluz de Ciencias de la Tierra (IACT-CSIC), CSIC, Armilla, Granada, Spain.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Subduction has recycled oceanic crust into Earth’s interior for billions of years, yet how deeply subducted material evolves and contributes to mantle-derived melts, such as mid-ocean ridge basalts (MORBs), remains poorly resolved. Because subducting slab-derived dehydration fluids typically produce isotopically light selenium (Se) in residual eclogites, which is transferred to mantle melts without further fractionation, Se serves as a powerful isotope-based tracer of recycled components into the mantle. Here, we present high-precision Se isotope data for recycled crust–derived garnet pyroxenites that bridge the gap between the primitive mantle and isotopically lighter MORB. Through two-stage thermodynamic modeling, we trace the reactive infiltration of eclogite-derived melts within the convective mantle, leading to the concurrent formation of subduction-derived garnet pyroxenites that preserve residual eclogite cores, both of which contribute to the mantle source of MORBs during adiabatic decompression. Our results establish a petrologically consistent and isotope-validated framework to trace the fate of subducted crust and its long-term imprint on the MORB mantle throughout the deep plate tectonic cycle.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     },
@@ -53,7 +139,9 @@
       "first_author": "Vinh H. Nguyen",
       "corr_author": "Howard S. Young",
       "affiliation": "Department of Biochemistry, University of Alberta, Edmonton, Alberta T6G 2H7, Canada.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Impaired sarco-endoplasmic reticulum Ca 2+ -ATPase (SERCA) activity contributes to defective calcium handling and cellular dysfunction in cardiovascular and metabolic diseases, yet the structural basis of small-molecule SERCA activation has remained unknown. SERCA is a ubiquitous P-type ATPase that restores cytosolic Ca 2+ to the sarco-endoplasmic reticulum and is essential for cardiac Ca 2+ cycling and cellular energy homeostasis. Here, we used cryogenic electron microscopy to define how two chemically distinct activators, CDN1163 and UM-52, enhance SERCA function. Structures at 2.6 Å and 3.1 Å resolution show that both compounds bind the same previously unrecognized activation hotspot in the transmembrane domain, a shallow groove formed by helices M3 and M4 and capped by M1. Despite limited chemical similarity, both activators share conserved interactions with Ser265 and Trp272 and stimulate Ca 2+ -dependent ATPase activity. Activator binding promotes a catalytically competent, calcium-bound E1-like conformation of SERCA that may involve altered protein-lipid interactions. These findings establish a structural framework for rational design of potent next-generation SERCA activators.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"
     },
@@ -64,7 +152,9 @@
       "first_author": "Zaiwang Liu",
       "corr_author": "Kejie Chen",
       "affiliation": "Department of Earth and Space Sciences Southern University of Science and Technology  Shenzhen China",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Resolving finite‐source attributes of small to moderate earthquakes is important for constraining fault properties and earthquake physics. Time‐domain approaches based on empirical Green’s function deconvolution are often sensitive to phase alignment, regularization, and observational noise. Frequency‐domain analyses provide a complementary alternative by avoiding explicit phase alignment, although the loss of phase information limits their ability to resolve complex rupture processes. Conventional frequency‐domain methods typically infer source parameters from corner‐frequency estimates using circular‐crack or line‐source models, introducing additional model‐dependent uncertainties. Motivated by the increasing availability of dense seismic arrays, we develop a Bayesian frequency‐domain inversion framework that fits station‐dependent full apparent source spectra using a six‐parameter elliptical rupture model. The method jointly estimates rupture length, width, orientation, directivity, rupture velocity, and rise time while quantifying parameter uncertainty and trade‐offs. Synthetic tests based on kinematic and dynamic rupture models show that these parameters can be constrained for relatively coherent ruptures when signal‐to‐noise ratio, frequency bandwidth, and station coverage are sufficient. Applications to four earthquakes spanning 2–6 yield finite‐source parameters broadly consistent with independent second‐order seismic‐moment and finite‐fault estimates. By fitting the full apparent spectral shape within a single source model, the proposed approach reduces reliance on sequential assumptions used to infer rupture dimensions and stress drop from corner‐frequency estimates. Under favorable observational conditions, it provides a computationally tractable and largely automated framework for constructing internally consistent catalogs of finite‐source parameters and stress drop.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Journal of Geophysical Research: Solid Earth",
       "published": "2026"
     },
@@ -75,7 +165,9 @@
       "first_author": "Marie-Paule Bouin",
       "corr_author": "Pascal Bernard",
       "affiliation": "Université Paris Cité, Institut de physique du globe de Paris , CNRS, Paris ,",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Summary On 21 November 2004, the Mw 6.3 Les Saintes earthquake ruptured the NW–SE-trending Roseau Fault system south of the Les Saintes archipelago (Guadeloupe, Lesser Antilles) and generated an exceptionally intense aftershock sequence. To investigate the long-term evolution of seismicity following this event, we combine a high-resolution aftershock catalogue derived from ocean-bottom seismometer (OBS) data acquired between 25 and 66 days after the mainshock, a nineteen-year seismic catalogue (2004–2023) relocated using the NonLinLoc (NLL) probabilistic location algorithm with source-specific station terms (SSST), and an analysis of repeating earthquakes. The OBS data provide a detailed image of the structures activated immediately after the mainshock. Relocated aftershocks delineate the northeast-dipping Roseau Fault down to ∼15 km depth and reveal a persistent seismic gap along its central portion, coincident with a region of limited coseismic slip in published finite-fault models of the mainshock. Repeating earthquakes are concentrated around the margins of this gap but are absent within it, suggesting a mechanically distinct fault segment. In contrast, the long-term relocated catalogue reveals the progressive emergence of a distinct mode of seismicity. While early activity was concentrated along the Roseau Fault system, seismicity subsequently migrated toward a previously weakly active Northern Segment beneath the Les Saintes islands. This segment is characterized by a dense volumetric cluster of earthquakes, persistent repeating events, and the absence of a well-defined planar fault geometry. Combined with previously reported high Vp/Vs anomalies and evidence for post-seismic hydrothermal perturbations, these observations suggest that seismicity is sustained by fluid–fault interactions within a fractured and mechanically heterogeneous crustal volume. We propose that the 2004 earthquake not only generated a classical aftershock sequence but also triggered a secondary seismic process consistent with fluid redistribution and transient fault weakening beneath the northern part of the archipelago. In addition, the southern part of the fault system, which ruptured in 2004, experienced a transient seismic burst in 2006, possibly reflecting a hydroshear transient or, if related to slow slip, a slow-slip event (SSE) of at least Mw ∼ 5. The Les Saintes sequence therefore illustrates how a moderate-to-large earthquake in a volcanic arc environment can initiate long-lived, fluid-influenced seismicity that persists for decades after the main rupture. The persistence of the central seismic gap nevertheless raises the possibility of either aseismic creep or a locked fault patch capable of future rupture, highlighting the need to better constrain seismic hazard in the Lesser Antilles.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Journal International",
       "published": "2026"
     },
@@ -86,7 +178,9 @@
       "first_author": "G Petersen",
       "corr_author": "H Zhang",
       "affiliation": "GFZ Helmholtz Centre for Geosciences , Potsdam ,",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Summary The Laacher See Volcano (LSV) is the youngest explosive centre in the East Eifel Volcanic Field (EEVF). Despite a violent eruption 13 ka BP, the current depth and state of the magma reservoir are unknown. The ongoing massive release of magma-derived CO2 at the LSV indicates an active system. Since 2013, deep low-frequency (DLF) earthquakes have been detected at ∼10-45 km depth, suggesting magmatic recharge into the lower lithosphere as well as lower and middle crust. Furthermore, earthquake swarms have been observed at depths of 7 - 12 km since mid-2017, raising questions about whether magma or magmatic fluids may feed the upper-crustal reservoirs beneath the former explosive centre. Following up on these observations, a multi-sensor monitoring network has been set up in the EEVF, integrating seismic and GNSS stations, a superconducting gravimeter, and a broad range of fluid parameters. On October 9, 2025, a short-lived (&amp;lt;12 h) microseismic swarm (Mw ≤ 1.4) occurred at 8 km depth beneath the south-western LSV caldera rim. For the first time, this swarm allowed comparison of multi-sensor data. We systematically revisit seismic activity near the LSV between 01/2017 and 01/2026, developing a high-precision earthquake and moment-tensor catalogue. The in-depth analysis of the 2025 swarm shows that earthquakes were highly self-similar, activating a small seismogenic source volume (&amp;lt;0.1 km3) with oblique transtensional strike-slip mechanisms that match the first-order regional stress field, the geometry of the caldera, and assumed magma chamber of the last eruption. Notably, the short-lived 2025 swarm occurred near previously described month-long swarm sequences close to Glees in 2017, which exhibited significantly lower rates of seismicity scattered over larger areas. Based on our microseismicity analysis, we discuss signatures of fluid-controlled seismicity beneath the EEVF. Small micro-earthquake clusters occur regularly in the Ochtendung Seismic Zone SE of the LSV, likely generated by the interaction of recently discovered reservoirs at about 14 km depth and pre-existing faults above. To date, all earthquake swarms have occurred at depths between 7 km and 12 km and have not reached the inferred depth of the shallow, zoned reservoir associated with the 13 ka LSV eruption. The proposed deeper-level recharge activity is consistent with the lack of correlated transients in GNSS, fluid, or gravity data as such signals could not be associated with the 2025 seismic swarm at the LSV caldera.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Journal International",
       "published": "2026"
     },
@@ -97,7 +191,9 @@
       "first_author": "Sangwoo Han",
       "corr_author": "Jonathan Ajo-Franklin",
       "affiliation": "Center for Deep-Surface Coupling of Earth, Seoul, Republic of Korea.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Small earthquakes [i.e., those of magnitude ( M ) &lt;3] are commonly modeled as simple circular ruptures, leaving the fine-scale spatial attributes of rupture dynamics unresolved. We used near-source distributed acoustic sensing to image the millisecond-scale rupture of an M 2 earthquake within a swarm sequence in California’s Brawley Seismic Zone. Inverting fiber-derived apparent source time functions revealed two distinct rupture episodes separated by 42 milliseconds, reflecting rupture arrest followed by dynamic renucleation. Analysis of a 3-hour sequence showed adjacent, largely nonoverlapping fault patches activated in succession, forming complementary slip partitioning. These fragmented failure patterns within the M 2 rupture and its sequence limited rupture growth, consistent with the absence of a dominant mainshock. Microearthquakes, which are now accessible by fiber-optic sensing, provide direct constraints on fault mechanics across scales bridging laboratory experiments and large earthquakes.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science",
       "published": "2026"
     },
@@ -108,7 +204,9 @@
       "first_author": "Surya Pachhai",
       "corr_author": "Michael S Thorne",
       "affiliation": "University of Utah Department of Geology and Geophysics, , Salt Lake City, Utah",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Summary The lowermost mantle beneath Central and South America shows an abrupt seismic velocity change within the lowermost few hundred kilometers above the core–mantle boundary (CMB), known as the Dʺ discontinuity. Despite extensive study of the region, its physical origin remains uncertain. Past studies have extensively utilized waveform analysis of triplicated S waves interacting with the Dʺ layer (SdS), but the results vary depending on the methods considered. This study analyzes the travel time, slowness, and amplitude differences of SdS and ScS relative to the direct S-wave. This study further develops a Bayesian inversion approach to image S-wave velocity for Dʺ discontinuity along with uncertainties, using measurements obtained from array processing. After performing feasibility tests, we applied this approach to the high-quality deep earthquake data recorded by US array stations that sample the CMB beneath the Gulf of Mexico, east Pacific Ocean, and Colombia. Results reveal that the Dʺ discontinuity height above the CMB varies moderately from ∼145 km to 250 km beneath east Pacific Ocean and Colombia to the south. The inferred increase in S-wave velocity at the Dʺ discontinuity is also a moderate 2.5-4% in these regions. We found a discontinuity that is thicker, with a larger velocity increase beneath the Gulf of Mexico, consistent with previous studies but that are more uncertain due to fewer observations in this region. Comparison of 1-D models developed for this region and their prediction to the observed data shows that models derived in this study are equal to or better than most previously developed models.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Journal International",
       "published": "2026"
     }

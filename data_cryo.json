@@ -1,7 +1,46 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 14:01",
+  "last_update": "2026-11-22 至 2026-11-29 15:48",
   "topic_name": "冰川地震学",
+  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "source_status": {
+    "crossref": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 10
+    },
+    "arxiv": {
+      "state": "fresh",
+      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "count": 5
+    }
+  },
   "papers": [
+    {
+      "id": "2606.10992v1",
+      "title": "Surface Crevasse Evolution Observed Using Matched Field Processing and Source Relocation at Hansbreen, Svalbard",
+      "url": "http://arxiv.org/abs/2606.10992v1",
+      "first_author": "Wojciech Gajek",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Crevasses control glacier dynamics through fracture and meltwater routing, yet their propagation rates remain observationally scarce and poorly constrained across brittle-to-viscous regimes. Cryoseismology offers a powerful means to capture dynamic processes within glacial ice, with recent advances in novel processing methods like Matched Field Processing (MFP) applicable to dense seismic arrays. However, precise localisation of cryoseismic sources remains challenging in sparse or irregular seismic arrays. We propose a two-step workflow for metres-scale resolution mapping of glacial seismic activity that integrates MFP and discrete arrival times relocation under a limited instrumentation constraint. We apply this approach to analyse seismic activity at the ice surface on the Hansbreen glacier, Svalbard. Using MFP, we detect surface icequakes and characterise meltwater noise regardless of the limited instrumentation. The relocation procedure increases the accuracy of surface icequakes localisation and reveals ongoing crevasse opening episodes. The precise locations of the icequakes allow for the estimation of the crevasse propagation rate and the determination of the diffusion coefficients of 0.47 to 0.55 m2 per s. Based on the obtained results, we discuss brittle-to-viscous regime transfer and interpret the crevassing mechanism as sustained subcritical crack propagation, where viscous stress relaxation governs rates of orders of magnitude below elastic limits.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-06-09"
+    },
+    {
+      "id": "2604.14226v1",
+      "title": "Potentials and Challenges of Cryoseismology with Fiber Optic Sensing in the High Arctic: A pilot experiment in Hornsund, Svalbard",
+      "url": "http://arxiv.org/abs/2604.14226v1",
+      "first_author": "Wojciech Gajek",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Distributed Acoustic Sensing (DAS) has emerged as a promising tool for environmental and cryoseismological studies, yet its performance under the extreme conditions of the High Arctic remains poorly documented. Here we report on a multi-season DAS experiment conducted across tundra and glacier environments in Hornsund, Svalbard, using 9\\,km of fiber-optic cable. The study combines a description of the deployment strategy, instrumentation, and operational constraints with an exploratory analysis of the recorded data to assess the types of cryospheric processes that can be captured with DAS. We document logistical, environmental, and technical challenges and provides guidelines for future experiments, including issues related to coupling, noise sources, cable integrity, and seasonal accessibility. Furthermore, we demonstrate how the dataset can be used for detecting permafrost freezing using noise interferometry, locating icequakes and calving events, as well as monitoring runoff from river-induced seismic noise. The experiment provides a field-based reference for the design and interpretation of future DAS studies in Arctic environments and highlights considerations relevant for long-term cryoseismological monitoring.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2026-04-14"
+    },
     {
       "id": "10.1029/2026gl125585",
       "title": "A Sustained High Growth Regime After Collapse of the Arctic Sea Ice Volume Feedback",
@@ -9,7 +48,9 @@
       "first_author": "B. Mellor",
       "corr_author": "C. Brierley",
       "affiliation": "Department of Earth Sciences University College London  London UK",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "We investigate changing Arctic sea ice growth behavior by synthesizing 29 years (1994–2023) of remote sensing products into a sea ice volume budget. By resolving dynamic and thermodynamic terms, we reveal a regime change in growth. Arctic sea ice has undergone a 1,077 (259) km 3 increase in mean winter growth following the 2007/08 winter. Before 2007, the volume of survived summer ice explained 62.5% of seasonal winter growth , a strong negative feedback consistent with prior understanding. This feedback collapsed after 2007. Basin growth has since decoupled from snow depth and sea surface temperature, retaining a link only to air temperature since 2014, which suggests a regime in which high internal variability and regional thickness distributions govern basin‐wide growth rather than any single forcing. This observational record resolves growth regimes that shorter records cannot separate, and serves as a benchmark for CMIP7 assessment.",
+      "abstract_status": "translation_failed",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -20,7 +61,9 @@
       "first_author": "G. Finucane",
       "corr_author": "A. L. Stewart",
       "affiliation": "Department of Atmospheric and Oceanic Sciences University of California  Los Angeles CA USA",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Oceanic melting of Antarctic ice shelves plays a key role in ice sheet mass balance and retreat. Yet efforts to project future changes in melt are hindered by limited understanding of its environmental controls. Here, we introduce a theoretical framework with two components. The first is a novel classification of cavities which distinguishes between ice shelves which are “disconnected” and “connected” to offshore waters based on the buoyancy budget at their front. The second is a pair of scaling theories which predict the basal melt within “disconnected” and “connected” cavities based on the horizontal buoyancy gradients within the cavity. We demonstrate in idealized simulations and observations that this framework predicts whether ice shelf cavities are connected or disconnected and explains of the variance in their melt. This framework represents a significant advance in our understanding of first‐order cavity dynamics and could aid in the development of new basal melt parameterizations.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -31,7 +74,9 @@
       "first_author": "Yulia K. Antropova",
       "corr_author": "Jérémie Bonneau",
       "affiliation": "Carleton University (Ottawa, Canada)",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Monitoring changes in the position of the boundary where marine-terminating glaciers transition from grounded to floating, known as the grounding line, is critical for advancing our understanding of glacier stability. The grounding line is difficult to observe directly but can be inferred from the ice surface tidal-flexure zone. This zone spans from the inland limit of tidal flexure – the hinge line, across the grounding line to the hydrostatic line, where the glacier becomes freely floating. We explore flexure-zone changes on Milne Glacier, Nunavut, Canada from 2023 to 2024 at a high spatial resolution of 10 m using 4 d RADARSAT Constellation Mission (RCM) data acquisitions from four different orbits. The Double Difference Interferometric Synthetic Aperture Radar (DDInSAR) technique was employed to delineate 116 flexure zones through time, which were then examined with respect to SAR viewing geometry, tides and atmospheric pressure variability, glacier velocity changes, and ice bending, as well as ice surface and bed topography. The most reliable flexure-zone delineation (horizontal uncertainty of ±8 m) was achieved with ascending RCM tracks at low incidence angles during periods when the ice velocity was steady and bending was not substantial, resulting in a combined SAR line-of-sight error of 0.13 cm. A worst-case flexure-zone delineation uncertainty of ±222 m was noted when a descending track with a high incidence angle was used and glacier velocity became more variable, increasing the combined SAR line-of-sight error to 3.26 cm. Low-error DDInSAR images enabled the detection of a newly developed ∼2.4 km grounding-line retreat associated with the emergence of a new pinning point at the eastern margin of the glacier. Our results underscore that care must be taken to ensure that the low-error DDInSAR results are used when monitoring changes in grounding-line position and that pinning points alter the grounding-line short-term migration and its long-term retreat.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "The Cryosphere",
       "published": "2026"
     },
@@ -42,7 +87,9 @@
       "first_author": "Byeong‐Hoon Kim",
       "corr_author": "Hyeonsoo Cha",
       "affiliation": "Department of Geological and Environmental Sciences Chonnam National University  Gwangju Republic of Korea",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Small islands and ice rumples can regulate ice‐shelf flow, but conventional satellite altimetry poorly resolves their evolution. Here we use CryoSat‐2 SARIn swath altimetry to quantify surface‐elevation and volume changes over the Carney‐Duncan sector at the outer margin of West Antarctica's Getz Ice Shelf. From July 2010 to March 2026, this sector lost ice at a rate of approximately 2.1 km 3 yr −1 , resulting in an integrated loss of more than 30 km 3 . Thinning was concentrated along valley troughs and fast‐flowing corridors, where swath‐derived estimates resolve stronger thinning than the previous multi‐mission altimetry product. Landsat imagery shows progressive unanchoring of the ice rumple within the Carney‐Duncan passage since 1973, with more pronounced retreat after 2002, accompanied by local speed‐up and flow reorganization linked to the Stockholm and Bali Glaciers. These results link localized thinning to weakened pinning and demonstrate that changes in small peripheral features can reorganize Antarctic ice‐shelf flow.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -53,7 +100,9 @@
       "first_author": "James R. Jordan",
       "corr_author": "Thomas Zwinger",
       "affiliation": "Swansea University (Swansea, United Kingdom)",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Ice calving plays a significant role in ice sheet mass loss. Predictions of future ice sheet mass balance require accurate representations of the calving process in numerical ice models to determine rates of future global mean sea level rise. Whilst calving has recently begun to be implemented in numerical models there has not yet been a systematic investigation into how this implementation compares between different ice flow models. The Calving Model Intercomparison Project (CalvingMIP) has been established to address this question by providing a framework of experiments to investigate the accuracy of simulated calving rates and how simulated properties at the calving front evolve over time. Our initial focus has been on how calving is implemented in models, therefore focusing on calving algorithms, rather than on how much ice should be calved at a particular time via a calving law. Our results, from thirteen different numerical modelling groups, show that the majority of calving algorithms implemented are able to accurately implement a given calving rate with an ice front that evolves smoothly throughout the calving process, albeit with slightly more variation of results in a more complex domain. These results show that we can have confidence in the models capacity to accurately implement calving laws in the future.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "The Cryosphere",
       "published": "2026"
     },
@@ -64,7 +113,9 @@
       "first_author": "Xiyu Dong",
       "corr_author": "Hai Cheng",
       "affiliation": "Institute of Global Environmental Change, Xi’an Jiaotong University, Xi’an, China.",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Dansgaard-Oeschger (DO) events during the last ice age are thought to reflect rapid shifts in the Atlantic Meridional Overturning Circulation (AMOC). Greenland ice cores suggest warming transitions within only a few decades—or even just over 10 years. Using precisely dated speleothem oxygen-isotope records from the Asian monsoon region, we have shown that the same DO warmings unfolded over more than a century. Isotope modeling revealed that Greenland records primarily capture a rapid atmospheric reorganization triggered by the initial sea-ice retreat in the northeastern North Atlantic, whereas the parallel AMOC recovery and hemispheric thermal adjustment proceeded much more slowly. These findings reveal that natural AMOC transitions evolved more slowly than the rapid North Greenland oxygen-isotope shifts would imply, thereby refining our understanding of “abruptness” during DO events.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Science",
       "published": "2026"
     },
@@ -75,7 +126,9 @@
       "first_author": "Rebecca McCerery",
       "corr_author": "Kathy Licht",
       "affiliation": "Northumbria University (Newcastle upon Tyne, United Kingdom)",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "In many glacial settings, winter outflows of proglacial water create stratified domed ice structures on glacial forefields. These structures, called naledi, provide an opportunity to characterise solute concentrations in hydrological systems during winter, which are poorly constrained compared with summer outflows dominated by supraglacial meltwater. To characterise the different hydrological systems feeding naledi and provide conceptual models of their formation, we sampled 12 overwinter naledi and 4 summer ice accumulations (accreted ice) from the forefield of Isunnguata Sermia, a western outlet glacier of the Greenland Ice Sheet, during four field campaigns. Major ions and stable water isotopes reveal complex geochemical signatures, where the composition of successive naled layers indicates fluctuations in water source and transport throughout winter. In comparison, summer accreted ice is sediment laden and shows uniform geochemistry throughout, suggesting freeze-on of water from a single source in quick, discrete events. These findings are supported by Electrical Resistivity Tomography (ERT) geophysical surveys showing shallow hydrological pathways (1–5 m below the surface) in the glacial foreland (surveyed 400 m from the glacier terminus). These results inform the first conceptual models of summer vs. wintertime subglacial water routing and naled formation in the proglacial zone of the Greenland Ice Sheet. We show that wintertime naledi form from a combination of top-down (unconfined) and bottom-up (confined) freezing processes incorporating subglacial discharge, overland flow and precipitation. In contrast, accreted ice forms from upwellings of high-velocity, highly pressurised water which freezes upon release. These seasonal changes drive different geochemical and solute outputs, which are critical for evaluating glacier meltwater contributions to proglacial groundwater systems and the impact of glacial discharge on downstream ecosystems.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "The Cryosphere",
       "published": "2026"
     },
@@ -86,7 +139,9 @@
       "first_author": "Jaime Otero",
       "corr_author": "Yefan Wang",
       "affiliation": "University of Edinburgh (Edinburgh, United Kingdom)",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Glaciers interact with adjacent proglacial lakes through a range of thermomechanical processes. These interactions occur in addition to climate-driven ablation and are capable of amplifying or modifying climatic effects through various feedback mechanisms. In particular, the connection between lake water-level and the subglacial hydrological system can reduce basal friction, which in turn leads to increased glacier flow and dynamic thinning. This creates a positive feedback loop in which decreased effective pressure, also driven potentially by negative surface mass balance, enhances flow velocity, in line with similar processes observed at marine-terminating glaciers. Our aim in this study is to introduce a simple model that can be used to understand the critical controls on the dynamic behaviour of glaciers as they transition from land- to lake-terminating systems. Here, we investigate the behaviour of Skaftafellsjökull in Iceland, which has undergone such a transition over the past twenty-five years. More specifically, we use the Shallow Shelf Approximation (SSA) in Elmer/Ice to model ice velocities, incorporating a water pressure-dependent friction law to model basal sliding with a simple parameterization of basal water pressure. The model successfully reproduces the observed velocity patterns, capturing the shift from downstream deceleration near the glacier terminus in 2010 to acceleration in 2018, reflecting the growing influence of the proglacial lake. We find a threshold behaviour between basal water pressure and ice velocity, whereby small increases in water pressure beyond a critical value led to strong acceleration, consistent with previous empirical observations. Furthermore, our results imply that surface thinning exerts a stronger control on the near terminus acceleration than the observed terminus retreat. Our results suggest that the modelling framework developed provides a valuable tool for simulating these complex interactions in a computationally efficient manner.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "The Cryosphere",
       "published": "2026"
     },
@@ -97,7 +152,9 @@
       "first_author": "Farzaneh Aziz Zanjani",
       "corr_author": "A. A. Nyblade",
       "affiliation": "Department of Earth, Environmental, and Planetary Sciences Washington University in St. Louis  St Louis MO USA",
-      "abs_zh": "翻译失败",
+      "abs_zh": "",
+      "abs_original": "Prior studies have cataloged thousands of icequakes at Ross Ice Shelf (RIS) Western Rift 4 (WR4) and linked them to tidal cycles, thermal stress, and temperature fluctuations. Building on this foundation, we apply a full moment tensor inversion using Green's functions for a layered firn, ice, water and sediment model. A prominent extensional Lamb wave propagating at 2.7–3.2 km/s is identified in both observed and synthetic waveforms. Moment tensor solutions reveal crack‐opening, crack‐closing, and double‐couple mechanisms oriented subparallel or oblique to the rift. Crack‐opening and shear motions are more common than crack‐closing events. Low corner frequencies imply long, narrow rupture geometry with stress drops of ∼1 MPa for the largest events, consistent with shallow firn fracturing. These results provide the first quantitative constraints on brittle deformation at the WR4 rift and reveal diverse source mechanisms not clearly controlled by tidal or thermal forcing alone.",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -108,9 +165,50 @@
       "first_author": "N/A",
       "corr_author": "N/A",
       "affiliation": "未知机构",
-      "abs_zh": "无摘要详情",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
       "source": "Nature Geoscience",
       "published": "2026"
+    },
+    {
+      "id": "2503.12481v1",
+      "title": "Modeling ice cliff stability using a new Mohr-Coulomb-based phase field fracture model",
+      "url": "http://arxiv.org/abs/2503.12481v1",
+      "first_author": "T. Clayton",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Iceberg calving at glacier termini results in mass loss from ice sheets, but the associated fracture mechanics is often poorly represented using simplistic (empirical or elementary mechanics-based) failure criteria. Here, we propose an advanced Mohr-Coulomb failure criterion that drives cracking based on the visco-elastic stress state in ice. This criterion is implemented in a phase field fracture framework, and finite element simulations are conducted to determine the critical conditions that can trigger ice cliff collapse. Results demonstrate that fast-moving glaciers with negligible basal friction are prone to tensile failure causing crevasse propagation far away from the ice front; whilst slow-moving glaciers with significant basal friction are likely to exhibit shear failure near the ice front. Results also indicate that seawater pressure plays a major role in modulating cliff failure. For land terminating glaciers, full thickness cliff failure is observed if the glacier exceeds a critical height, dependent on cohesive strength $τ_\\mathrm{c}$ ($H \\approx 120\\;\\text{m}$ for $τ_\\mathrm{c}=0.5\\;\\text{MPa}$). For marine-terminating glaciers, ice cliff failure occurs if a critical glacier free-board ($H-h_\\mathrm{w}$) is exceeded, with ice slumping only observed above the ocean-water height; for $τ_\\mathrm{c} = 0.5\\;\\text{MPa}$, the model-predicted critical free-board is $H-h_\\mathrm{w} \\approx 215\\;\\text{m}$, which is in good agreement with field observations. While the critical free-board height is larger than that predicted by some previous models, we cannot conclude that marine ice cliff instability is less likely because we do not include other failure processes such as hydrofracture of basal crevasses and plastic necking.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2025-03-16"
+    },
+    {
+      "id": "2306.08405v1",
+      "title": "A viscoelastic phase-field model for iceberg calving",
+      "url": "http://arxiv.org/abs/2306.08405v1",
+      "first_author": "Jakub Stocek",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "Iceberg calving accounts for around half of the ice lost annually from Antarctica, but realistic representation of fracture and calving in large-scale ice sheet models remains a major unsolved problem in glaciology. We present a new phase-field viscoelastic model for fracture that simulates the slow deformation of ice and the distribution and evolution of cracks. Cracks nucleate and propagate in response to the evolving stress field, and are influenced by water pressure below sea level. The model incorporates nonlinear-viscous rheology, linear-elastic rheology, and a phase-field variational formulation, which allows simulation of complex fracture phenomena. We show that this approach is capable of simulating the physical process of calving. Numerical experiments supported by a simplified model suggest that calving rate will scale with the fourth power of ice thickness for a floating ice front that has no variation across flow. The equations make no assumptions about the style of calving, so they would also simulate numerous more realistic settings in Antarctica for which material parameters and three-dimensional effects can be expected to influence the calving rate.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2023-06-14"
+    },
+    {
+      "id": "2304.08120v2",
+      "title": "DAS-N2N: Machine learning Distributed Acoustic Sensing (DAS) signal denoising without clean data",
+      "url": "http://arxiv.org/abs/2304.08120v2",
+      "first_author": "Sacha Lapins",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "",
+      "abs_original": "This article presents a weakly supervised machine learning method, which we call DAS-N2N, for suppressing strong random noise in distributed acoustic sensing (DAS) recordings. DAS-N2N requires no manually produced labels (i.e., pre-determined examples of clean event signals or sections of noise) for training and aims to map random noise processes to a chosen summary statistic, such as the distribution mean, median or mode, whilst retaining the true underlying signal. This is achieved by splicing (joining together) two fibres hosted within a single optical cable, recording two noisy copies of the same underlying signal corrupted by different independent realizations of random observational noise. A deep learning model can then be trained using only these two noisy copies of the data to produce a near fully-denoised copy. Once the model is trained, only noisy data from a single fibre is required. Using a dataset from a DAS array deployed on the surface of the Rutford Ice Stream in Antarctica, we demonstrate that DAS-N2N greatly suppresses incoherent noise and enhances the signal-to-noise ratios (SNR) of natural microseismic icequake events. We further show that this approach is inherently more efficient and effective than standard stop/pass band and white noise (e.g., Wiener) filtering routines, as well as a comparable self-supervised learning method based on masking individual DAS channels. Our preferred model for this task is lightweight, processing 30 seconds of data recorded at a sampling frequency of 1000 Hz over 985 channels (approx. 1 km of fiber) in $<$1 s. Due to the high noise levels in DAS recordings, efficient data-driven denoising methods, such as DAS-N2N, will prove essential to time-critical DAS earthquake detection, particularly in the case of microseismic monitoring.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "arXiv",
+      "published": "2023-04-17"
     }
   ]
 }
