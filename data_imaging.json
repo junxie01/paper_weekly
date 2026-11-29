@@ -1,7 +1,62 @@
 {
-  "last_update": "2026-11-15 至 2026-11-22 13:31",
+  "last_update": "2026-11-22 至 2026-11-29 14:01",
   "topic_name": "地震成像",
   "papers": [
+    {
+      "id": "2611.34441v1",
+      "title": "Full-waveform inversion with adaptive anisotropic Gaussian primitives",
+      "url": "http://arxiv.org/abs/2611.34441v1",
+      "first_author": "Pu Yang",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "2611.30524v1",
+      "title": "Non-intrusive Differentiation of High-Performance Seismic Solvers",
+      "url": "http://arxiv.org/abs/2611.30524v1",
+      "first_author": "Xi Wang",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "2611.23553v1",
+      "title": "Deep-Learning-Assisted Full Waveform Inversion for Attenuation Reconstruction in Ultrasound Computed Tomography",
+      "url": "http://arxiv.org/abs/2611.23553v1",
+      "first_author": "Mingrui Liu",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-17"
+    },
+    {
+      "id": "2611.21322v1",
+      "title": "RevealLO: Global-Scale FWI Including Long-Period Major-Arc Surface Wave and Multi-Orbit Body Wave Data",
+      "url": "http://arxiv.org/abs/2611.21322v1",
+      "first_author": "C. J. Schiller",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-16"
+    },
+    {
+      "id": "2611.18309v1",
+      "title": "Kronecker Approximations of Covariance Matrices for Solving Inverse Problems",
+      "url": "http://arxiv.org/abs/2611.18309v1",
+      "first_author": "Srijon Sarkar",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-13"
+    },
     {
       "id": "10.1016/j.epsl.2026.120421",
       "title": "Interaction between seismic and aseismic slips along the Mendocino oceanic transform fault offshore northern California",

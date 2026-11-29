@@ -1,7 +1,62 @@
 {
-  "last_update": "2026-11-15 至 2026-11-22 13:31",
+  "last_update": "2026-11-22 至 2026-11-29 14:01",
   "topic_name": "面波研究",
   "papers": [
+    {
+      "id": "2611.34058v1",
+      "title": "Dopamine: A Cartesian grid large-eddy-simulation framework for coastal ocean modelling of free-surface waves",
+      "url": "http://arxiv.org/abs/2611.34058v1",
+      "first_author": "Akshay Patil",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "2611.33412v1",
+      "title": "Point vortex dynamics influenced by the surface motion",
+      "url": "http://arxiv.org/abs/2611.33412v1",
+      "first_author": "Delia Ionescu-Kruse",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-24"
+    },
+    {
+      "id": "2611.30456v1",
+      "title": "Oceanic Surface Waves from Wind-Drift-Layer Instability: Exponential Growth to Finite-Amplitude States",
+      "url": "http://arxiv.org/abs/2611.30456v1",
+      "first_author": "Sayali N. Jadhav",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "2611.30160v1",
+      "title": "Generation and non-thermal annealing of dislocations and atomic-scale roughness by nonlinear surface acoustic waves",
+      "url": "http://arxiv.org/abs/2611.30160v1",
+      "first_author": "Yuan Xu",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "2611.28422v1",
+      "title": "Diurnal Warm Layer and Marginal Instability in the Ocean Surface Boundary Layer",
+      "url": "http://arxiv.org/abs/2611.28422v1",
+      "first_author": "Adam Joseph Hall",
+      "corr_author": "N/A",
+      "affiliation": "arXiv Preprint",
+      "abs_zh": "翻译失败",
+      "source": "arXiv",
+      "published": "2026-11-20"
+    },
     {
       "id": "10.1016/j.epsl.2026.120452",
       "title": "Miocene surface uplift and moisture-source evolution resolved by stable-isotope proxies in the southern Central Andean foreland basin ( ∼ 32∘S)",
@@ -58,58 +113,58 @@
       "published": "2026"
     },
     {
-      "id": "10.1093/gji/ggag507",
-      "title": "Wave propagation in poroelastic media saturated with two immiscible fluids: From fully coupled to simplified model",
-      "url": "https://doi.org/10.1093/gji/ggag507",
-      "first_author": "Tengfei Deng",
-      "corr_author": "Thomas Nagel",
-      "affiliation": "Institute of Geotechnics, Technische Universität Bergakademie Freiberg , Freiberg, 09599 ,",
-      "abs_zh": "翻译失败",
-      "source": "Geophysical Journal International",
-      "published": "2026"
-    },
-    {
-      "id": "10.1038/s41586-026-11295-9",
-      "title": "Evidence for p-wave magnetism in electronic band structure of metallic EuSi",
-      "url": "https://doi.org/10.1038/s41586-026-11295-9",
-      "first_author": "Erjian Cheng",
-      "corr_author": "Claudia Felser",
-      "affiliation": "未知机构",
-      "abs_zh": "翻译失败",
-      "source": "Nature",
-      "published": "2026"
-    },
-    {
-      "id": "10.5194/tc-20-6685-2026",
-      "title": "Proglacial lakes substantially modulate the surface mass balance of deglacial ice sheets",
-      "url": "https://doi.org/10.5194/tc-20-6685-2026",
-      "first_author": "Lianne Sijbrandij",
-      "corr_author": "Gerrit Lohmann",
-      "affiliation": "未知机构",
-      "abs_zh": "翻译失败",
-      "source": "The Cryosphere",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl123835",
-      "title": "Planetary Wave Signatures in F‐Region Electron Density From COSMIC‐2 Global Ionospheric Specification",
-      "url": "https://doi.org/10.1029/2026gl123835",
-      "first_author": "Sona Baiju",
-      "corr_author": "Deepali Aggarwal",
-      "affiliation": "Department of Physics and Astronomy Clemson University  Clemson SC USA",
+      "id": "10.1029/2026gl124374",
+      "title": "Beyond the Surface: Synergistic Assimilation of SWOT and In Situ Observations to Resolve a Small Mesoscale Intrathermocline Eddy",
+      "url": "https://doi.org/10.1029/2026gl124374",
+      "first_author": "Jen‐Ping Peng",
+      "corr_author": "Ananda Pascual",
+      "affiliation": "Mediterranean Institute for Advanced Studies (IMEDEA, UIB‐CSIC)  Esporles Spain",
       "abs_zh": "翻译失败",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
     {
-      "id": "10.1093/gji/ggag495",
-      "title": "A Forward–Inverse Dual-Constrained Transformer Framework for Shear-Wave Velocity Inversion from Rayleigh-Wave Dispersion",
-      "url": "https://doi.org/10.1093/gji/ggag495",
-      "first_author": "Jianping Li",
-      "corr_author": "Shiguo Wu",
-      "affiliation": "State Key Laboratory of Disaster Prevention and Ecology Protection in Open-pit Coal Mines, Shandong University of Science and Technology , Qingdao 266590 ,",
+      "id": "10.1029/2025jb033690",
+      "title": "Revealing a Doublet Moho Beneath the Songliao Basin Using a Physics‐Guided Deep Learning Approach for Passive Seismic Body Wave Detection",
+      "url": "https://doi.org/10.1029/2025jb033690",
+      "first_author": "Xin Fang",
+      "corr_author": "Meiwen Chen",
+      "affiliation": "State Key Laboratory of Opto‐Electronic Information Acquisition and Protection Technology Anhui University  Hefei China",
       "abs_zh": "翻译失败",
-      "source": "Geophysical Journal International",
+      "source": "Journal of Geophysical Research: Solid Earth",
+      "published": "2026"
+    },
+    {
+      "id": "10.1029/2026gl122787",
+      "title": "Single‐Digit‐Meter‐Scale Distribution of Lunar Surface Water Revealed by Chang'e‐6 In Situ Multispectral Imaging",
+      "url": "https://doi.org/10.1029/2026gl122787",
+      "first_author": "Feiyang Fang",
+      "corr_author": "Jianjun Liu",
+      "affiliation": "Key Laboratory of Lunar and Deep Space Exploration National Astronomical Observatories Chinese Academy of Sciences  Beijing China",
+      "abs_zh": "翻译失败",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aed1661",
+      "title": "Surface-passivated high-entropy oxide-derived catalysts for stable dry reforming of methane",
+      "url": "https://doi.org/10.1126/sciadv.aed1661",
+      "first_author": "Qingju Wang",
+      "corr_author": "Sheng Dai",
+      "affiliation": "Department of Chemistry, Institute for Advanced Materials and Manufacturing, University of Tennessee, Knoxville, TN 37996, USA.",
+      "abs_zh": "翻译失败",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aei3813",
+      "title": "Physics-embedded neural spectral wave model",
+      "url": "https://doi.org/10.1126/sciadv.aei3813",
+      "first_author": "Guangyu Gary Yang",
+      "corr_author": "Dong Wang",
+      "affiliation": "School of Marine Sciences, Sun Yat-Sen University, Zhuhai, China.",
+      "abs_zh": "翻译失败",
+      "source": "Science Advances",
       "published": "2026"
     }
   ]

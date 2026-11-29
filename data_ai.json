@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-15 至 2026-11-22 13:31",
+  "last_update": "2026-11-22 至 2026-11-29 14:01",
   "topic_name": "人工智能",
   "papers": [
     {
@@ -36,78 +36,78 @@
       "published": "2026"
     },
     {
+      "id": "10.1029/2025jb033690",
+      "title": "Revealing a Doublet Moho Beneath the Songliao Basin Using a Physics‐Guided Deep Learning Approach for Passive Seismic Body Wave Detection",
+      "url": "https://doi.org/10.1029/2025jb033690",
+      "first_author": "Xin Fang",
+      "corr_author": "Meiwen Chen",
+      "affiliation": "State Key Laboratory of Opto‐Electronic Information Acquisition and Protection Technology Anhui University  Hefei China",
+      "abs_zh": "翻译失败",
+      "source": "Journal of Geophysical Research: Solid Earth",
+      "published": "2026"
+    },
+    {
+      "id": "10.1029/2026jb034281",
+      "title": "Multitechnique Deep Seismic Imaging of the Petit‐Spot Volcanoes Province in the Japan Trench Area From Wide‐Angle OBS Data",
+      "url": "https://doi.org/10.1029/2026jb034281",
+      "first_author": "Andrzej Górszczyk",
+      "corr_author": "Serge Sambolian",
+      "affiliation": "Institute of Geophysics Polish Academy of Sciences  Warsaw Poland",
+      "abs_zh": "翻译失败",
+      "source": "Journal of Geophysical Research: Solid Earth",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aeh7643",
+      "title": "Visual learning through auditory reactivation during wakefulness and sleep",
+      "url": "https://doi.org/10.1126/sciadv.aeh7643",
+      "first_author": "Musi Xie",
+      "corr_author": "Xilin Zhang",
+      "affiliation": "Key Laboratory of Brain, Cognition and Education Sciences, Ministry of Education, South China Normal University, 510631 Guangzhou, China.",
+      "abs_zh": "翻译失败",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aef0400",
+      "title": "Ultra-generalized hologram synthesis via domain-adaptive wavefront learning",
+      "url": "https://doi.org/10.1126/sciadv.aef0400",
+      "first_author": "Runze Zhu",
+      "corr_author": "Hong-Bo Sun",
+      "affiliation": "State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing 100084, China.",
+      "abs_zh": "翻译失败",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220260204",
+      "title": "What Your Seismology Students Want: Understanding the Seismology Learning Ecosystem and Its Connection to the Seismology Skill Building Workshop",
+      "url": "https://doi.org/10.1785/0220260204",
+      "first_author": "Elise Meyer",
+      "corr_author": "Wilnelly Ventura-Valentin",
+      "affiliation": "1Department of Civil and Environmental Engineering, Tufts University, Medford, Massachusetts, U.S.A.",
+      "abs_zh": "翻译失败",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220250221",
+      "title": "MultiDLFormer: A Vision Transformer-Based Deep Learning Model for Detecting Deep Low-Frequency Earthquakes Across Multiple Stations",
+      "url": "https://doi.org/10.1785/0220250221",
+      "first_author": "Shinya Katoh",
+      "corr_author": "Yoshihisa Iio",
+      "affiliation": "1Earthquake Research Institute, The University of Tokyo, 1-1-1 Yayoi, Bunkyo-ku, Tokyo, Japan",
+      "abs_zh": "翻译失败",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
       "id": "10.1126/sciadv.aef1994",
       "title": "Machine-learning-driven identification of cooperative descriptors for polysulfide conversion on spinel oxides",
       "url": "https://doi.org/10.1126/sciadv.aef1994",
       "first_author": "Wen Xie",
       "corr_author": "Zhichuan J. Xu",
       "affiliation": "Energy Research Institute@NTU (ERI@N), Interdisciplinary Graduate Programme, Nanyang Technological University, 639798, Singapore.",
-      "abs_zh": "翻译失败",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl123497",
-      "title": "Urbanization Doubles Future Compound Heatwave Risk in the Yangtze River Delta Urban Agglomeration Based on a Machine Learning‐Statistical Hybrid Framework",
-      "url": "https://doi.org/10.1029/2026gl123497",
-      "first_author": "Sisi Chen",
-      "corr_author": "Junliang Jin",
-      "affiliation": "State Key Laboratory of Water Disaster Prevention Hohai University  Nanjing China",
-      "abs_zh": "翻译失败",
-      "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1093/gji/ggag478",
-      "title": "Enhanced 3-D DC resistivity inversion by integrating conventional deterministic and machine learning methods",
-      "url": "https://doi.org/10.1093/gji/ggag478",
-      "first_author": "Tao Tao",
-      "corr_author": "Zhanxiang He",
-      "affiliation": "The Department of Earth and Space Sciences, Southern University of Science and Technology , Shenzhen 518055 ,",
-      "abs_zh": "翻译失败",
-      "source": "Geophysical Journal International",
-      "published": "2026"
-    },
-    {
-      "id": "10.1093/gji/ggag502",
-      "title": "Machine-learning based high-precision earthquake catalog of the Wudalianchi volcanic field in Northeast China",
-      "url": "https://doi.org/10.1093/gji/ggag502",
-      "first_author": "Yuanyuan Li",
-      "corr_author": "Yinshuang Ai",
-      "affiliation": "Key Laboratory of Crustal Dynamics, National Institute of Natural Hazards, Ministry of Emergency Management of China , Beijing 100085 ,",
-      "abs_zh": "翻译失败",
-      "source": "Geophysical Journal International",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aeh5673",
-      "title": "Physics-informed and data-efficient machine learning for storm surge forecasting during typhoons",
-      "url": "https://doi.org/10.1126/sciadv.aeh5673",
-      "first_author": "Huarong Xie",
-      "corr_author": "Zhifeng Wang",
-      "affiliation": "State Key Laboratory of Climate System Prediction and Risk Management, Nanjing University of Information Science and Technology, Nanjing 210044, China.",
-      "abs_zh": "翻译失败",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aeh9058",
-      "title": "An end-to-end machine-learning system for global eddy-resolving ocean forecast",
-      "url": "https://doi.org/10.1126/sciadv.aeh9058",
-      "first_author": "Xiang Zhang",
-      "corr_author": "Lixin Wu",
-      "affiliation": "Department of Ocean Big Data and Artificial Intelligence, Laoshan Laboratory, Qingdao 266237, China.",
-      "abs_zh": "翻译失败",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aef7673",
-      "title": "Deep learning–assisted electron microscopy for apparent Z-height mapping of atomically dispersed catalysts",
-      "url": "https://doi.org/10.1126/sciadv.aef7673",
-      "first_author": "Xiaocang Han",
-      "corr_author": "Xiaoxu Zhao",
-      "affiliation": "School of Materials Science and Engineering, Peking University, Beijing 100871, China.",
       "abs_zh": "翻译失败",
       "source": "Science Advances",
       "published": "2026"

@@ -1,7 +1,18 @@
 {
-  "last_update": "2026-11-15 至 2026-11-22 13:31",
+  "last_update": "2026-11-22 至 2026-11-29 14:01",
   "topic_name": "分布式光纤传感",
   "papers": [
+    {
+      "id": "10.1126/science.aei0507",
+      "title": "Millisecond-scale imaging of fragmented earthquake rupture by near-source fiber-optic sensing",
+      "url": "https://doi.org/10.1126/science.aei0507",
+      "first_author": "Sangwoo Han",
+      "corr_author": "Jonathan Ajo-Franklin",
+      "affiliation": "Center for Deep-Surface Coupling of Earth, Seoul, Republic of Korea.",
+      "abs_zh": "翻译失败",
+      "source": "Science",
+      "published": "2026"
+    },
     {
       "id": "10.1785/0220260200",
       "title": "Large-Scale Seismic Sensing on Long, Onshore Traffic-Carrying Telecom Optical Fibers: From Earthquakes and Microseisms to Traffic and Rainfall",
@@ -99,17 +110,6 @@
       "affiliation": "1Institute of Seismology, University of Helsinki, Helsinki, Finland",
       "abs_zh": "翻译失败",
       "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0120260003",
-      "title": "Components of Variability in Ground-Motion Model Derived from Distributed Acoustic Sensing",
-      "url": "https://doi.org/10.1785/0120260003",
-      "first_author": "Chen-Ray Lin",
-      "corr_author": "Fabrice Cotton",
-      "affiliation": "1GFZ Helmholtz Centre for Geosciences, Potsdam, Germany",
-      "abs_zh": "翻译失败",
-      "source": "Bulletin of the Seismological Society of America",
       "published": "2026"
     }
   ]
