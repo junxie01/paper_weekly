@@ -1,16 +1,16 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 15:48",
+  "last_update": "2026-11-29 至 2026-12-06 14:13",
   "topic_name": "人工智能",
-  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "last_attempt_at": "2026-12-06T14:13:28+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 10
     },
     "arxiv": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 5
     }
   },
@@ -42,6 +42,19 @@
       "published": "2026-02-10"
     },
     {
+      "id": "10.1029/2026gl126485",
+      "title": "Satellite Cloud Droplet Number Concentration Retrievals Refined by Machine Learning and In Situ Aircraft Data",
+      "url": "https://doi.org/10.1029/2026gl126485",
+      "first_author": "Min Han",
+      "corr_author": "Xinyi Zeng",
+      "affiliation": "College of Atmospheric Sciences Lanzhou University  Lanzhou China",
+      "abs_zh": "",
+      "abs_original": "Passive satellite retrievals of cloud droplet number concentration ( N d ) exhibit significant biases due to idealized physical assumptions. To address this, we integrated 18 aircraft campaigns and satellite cloud products to define an effective correction parameter ( C ) applied directly to satellite‐retrieved N d to correct biases from multiple sources, including droplet spectra and adiabaticity assumptions. Using a random forest model, we further developed a framework to predict C from aerosol and meteorological variables. Feature importance analysis showed that dust, methanesulfonic acid, sulfate, and subcloud layer stability are important predictors of C . Evaluation on held‐out test samples demonstrated good performance, with the squared Pearson correlation coefficient between corrected satellite‐retrieved (SatCORPS and MODIS) and aircraft‐observed N d increasing from 0.57/0.50 to 0.85/0.81, while the root mean square error decreased by 49%/36%. This framework reduces N d retrieval biases and provides reliable constraints on aerosol‐cloud interactions and climate modeling.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
+    },
+    {
       "id": "10.1016/j.epsl.2026.120401",
       "title": "Diagnosing machine learning for continental heat flow prediction: Insights from synthetic experiments",
       "url": "https://doi.org/10.1016/j.epsl.2026.120401",
@@ -52,6 +65,19 @@
       "abs_original": "",
       "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1029/2026gl125109",
+      "title": "The Impact of Deep Slow Slip on Megathrust Seismic Cycles",
+      "url": "https://doi.org/10.1029/2026gl125109",
+      "first_author": "Louise Maubant",
+      "corr_author": "William B. Frank",
+      "affiliation": "Earthquake Research Institute University of Tokyo  Tokyo Japan",
+      "abs_zh": "",
+      "abs_original": "Geodetically‐inferred plate boundary slip‐deficit rates constrain seismic hazard by mapping where megathrust faults are coupled and accumulating stress ahead of future ruptures. How transient loading from deep slow slip affects the recovered plate coupling and the seismic behavior of the megathrust remains unclear. Using rate‐ and state‐dependent seismic cycle simulations of the Guerrero segment of the Mexican subduction zone, we find that deep slow slip can simultaneously reduce seismic moment release in the updip seismogenic zone and increase it in adjacent along‐strike megathrust segments. This mechanical interaction produces a reduction in the recovered geodetic coupling of 0.25–0.50, similar to observations of the poorly coupled Guerrero margin. Despite this low coupling, the megathrust remains capable of hosting 7 earthquakes consistent with historical seismicity. Our results suggest low geodetic coupling near recurring slow slip signals persistent, rather than reduced, seismic hazard.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Research Letters",
       "published": "2026"
     },
     {
@@ -78,6 +104,19 @@
       "abs_original": "",
       "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1038/d41586-026-03882-7",
+      "title": "Biologists are learning to love quantum computers. Here’s why",
+      "url": "https://doi.org/10.1038/d41586-026-03882-7",
+      "first_author": "Michael Brooks",
+      "corr_author": "Michael Brooks",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Nature",
       "published": "2026"
     },
     {
@@ -128,45 +167,6 @@
       "affiliation": "State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing 100084, China.",
       "abs_zh": "",
       "abs_original": "Deep learning–based computer-generated holography is essential for creating lifelike three-dimensional (3D) visuals in extended reality and immersive human-digital interaction. However, current data-driven approaches predominantly rely on a 3D-solution search strategy that couples scene representation with physical parameters. This paradigm leads to physical overfitting, restricting models to fixed wavelengths and depths and preventing generalization across diverse 3D data formats. Here, we report a 2D-solution search technique, wavefront-aware neural encoding (WNE). This method is a universal framework that overcomes these limitations via domain-adaptive wavefront learning. By compensating for feature distribution shifts induced by varying data formats and physical parameters, WNE maps various wavefronts into a unified feature domain compatible with a frozen, pretrained encoder. This mechanism enables ultra-generalized hologram synthesis: A single pretrained network can encode high-fidelity phase-only holograms for diverse 3D representations, from conventional layer-based data to emerging Gaussian splatting. Outperforming previous analytical and neural encoding methods in image quality, WNE establishes a robust, plug-and-play engine for diverse holographic applications.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260204",
-      "title": "What Your Seismology Students Want: Understanding the Seismology Learning Ecosystem and Its Connection to the Seismology Skill Building Workshop",
-      "url": "https://doi.org/10.1785/0220260204",
-      "first_author": "Elise Meyer",
-      "corr_author": "Wilnelly Ventura-Valentin",
-      "affiliation": "1Department of Civil and Environmental Engineering, Tufts University, Medford, Massachusetts, U.S.A.",
-      "abs_zh": "",
-      "abs_original": "In the last 25 yr, the seismology field has expanded as datasets, computational tools, and broad student access have all grown tremendously. In 2020, the EarthScope Consortium and Miami University launched the Seismology Skill Building Workshop (SSBW) in response to the COVID-19 pandemic to allow students access to seismology education during lockdowns. The SSBW is a 12-week, fully online, hands-on set of tutorials for learning coding, software, and analysis strategies common in seismology. The course has three primary goals: to help students gain scientific computing skills, to increase interest in seismology, and to prepare students for graduate programs and give them a competitive edge in the application process. The enrollment numbers have far exceeded expectations based on prior in-person workshops, from 760 students enrolled in the first workshop to over 2300 in the fifth iteration (2025), such that the SSBW has become a de facto Massive Open Online Course. To fully understand the relevance and impact of the SSBW and ensure the optimization of this course for students, we need to understand its position within the current seismology learning ecosystem. We explore the content, the instructional methods used, and the scientific computing taught in introductory seismology courses, focusing on whether these classes are preparing students for success in this expanding, ever-changing field. This is accomplished through an analysis of a convenience sample of seven introductory seismology course syllabi, combined with follow-up surveys to professors to gain a deeper understanding of the introductory seismology courses. Using the results, we examine the role and success of the SSBW in filling gaps with the seismology learning ecosystem. The goal of this work is to promote discussion and reflection within the field on seismology pedagogy and offer suggestions for development.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220250221",
-      "title": "MultiDLFormer: A Vision Transformer-Based Deep Learning Model for Detecting Deep Low-Frequency Earthquakes Across Multiple Stations",
-      "url": "https://doi.org/10.1785/0220250221",
-      "first_author": "Shinya Katoh",
-      "corr_author": "Yoshihisa Iio",
-      "affiliation": "1Earthquake Research Institute, The University of Tokyo, 1-1-1 Yayoi, Bunkyo-ku, Tokyo, Japan",
-      "abs_zh": "",
-      "abs_original": "Deep low-frequency earthquakes are seismic events generated by slow fault slips, and their unique source processes have attracted considerable attention. Deep low-frequency earthquakes (DLFs) in the nonvolcanic inland areas of Japan are related to subsurface structures and large inland earthquakes. Therefore, the accurate detection of DLFs in nonvolcanic inland areas of Japan is essential for understanding their generation mechanisms and their relation to subsurface structures and large inland earthquakes. Recently, deep learning-based methods have been developed to detect low-frequency events. Most of these models use data from a single seismic station, which may limit their ability to detect weak signals such as DLFs. In this study, we developed a new deep-learning model, MultiDLFormer, which uses waveform data from multiple stations and can integrate spatial information. This model is based on the vision transformer architecture and extracts both local and global waveform features using self-attention and convolutional layers. The model was trained and evaluated using labeled data of DLFs, regular earthquakes, and noise observed in northern Kyoto and western Tottori, Japan. The model achieved a classification accuracy of 96.78% and demonstrated high performance, particularly in distinguishing DLFs from regular earthquakes. Analysis of the attention maps suggested that the model focused on the S-wave duration. When applied to one month of continuous waveform data from western Tottori, the model detected approximately 2.6 times more DLFs compared with the matched-filter method, which was highly consistent with the existing catalog. In addition, this model demonstrates the ability to generalize DLFs in the Osaka Bay area, which were not included in the training data. Overall, the MultiDLFormer model provides a novel, accurate, and efficient solution for DLF detection, demonstrating strong potential for future seismic monitoring applications.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aef1994",
-      "title": "Machine-learning-driven identification of cooperative descriptors for polysulfide conversion on spinel oxides",
-      "url": "https://doi.org/10.1126/sciadv.aef1994",
-      "first_author": "Wen Xie",
-      "corr_author": "Zhichuan J. Xu",
-      "affiliation": "Energy Research Institute@NTU (ERI@N), Interdisciplinary Graduate Programme, Nanyang Technological University, 639798, Singapore.",
-      "abs_zh": "",
-      "abs_original": "Spinel oxides have emerged as promising catalysts for polysulfide conversion, yet a comprehensive design strategy that elucidates the underlying structure–property relationship across diverse spinel oxides remains elusive. The complex multistep conversion processes make single descriptors insufficient to capture the full catalytic behavior, whereas identifying cooperative descriptors introduces additional complexity that challenges manual analysis. Here, we employ a machine-learning–assisted approach to uncover universal cooperative descriptors and accelerate the discovery of high-performance spinel catalysts. We reveal that the intrinsic polysulfide conversion efficiency of spinel oxides is cooperatively governed by two structural features. Further screening of promising catalysts is conducted using the extreme gradient boosting (XGBoost) algorithm, achieving rapid and accurate prediction of these features on spinel oxides. The model identifies Fe 2 CoO 4 and Fe 2 NiO 4 as superior catalysts, which are experimentally validated to exhibit excellent performance. This work provides deep mechanistic insights and a powerful data-driven framework for the rational design of spinel catalysts, with potential extension to other applications.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
       "published": "2026"

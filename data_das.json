@@ -1,84 +1,110 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 15:48",
+  "last_update": "2026-11-29 至 2026-12-06 14:13",
   "topic_name": "分布式光纤传感",
-  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "last_attempt_at": "2026-12-06T14:13:28+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 10
     },
     "arxiv": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 5
     }
   },
   "papers": [
     {
-      "id": "2611.34731v1",
-      "title": "Is Gravitational-Wave Waveform Systematics a Bottleneck for Formation Channel Inferences using Effective-Spin and Mass-Ratio?",
-      "url": "http://arxiv.org/abs/2611.34731v1",
-      "first_author": "Upasana Das",
+      "id": "2612.06212v1",
+      "title": "Minkowski inequality for surfaces",
+      "url": "http://arxiv.org/abs/2612.06212v1",
+      "first_author": "Junfang Li",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
       "abs_zh": "",
-      "abs_original": "Gravitational-wave measurements of the effective spin $χ_\\text{eff}$ and mass ratio $q$ help distinguish binary black hole formation channels, motivating a search for structure in the $χ_\\text{eff} - q$ plane. However, both these quantities are known to be strongly correlated in GW parameter estimation since both enter the leading-order spin-orbit term together, and thus, the detectors cannot easily tell them apart. In this work, we harness the susceptibility of such measurements to waveform systematics by using injection-recovery studies with NRSur7dq4 as the true signal and SEOBNRv5PHM and IMRPhenomTPHM for parameter inferences. Our study shows that, though there can be some parameter space in the $χ_\\text{eff} - q$ plane, primarily in the unequal-mass regime, there can be some impacts from waveform systematics; overall, at a population level, the waveform systematics for the current detectors at their design sensitivity are not a bottleneck in recovering the underlying true population properties. We find that astrophysical properties such as $χ_\\text{eff} - q$ correlations, which are signatures of different formation channels, are unlikely to be spuriously induced by waveform systematics, and inferences about formation channels based on such correlations are likely robust to waveform systematics at present, though some events that are in the parameter space of large impact can show some outlier behaviour. We find that some of the GW events such as GW190403$\\_$051519 and GW240527$\\_$230910 are in the vicinity of the $χ_\\text{eff} - q$ parameter space, where large waveform systematics can arise, and these events are more susceptible to waveform systematics than others in GWTC-5. This study will play a vital role in precision astrophysical population inference from GW data in the future and in assessing the possibility of waveform systematics.",
+      "abs_original": "We prove that every smooth closed embedded surface $Σ\\subset\\mathbb R^3$, of arbitrary genus and possibly disconnected, satisfies $\\bigl(\\int_Σ|H|\\,dA\\bigr)^2-16π|Σ|\\ge\\bigl(\\int_ΣH^-\\,dA\\bigr)^2$, where $H$ is the mean curvature, computed with each component oriented by the outward normal of the domain it bounds, and $H^-$ is its negative part. In particular $\\bigl(\\int_Σ|H|\\,dA\\bigr)^2\\ge16π|Σ|$, with equality only for round spheres. The inequality $\\int_Σ|H|\\,dA\\ge\\sqrt{16π|Σ|}$ was proved by Dalphin, Henrot, Masnou and Takahashi for axisymmetric surfaces of genus zero and left open in general; here it holds for all smooth embedded surfaces, and, without the equality case, for $C^{1,1}$ surfaces. As corollaries we obtain Minkowski's inequality $\\bigl(\\int_ΣH\\,dA\\bigr)^2\\ge16π|Σ|$ for all surfaces with $H\\ge0$, a long-standing open question, and in particular for mean-convex spheres, which is treated by an elementary argument in a companion paper. We work on the sphere of normal directions with the operator $Δ+2$. The signed support function sums the support function over the preimages of the Gauss map with the sign of the Gauss curvature; in general we replace it by a component function $W$, built from the number of connected components of the height superlevel sets of the enclosed domain, which for generic connected surfaces satisfies $LW\\leν_\\#(H^+dA)$. A spherical obstacle problem, Hilbert's spectral inequality, a circumradius bound and an exact deficit identity complete the argument. We give an application to Penrose-type inequalities.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
-      "published": "2026-11-25"
+      "published": "2026-12-03"
     },
     {
-      "id": "2611.34660v1",
-      "title": "Entire function related to shift and difference operator",
-      "url": "http://arxiv.org/abs/2611.34660v1",
-      "first_author": "Sujoy Majumder",
+      "id": "2612.06048v1",
+      "title": "Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition",
+      "url": "http://arxiv.org/abs/2612.06048v1",
+      "first_author": "Mariana Martínez Aguilar",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
       "abs_zh": "",
-      "abs_original": "In this paper, we investigate the uniqueness problems of entire functions involving difference operators. First, we examine the case where $f-a$, $Δ_c^n f-b$, and $Δ_c^{n+2}f-b$ share $0$ CM (counting multiplicities), where $a$ and $b$ are two entire small functions of $f$ such that $Δ_c^m a \\equiv 0$ ($1 \\le m \\le n$), and $b$ is $c$-periodic. As a consequence, we establish two main results, one of which resolves a conjecture posed by Farissi et al. \\cite{FLBA1}. Second, we obtain a uniqueness theorem for an entire function $f(z)$ when $f(z)$, $f(z+c)$, and $Δ_c f(z)$ share a single value, thereby improving and generalizing the corresponding result of Farissi et al. \\cite{FLA1} by removing the growth restriction on the order of $f$. Third, we establish uniqueness results for $f(z)$ when $f(z)$ and $Δ_c^k f(z)$ share a value, which improve and generalize the findings of Chen et al. \\cite{CCL2} and Huang and Zhang \\cite{HZ1}. Finally, we provide several examples to demonstrate that our results are best possible in certain senses.",
+      "abs_original": "We consider the problem of incrementally updating the Tensor Train (TT) decomposition of tensors in the streaming setting, without forming the full tensor. This paper proposes two new randomized algorithms for processing tensors in batches: a fixed-rank method and an adaptive one. In comparison to existing methods, our algorithms rather than only expanding the basis, they can also change it, allowing for lower TT ranks and reducing the loss of orthogonality. We introduce a new partial contractions algorithm for sketching tensors not given in TT format. The main application is to Dynamic Mode Decomposition (DMD), which, combined with our method, results in streaming Tensor Train Dynamic Mode Decomposition (sTT-DMD). Unlike its matrix counterpart, sTT-DMD can efficiently process high-dimensional snapshots that are too large for matrix based streaming DMD. Using snapshots from 2D and 3D simulations, we show the speedup achieved by sTT-DMD. For the 3D case, we show that the matrix streaming DMD methods exceed a $10^{3}$ second time limit when 1000 or more snapshots are considered in the accumulation matrix. In contrast, sTT-DMD is able to process snapshot sets for moderately sized batches in a streaming way and yields consistently low residuals. We show the performance of our fixed-rank and adaptive methods with numerical experiments, including tensors obtained by sampling multivariate functions on tensor-product grids. Compared to existing streaming Tensor Train approaches, our adaptive algorithm achieves up to $20\\times$ speedup and $80-100 \\times$ higher compression compared to TT-ICE while obtaining the desired level of accuracy. Our fixed-rank method obtains around $8\\times$ speedup while keeping the relative error several orders of magnitude lower than other algorithms.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
-      "published": "2026-11-25"
+      "published": "2026-12-03"
     },
     {
-      "id": "2611.34654v1",
-      "title": "Connectedness Principle in the Complex Analytic Setting",
-      "url": "http://arxiv.org/abs/2611.34654v1",
-      "first_author": "Swapnajit Das",
+      "id": "2612.05750v1",
+      "title": "Propagation-Mechanism-Dependent Wideband Near-Field Extension of the 3GPP Geometry-Based Stochastic Channel Model",
+      "url": "http://arxiv.org/abs/2612.05750v1",
+      "first_author": "Shrayan Das",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
       "abs_zh": "",
-      "abs_original": "We show that if $(X,B)$ is a normal compact Kähler pair and $f:X\\to Z$ is a proper morphism with connected fibers to a normal compact Kähler variety $Z$ such that $(-K_X+B)$ is nef over $Z$, then $\\mathrm{Nklt}(X,B)\\cap f^{-1}(z)$ has at most two connected components for every $z\\in Z$. More generally, we prove the result for generalized pairs whose nef part is allowed to be transcendental. Moreover, we record that the same result holds for projective morphism between analytic varieties (possibly non-compact).",
+      "abs_original": "In 3GPP TR 38.901 Release 19, wavefront curvature is corrected at the carrier, separately for the transmit and the receive antenna arrays, although this separation is valid only for some propagation mechanisms. In the proposed wideband near-field extension, each ray is assigned an antenna-pair delay according to its mechanism: element-pair distances are used for direct rays, Release 19 effective curvature radii for scattered rays, and a virtual transmit array, constructed from the Release 19 delay and directions alone, for specular rays. For any number of reflections, this virtual array reproduces the delay, both directions, and the curvature at each array exactly; only the joint transmit--receive term depends on the image orientation, which is fixed by convention. Each antenna-pair delay sets the carrier phase and its variation across the band without a plane-wave assumption. Separate terminal corrections are shown to be exact for fixed-point scattering but not, in general, for specular reflection between extended arrays, with a phase error bounded for every image orientation. For one reflection between parallel 128-element arrays at 90 GHz, the best additive model leaves a root-mean-square delay error of 1.049 ps. In a 95-GHz eight-user urban-microcell uplink with 4096 base-station elements and 112 elements per user, a combiner designed from the Release 19 corrections incurs a mean sum-spectral-efficiency loss of 5.064 bit/s/Hz over 2 GHz relative to the matched combiner (2.321 bit/s/Hz for a uniformly random image roll). Both combiners are evaluated on the proposed channel, so the loss quantifies receiver-model mismatch, not a capacity gain.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
-      "published": "2026-11-25"
+      "published": "2026-12-03"
     },
     {
-      "id": "2611.34448v1",
-      "title": "Quantum dynamics of a charged particle on rotating curved surfaces and space curves in electromagnetic fields",
-      "url": "http://arxiv.org/abs/2611.34448v1",
-      "first_author": "Long Du",
+      "id": "2612.05499v1",
+      "title": "Onset of vortex shedding behind porous triangular cylinders: the role of orientation and bleed flow",
+      "url": "http://arxiv.org/abs/2612.05499v1",
+      "first_author": "Anirudh Kulkarni",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
       "abs_zh": "",
-      "abs_original": "We develop a gauge-consistent framework for a charged particle confined to a rotating curved manifold in an electromagnetic field, starting from the covariant Klein--Gordon equation. The non-relativistic reduction casts the rotational effects as effective gauge potentials while preserving the $U(1)$ symmetry, so that rotation and the external field enter alike, the geometry entering separately as the da Costa potential. The obstruction to dimensional reduction is gauge--geometry entanglement: transverse magnetic fields on a two-dimensional (2D) surface and structural torsion on a one-dimensional (1D) curve couple the tangential dynamics to the transverse degrees of freedom. We remove this entanglement by three mechanisms---a generalized transverse Poincaré gauge, the rotation-minimizing Bishop frame, and the parity of the transverse ground state, the last of which annihilates the residual first-order magnetic coupling for a single inversion-symmetric well. On a torus, an axial field generates a joint Sagnac--Aharonov--Bohm residual of tunable sign without spoiling the poloidal--azimuthal separability, whereas an in-plane field couples only through the out-of-plane extent of the structure: it breaks the axial symmetry there but leaves a planar curve unaffected to first order. The same torus shows the axial field tuning the curvature-induced localization, and a corrugated quantum ring converts periodic geometric and flux modulations into an artificial superlattice whose in-plane-field immunity follows from planarity and parity, not from the smallness of the field. Non-inertial quantum dynamics on surfaces and curves of arbitrary shape is thus reduced, within the thin-layer regime, to two ingredients: an effective gauge potential and a geometric potential.",
+      "abs_original": "Bleed flow through a porous bluff body delays the onset of vortex shedding. For porous rectangles, whose bleed leaves through a flat rear face, the delay scales with a Darcy number based on the body thickness. This study examines whether the scaling holds when the bleed leaves through inclined faces. The critical Reynolds number of porous isosceles triangles is determined from two-dimensional Darcy-Brinkman-Forchheimer simulations and the growth rate of small disturbances, for apex angles of 30° to 120° with the apex pointing upstream or downstream, Darcy numbers of $10^{-6}$ to $10^{-2}$ and a porosity of 0.9. At $Da = 10^{-3}$ and for apex angles up to 90°, 1.8 to 5.4 times more fluid passes through the body with the apex downstream than with the apex upstream, yet the delay is comparable or smaller; for the 30° triangle the critical Reynolds number changes by at most 1.1%, compared with 20.5% when the apex points upstream. Most of the bleed of an apex-downstream triangle leaves near the front corners and is carried along the shear layers, outside the recirculation region. With the Darcy number based on the streamwise length, the onset shifts of the two orientations agree within 1.4% for apex angles of 60° and above wherever an onset is found; only slender triangles with the apex downstream depart from this scaling. Within the range studied, the location at which the bleed leaves the body is as important for the onset as its flow rate.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
-      "published": "2026-11-25"
+      "published": "2026-12-03"
     },
     {
-      "id": "2611.34310v1",
-      "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
-      "url": "http://arxiv.org/abs/2611.34310v1",
-      "first_author": "Kanhaiya Lal Chaurasiya",
+      "id": "2612.05495v1",
+      "title": "IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors",
+      "url": "http://arxiv.org/abs/2612.05495v1",
+      "first_author": "Simone Raciti",
       "corr_author": "N/A",
       "affiliation": "arXiv Preprint",
       "abs_zh": "",
-      "abs_original": "The inverse problem of identifying spatially varying material properties of heterogeneous solids using experimentally available displacement fields and boundary reaction forces alone remains challenging. Being able to characterize heterogeneous and graded solids would be advantageous in the design and manufacturing of functionally graded materials and composites. Additionally, an efficient technique for identifying heterogeneous material properties from in vivo measurements would be useful in biomedical contexts to characterize heterogeneous biological tissues. Although several techniques developed over the past two decades have addressed inverse identification for homogeneous materials, including linear elastic, hyperelastic, viscoelastic, and elastoplastic solids, comparatively fewer studies have considered heterogeneous and graded materials. Furthermore, several recent approaches to characterizing heterogeneous and graded materials employ parameter-heavy, deep learning-based frameworks trained to enforce force equilibrium at specified collocation points within the material. In this work, we propose an interpretable and time-efficient framework that predicts the three-dimensional relative spatial variation of a constitutive parameter field for multiple parameters of a heterogeneous hyperelastic material, using only displacement-field data. In this work, we validate our framework on 3D synthetic and 2D experimental benchmarks involving heterogeneous, graded, and anisotropic hyperelastic materials. By leveraging the linear nature of the inverse problem for hyperelastic materials and directly optimizing for the constitutive parameters at the finite-element level, we achieve acceptable prediction accuracy with significantly lower computational time compared to recently reported deep-learning-based frameworks.",
+      "abs_original": "Neural emulators of radiative transfer are attractive observation operators for data assimilation because they are non-linear, fast and automatically differentiable. We propose IRRADIA, a deep-learning emulator of Radiative Transfer Model (RTM) that encodes the atmospheric state into a physically consistent latent representation, built by combining an MLP and an LSTM, from which the radiance spectrum is generated. The MLP encodes the surface variables and initialises an LSTM, which then processes the vertical profiles. A cross-attention mechanism finally links this latent representation with the spectral channels. The loss function is augmented with a Spectral Angle Mapper (SAM) term that constrains spectral shape, which we show to be instrumental in high-dimensional spectral spaces. We test IRRADIA on all-sky top-of-atmosphere radiances over 100--1\\,600~$\\mathrm{cm^{-1}}$ (4\\,167 channels) simulated by RTM $σ$-FORUM, in the context of ESA's FORUM mission. The SAM term roughly halves the error spread in every band; 90\\% of test errors fall within instrument noise, and a full spectrum takes $\\approx 0.3$~ms. Attention proves essential for reproducing the reference Jacobians, which emerge without explicit supervision. The design transfers directly to other hyperspectral infrared sounders. fammi testo da copiare ed incollare, non codice.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
-      "published": "2026-11-25"
+      "published": "2026-12-03"
+    },
+    {
+      "id": "10.1785/0220260115",
+      "title": "Portable Three-Component Fiber-Optic Rotational Seismometer with Reduced Self-Noise for Single-Station Velocity Structure Inversion",
+      "url": "https://doi.org/10.1785/0220260115",
+      "first_author": "Yanjun Chen",
+      "corr_author": "Zhengbin Li",
+      "affiliation": "1State Key laboratory of Critical Mineral Research and Exploration, Hunan Key Laboratory of Nonferrous Resources and Geological Hazards Exploration, School of Geosciences and Info-Physics, Central South University, Changsha, China",
+      "abs_zh": "",
+      "abs_original": "Rotational ground-motion measurements provide information complementary to conventional translational observations and enable single-station seismic analysis for velocity structure inversion. However, achieving both portability and low self-noise remains a challenge for practical rotational seismometers. In this work, we present DC-Rot3Cmini, a portable three-component fiber-optic rotational seismometer based on a dual-coil interferometric configuration. The instrument achieves a self-noise level of 2.6×10−8 rad/s/Hz while employing a reduced sensing area compared to existing fiber-optic rotational seismometers. To validate its field performance, we conducted an inversion for subsurface velocity structure using single-station six-component seismic measurements. The retrieved subsurface velocity profile shows good agreement with independent borehole drilling results. These results demonstrate that DC-Rot3Cmini provides a compact and field-deployable rotational seismometer with competitive noise performance, facilitating practical applications of rotational seismology in single-station inversion for subsurface velocity structure.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0120260156",
+      "title": "A Duration-Based Magnitude for Fiber-Optic Seismic Monitoring in the Northeastern Italy Seismic Network",
+      "url": "https://doi.org/10.1785/0120260156",
+      "first_author": "Giuseppe Davide Chiappetta",
+      "corr_author": "Paolo Comelli",
+      "affiliation": "1National Institute of Oceanography and Applied Geophysics – OGS, Udine, Italy",
+      "abs_zh": "",
+      "abs_original": "Distributed acoustic sensing (DAS) is emerging as a promising technology for seismic monitoring, enabling dense spatial sampling of ground deformation using existing fiber-optic telecommunication cables. However, quantitative magnitude estimation from DAS data remains challenging because DAS amplitudes are affected by factors such as directional sensitivity, gauge-length effects and coupling conditions, making amplitude-based estimates difficult to calibrate across different fiber deployments. In this study, we explore duration magnitude (Md) as a parameter for estimating earthquake magnitude from DAS observations and assessing the robustness of this approach. The approach is inspired by the traditional duration magnitude adopted in local seismic networks, where signal duration above a noise threshold is used instead of peak amplitudes, since duration measurements are generally less sensitive to instrumental variability. The analysis is based on data recorded by the Sistema di Monitoraggio dell’Italia Nord-Orientale (SMINO)-DAS infrastructure, a regional-scale fiber-optic seismic monitoring system operating in northeastern Italy and integrated within the National Institute of Oceanography and Applied Geophysics seismic network. The infrastructure consists of about 250 km of dark telecommunication fibers monitored by Silixa iDAS interrogators, providing continuous DAS measurements over thousands of virtual channels. Using local earthquakes recorded between 2025 and 2026, we calibrated an empirical relationship between DAS signal duration and the local magnitude (ML) reported in the regional seismic catalogue. Almost 25,000 duration measurements from 160 calibration events were analyzed using a linear mixed-effects model to account for event-, path-, and channel-dependent variability, and the calibrated relationship was validated on an independent testing dataset. The results show a good agreement between Md−DAS and catalog ML for local earthquakes within the explored magnitude range (ML≲4), demonstrating that duration-based measurements can provide stable and reproducible magnitude estimates from DAS data. These findings highlight the potential of duration magnitude as a practical tool for operational DAS seismology and for integrating DAS-derived magnitudes into regional seismic monitoring systems.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Bulletin of the Seismological Society of America",
+      "published": "2026"
     },
     {
       "id": "10.1126/science.aei0507",
@@ -180,32 +206,6 @@
       "affiliation": "1Department of Ocean Science and Engineering, Southern University of Science and Technology, Shenzhen, China",
       "abs_zh": "",
       "abs_original": "Distributed acoustic sensing (DAS) provides unprecedentedly dense wavefield observations for high-resolution near-surface structural imaging, yet its application often relies on specific active sources or ideal noise conditions. To address this limitation, this study proposes a workflow that leverages localized seismic signals, with human footsteps used as a representative source type. Our approach integrates an object detection algorithm to automatically identify and extract footstep signals from continuous DAS recordings. We then construct datasets from numerous events, extract and stack the dispersion spectra of subarrays using multichannel analysis of surface waves, and obtain fundamental-mode surface-wave dispersion curves. Finally, the near-surface velocity structure underneath the study area is obtained. The imaging results reveal distinct velocity variations along different cable segments that are broadly consistent with outcropped geological conditions, supporting the feasibility of the workflow. This approach provides a cost-effective and environmentally adaptive imaging solution that operates without relying on conventional sources. Although demonstrated using footstep signals, the workflow may be adapted to other suitable localized anthropogenic or controlled sources, potentially expanding DAS applicability in complex settings.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aei9767",
-      "title": "Multiplexed and implantable fiber sensor for real-time blood monitoring",
-      "url": "https://doi.org/10.1126/sciadv.aei9767",
-      "first_author": "Zhizhi Wu",
-      "corr_author": "Zijian Zheng",
-      "affiliation": "Department of Chemistry, Faculty of Science, The Hong Kong Polytechnic University, Hong Kong SAR, China.",
-      "abs_zh": "",
-      "abs_original": "Accurate and real-time monitoring of blood electrolyte composition, particularly sodium (Na + ) and potassium (K + ), is crucial for guiding intraoperative and postoperative decisions, as these ions regulate critical bodily functions such as cardiac rhythm and fluid balance. Current blood analysis relies on ex vivo blood sampling, which introduces substantial time delays and can be susceptible to inaccuracies caused by temperature fluctuations. To address these challenges, we report here a multiplexed and implantable fiber sensor (MIFS) capable of monitoring Na + and K + ions in real time directly in the bloodstream. MIFS integrates three parallel liquid metal channels with a multilayer surface-electrode architecture, which synergistically enhances sensitivity, minimizes sensing drift, ensures mechanical flexibility, and offers outstanding biocompatibility for vascular implantation. In vivo testing in rabbit models and validation in human blood samples demonstrate MIFS’s superior sensing accuracy, real-time, and stable sensing in agreement with conventional ex vivo measurements. This work paves the way for real-time blood monitoring in clinical practice.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260029",
-      "title": "Estimating the Ice Thickness and Water Depth of a Frozen Lake Using Flexural Waves Recorded by Distributed Acoustic Sensing",
-      "url": "https://doi.org/10.1785/0220260029",
-      "first_author": "Eduardo Valero Cano",
-      "corr_author": "Gregor Hillers",
-      "affiliation": "1Institute of Seismology, University of Helsinki, Helsinki, Finland",
-      "abs_zh": "",
-      "abs_original": "Characterizing the physical properties of frozen lakes, such as ice thickness and water depth, is essential for diverse applications, including ice safety assessment and climate change monitoring. Typically, these properties are measured through labor-intensive field surveys, limiting their spatial and temporal coverage. Alternatively, frozen lake environments can be investigated using seismology. Seismic waves propagating on floating ice travel at velocities that depend on physical properties of the ice–water system, including the elastic properties and thickness of the ice and the water depth. Because seismic waves are frequently generated and can propagate through entire lake systems, they have greater spatiotemporal coverage than field measurements. In this study, we investigate the use of wind-generated flexural waves recorded by a distributed acoustic sensing (DAS) system to infer ice thickness and water depth along a 1000 m fiber-optic cable installed on Lake Pääjärvi, southern Finland. We detect flexural waves in the 0.01–0.5 Hz frequency band, measure their phase-velocity dispersion curves, estimate ice thickness and water depth along four cable intervals, and compare the estimates with field measurements and the lake bathymetry. The ice-thickness estimates are comparable to field measurements, with differences ranging from 2% to 34%, whereas the water-depth estimates underestimate bathymetry values by 22%–60% while resolving the increasing water-depth trend along the cable. We find that water-depth estimates tend to become less robust as the water depth increases because the measured dispersion curves lack sufficiently low wavenumbers to resolve the water column. We illustrate that flexural waves can refract toward the shore as they approach shallow water. This effect must be considered when estimating true phase velocities from apparent velocities measured along the cable to avoid bias in the estimated ice thickness and water depth. Our results demonstrate the potential of DAS to leverage ambient signals for monitoring frozen lakes.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
       "published": "2026"

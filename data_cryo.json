@@ -1,16 +1,16 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 15:48",
+  "last_update": "2026-11-29 至 2026-12-06 14:13",
   "topic_name": "冰川地震学",
-  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "last_attempt_at": "2026-12-06T14:13:28+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 10
     },
     "arxiv": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 5
     }
   },
@@ -42,6 +42,71 @@
       "published": "2026-04-14"
     },
     {
+      "id": "10.1016/j.epsl.2026.120505",
+      "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
+      "url": "https://doi.org/10.1016/j.epsl.2026.120505",
+      "first_author": "Abhay Prakash",
+      "corr_author": "Nina Kirchner",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Earth and Planetary Science Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1029/2026gl125422",
+      "title": "Mass Loss From the Greenland Ice Sheet in Response to Ice Shelf Collapse",
+      "url": "https://doi.org/10.1029/2026gl125422",
+      "first_author": "Joanna Zanker",
+      "corr_author": "Jan De Rydt",
+      "affiliation": "School of Geography and Natural Sciences Northumbria University  Newcastle upon Tyne UK",
+      "abs_zh": "",
+      "abs_original": "The future sea level contribution from the loss of buttressing provided by Greenland's remaining ice shelves has not been systematically quantified. We conduct numerical perturbation experiments to assess the dynamic response of the northern Greenland Ice Sheet to ice shelf loss. Under present‐day and extreme surface mass balance forcing, control simulations with present‐day ice shelf extents are compared to end‐member configurations with complete and continuous loss of all floating ice. By omitting melting and calving of grounded ice, we isolate the contribution from the loss of buttressing by floating ice, finding a small additional global mean sea‐level rise of mm within a century. However, there is a pronounced dynamic response following ice shelf collapse, with ice flux into the ocean increasing by up to 50% relative to the control. Future research should quantify the additional mass loss from ice‐ocean interactions and iceberg calving, and its implications for Greenland's marginal seas.",
+      "abstract_status": "translation_failed",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.5194/tc-20-7209-2026",
+      "title": "Exploring Thwaites Glacier over the 20th century using a coupled ice-ocean model",
+      "url": "https://doi.org/10.5194/tc-20-7209-2026",
+      "first_author": "David T. Bett",
+      "corr_author": "Robert J. Arthern",
+      "affiliation": "British Antarctic Survey (Cambridge, United Kingdom)",
+      "abs_zh": "",
+      "abs_original": "Thwaites Glacier is rapidly evolving and could produce large sea-level contributions in the coming centuries, making it essential to understand the drivers of the ongoing ice loss. Sediment-core analysis suggests that Thwaites Glacier was in a relatively steady state for millennia before its western pinning point ungrounded in the 1940s. Here, we include a first analysis of 1947 aerial imagery of Thwaites Ice Shelf, which shows that it was relatively undamaged, contrasting with the highly-damaged present-day. Additionally, the main outflow and shear margin were displaced ∼ 15 km westwards compared to the present day. We use the MITgcm-WAVI coupled ice-ocean model to create example quasi-steady pre-1940s configurations for Thwaites Glacier, including a most plausible pre-1940s state. We find that healing and extending the damaged ice shelf is necessary to achieve this. Next, we trigger ice retreat and highlight key processes as the model evolves into the present-day configuration, including ice damage, pinning-point ungrounding driven by ocean melting, and ice piracy between eastern and western parts of Thwaites Glacier. By conducting reversibility experiments, we find that multiple quasi-steady ice-sheet states are possible under the same ocean forcing, demonstrating the potential for tipping points in the historical Thwaites system. Either ice damage or increased ocean forcing can destabilise these quasi-steady states, prompting retreat resembling that observed today. Taken together, these results demonstrate that the sea-level contribution from Thwaites Glacier is not simply controlled by ocean warming in the Amundsen Sea, and is highly sensitive to ice-damage feedbacks, which must be incorporated into sea-level projections.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "The Cryosphere",
+      "published": "2026"
+    },
+    {
+      "id": "10.5194/tc-20-7171-2026",
+      "title": "Modelling and parameterisation of ice-shelf melting in the Amundsen Sea, Antarctica",
+      "url": "https://doi.org/10.5194/tc-20-7171-2026",
+      "first_author": "Paul R. Holland",
+      "corr_author": "Suzanne L. Bevan",
+      "affiliation": "British Antarctic Survey (Cambridge, United Kingdom)",
+      "abs_zh": "",
+      "abs_original": "Ice loss from the Amundsen Sea sector of West Antarctica is a major contributor to global sea-level rise, and a key source of uncertainty in projections of sea level over the coming centuries. This ice loss is ultimately driven by changes in ocean-driven ice-shelf melting, which must therefore be represented in ice-sheet model forecasts. In this study we use high-resolution ocean simulations to understand the mechanisms controlling ice-shelf melting in the Amundsen Sea. Melting is focussed on four “hot spots” of melting of the deep ice where the main glacier trunks cross the grounding line. Secondary areas of elevated melting occur beneath the associated buoyant “meltwater outflows”, which are guided by ice topography and Coriolis force. The simulations are then used to test simple “local” parameterisations of melting that depend only on local ice geometry and far-field ocean properties. Our favoured parameterisation expresses melt rate as a simple function of ocean temperature to the power 3/2, ice slope to the power 1/2, and tapered to zero near the grounding line, which matches the simulated melting pattern with r 2 = 0.67. The commonly-used quadratic function of ocean temperature performs nearly as well, but does not have such a clear theoretical foundation. Both formulations capture melting hot spots near the grounding line but fail to represent melting along meltwater outflow paths. These parameterisations also capture the strong melting feedbacks that appear when the ocean model is applied to future ice geometries, and the above-linear response of melting in simulations with a warmer ocean. Simple local melting parameterisations may be sufficient wherever ice shelf buttressing is focussed near the grounding line (such as the main trunk of Thwaites Glacier), but may be inadequate in regions where melting beneath shear margins controls buttressing (such as Pine Island Glacier).",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "The Cryosphere",
+      "published": "2026"
+    },
+    {
+      "id": "10.5194/tc-20-7199-2026",
+      "title": "Brief communication: Lateral surface meltwater export from Bach Ice Shelf",
+      "url": "https://doi.org/10.5194/tc-20-7199-2026",
+      "first_author": "Rebecca L. Dell",
+      "corr_author": "Paula Suchantke",
+      "affiliation": "University of Cambridge (Cambridge, United Kingdom)",
+      "abs_zh": "",
+      "abs_original": "Lateral surface meltwater export from Antarctic ice shelves is a rarely observed phenomenon. Here, we present remotely sensed evidence for its occurrence on Bach Ice Shelf, where surface meltwater is periodically routed along gradients in ice-shelf topography towards a nascent rift system and off the ice-shelf edge. Using regional climate model outputs, we assess the factors that may determine meltwater extent and distribution, noting the influence of melt-to-SMB ratios. Our findings establish Bach Ice Shelf as a key site for studying how meltwater export will influence ice-shelf stability under projected climate warming scenarios and associated changes in firn-air content.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "The Cryosphere",
+      "published": "2026"
+    },
+    {
       "id": "10.1029/2026gl125585",
       "title": "A Sustained High Growth Regime After Collapse of the Arctic Sea Ice Volume Feedback",
       "url": "https://doi.org/10.1029/2026gl125585",
@@ -50,7 +115,7 @@
       "affiliation": "Department of Earth Sciences University College London  London UK",
       "abs_zh": "",
       "abs_original": "We investigate changing Arctic sea ice growth behavior by synthesizing 29 years (1994–2023) of remote sensing products into a sea ice volume budget. By resolving dynamic and thermodynamic terms, we reveal a regime change in growth. Arctic sea ice has undergone a 1,077 (259) km 3 increase in mean winter growth following the 2007/08 winter. Before 2007, the volume of survived summer ice explained 62.5% of seasonal winter growth , a strong negative feedback consistent with prior understanding. This feedback collapsed after 2007. Basin growth has since decoupled from snow depth and sea surface temperature, retaining a link only to air temperature since 2014, which suggests a regime in which high internal variability and regional thickness distributions govern basin‐wide growth rather than any single forcing. This observational record resolves growth regimes that shorter records cannot separate, and serves as a benchmark for CMIP7 assessment.",
-      "abstract_status": "translation_failed",
+      "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
     },
@@ -104,71 +169,6 @@
       "abs_original": "Ice calving plays a significant role in ice sheet mass loss. Predictions of future ice sheet mass balance require accurate representations of the calving process in numerical ice models to determine rates of future global mean sea level rise. Whilst calving has recently begun to be implemented in numerical models there has not yet been a systematic investigation into how this implementation compares between different ice flow models. The Calving Model Intercomparison Project (CalvingMIP) has been established to address this question by providing a framework of experiments to investigate the accuracy of simulated calving rates and how simulated properties at the calving front evolve over time. Our initial focus has been on how calving is implemented in models, therefore focusing on calving algorithms, rather than on how much ice should be calved at a particular time via a calving law. Our results, from thirteen different numerical modelling groups, show that the majority of calving algorithms implemented are able to accurately implement a given calving rate with an ice front that evolves smoothly throughout the calving process, albeit with slightly more variation of results in a more complex domain. These results show that we can have confidence in the models capacity to accurately implement calving laws in the future.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "The Cryosphere",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/science.aed4270",
-      "title": "Glacial abrupt transitions in ocean circulation were much slower than ice-core records imply",
-      "url": "https://doi.org/10.1126/science.aed4270",
-      "first_author": "Xiyu Dong",
-      "corr_author": "Hai Cheng",
-      "affiliation": "Institute of Global Environmental Change, Xi’an Jiaotong University, Xi’an, China.",
-      "abs_zh": "",
-      "abs_original": "Dansgaard-Oeschger (DO) events during the last ice age are thought to reflect rapid shifts in the Atlantic Meridional Overturning Circulation (AMOC). Greenland ice cores suggest warming transitions within only a few decades—or even just over 10 years. Using precisely dated speleothem oxygen-isotope records from the Asian monsoon region, we have shown that the same DO warmings unfolded over more than a century. Isotope modeling revealed that Greenland records primarily capture a rapid atmospheric reorganization triggered by the initial sea-ice retreat in the northeastern North Atlantic, whereas the parallel AMOC recovery and hemispheric thermal adjustment proceeded much more slowly. These findings reveal that natural AMOC transitions evolved more slowly than the rapid North Greenland oxygen-isotope shifts would imply, thereby refining our understanding of “abruptness” during DO events.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science",
-      "published": "2026"
-    },
-    {
-      "id": "10.5194/tc-20-6263-2026",
-      "title": "Seasonal icings reveal subsurface water drainage of a Greenland Ice Sheet outlet glacier",
-      "url": "https://doi.org/10.5194/tc-20-6263-2026",
-      "first_author": "Rebecca McCerery",
-      "corr_author": "Kathy Licht",
-      "affiliation": "Northumbria University (Newcastle upon Tyne, United Kingdom)",
-      "abs_zh": "",
-      "abs_original": "In many glacial settings, winter outflows of proglacial water create stratified domed ice structures on glacial forefields. These structures, called naledi, provide an opportunity to characterise solute concentrations in hydrological systems during winter, which are poorly constrained compared with summer outflows dominated by supraglacial meltwater. To characterise the different hydrological systems feeding naledi and provide conceptual models of their formation, we sampled 12 overwinter naledi and 4 summer ice accumulations (accreted ice) from the forefield of Isunnguata Sermia, a western outlet glacier of the Greenland Ice Sheet, during four field campaigns. Major ions and stable water isotopes reveal complex geochemical signatures, where the composition of successive naled layers indicates fluctuations in water source and transport throughout winter. In comparison, summer accreted ice is sediment laden and shows uniform geochemistry throughout, suggesting freeze-on of water from a single source in quick, discrete events. These findings are supported by Electrical Resistivity Tomography (ERT) geophysical surveys showing shallow hydrological pathways (1–5 m below the surface) in the glacial foreland (surveyed 400 m from the glacier terminus). These results inform the first conceptual models of summer vs. wintertime subglacial water routing and naled formation in the proglacial zone of the Greenland Ice Sheet. We show that wintertime naledi form from a combination of top-down (unconfined) and bottom-up (confined) freezing processes incorporating subglacial discharge, overland flow and precipitation. In contrast, accreted ice forms from upwellings of high-velocity, highly pressurised water which freezes upon release. These seasonal changes drive different geochemical and solute outputs, which are critical for evaluating glacier meltwater contributions to proglacial groundwater systems and the impact of glacial discharge on downstream ecosystems.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "The Cryosphere",
-      "published": "2026"
-    },
-    {
-      "id": "10.5194/tc-20-6221-2026",
-      "title": "Investigating the transition in ice dynamics from a land- to lake-terminating glacier using a simple glacier dynamics model",
-      "url": "https://doi.org/10.5194/tc-20-6221-2026",
-      "first_author": "Jaime Otero",
-      "corr_author": "Yefan Wang",
-      "affiliation": "University of Edinburgh (Edinburgh, United Kingdom)",
-      "abs_zh": "",
-      "abs_original": "Glaciers interact with adjacent proglacial lakes through a range of thermomechanical processes. These interactions occur in addition to climate-driven ablation and are capable of amplifying or modifying climatic effects through various feedback mechanisms. In particular, the connection between lake water-level and the subglacial hydrological system can reduce basal friction, which in turn leads to increased glacier flow and dynamic thinning. This creates a positive feedback loop in which decreased effective pressure, also driven potentially by negative surface mass balance, enhances flow velocity, in line with similar processes observed at marine-terminating glaciers. Our aim in this study is to introduce a simple model that can be used to understand the critical controls on the dynamic behaviour of glaciers as they transition from land- to lake-terminating systems. Here, we investigate the behaviour of Skaftafellsjökull in Iceland, which has undergone such a transition over the past twenty-five years. More specifically, we use the Shallow Shelf Approximation (SSA) in Elmer/Ice to model ice velocities, incorporating a water pressure-dependent friction law to model basal sliding with a simple parameterization of basal water pressure. The model successfully reproduces the observed velocity patterns, capturing the shift from downstream deceleration near the glacier terminus in 2010 to acceleration in 2018, reflecting the growing influence of the proglacial lake. We find a threshold behaviour between basal water pressure and ice velocity, whereby small increases in water pressure beyond a critical value led to strong acceleration, consistent with previous empirical observations. Furthermore, our results imply that surface thinning exerts a stronger control on the near terminus acceleration than the observed terminus retreat. Our results suggest that the modelling framework developed provides a valuable tool for simulating these complex interactions in a computationally efficient manner.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "The Cryosphere",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl124895",
-      "title": "Moment Tensor Inversion Reveals Diverse Mechanisms for Icequakes in Ross Ice Shelf Rift WR4",
-      "url": "https://doi.org/10.1029/2026gl124895",
-      "first_author": "Farzaneh Aziz Zanjani",
-      "corr_author": "A. A. Nyblade",
-      "affiliation": "Department of Earth, Environmental, and Planetary Sciences Washington University in St. Louis  St Louis MO USA",
-      "abs_zh": "",
-      "abs_original": "Prior studies have cataloged thousands of icequakes at Ross Ice Shelf (RIS) Western Rift 4 (WR4) and linked them to tidal cycles, thermal stress, and temperature fluctuations. Building on this foundation, we apply a full moment tensor inversion using Green's functions for a layered firn, ice, water and sediment model. A prominent extensional Lamb wave propagating at 2.7–3.2 km/s is identified in both observed and synthetic waveforms. Moment tensor solutions reveal crack‐opening, crack‐closing, and double‐couple mechanisms oriented subparallel or oblique to the rift. Crack‐opening and shear motions are more common than crack‐closing events. Low corner frequencies imply long, narrow rupture geometry with stress drops of ∼1 MPa for the largest events, consistent with shallow firn fracturing. These results provide the first quantitative constraints on brittle deformation at the WR4 rift and reveal diverse source mechanisms not clearly controlled by tidal or thermal forcing alone.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1038/s41561-026-02127-6",
-      "title": "An Arctic ice shelf in the Last Glacial Maximum rivalled Antarctica’s modern ice shelves",
-      "url": "https://doi.org/10.1038/s41561-026-02127-6",
-      "first_author": "N/A",
-      "corr_author": "N/A",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Nature Geoscience",
       "published": "2026"
     },
     {

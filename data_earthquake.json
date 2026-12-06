@@ -1,16 +1,16 @@
 {
-  "last_update": "2026-11-22 至 2026-11-29 15:48",
+  "last_update": "2026-11-29 至 2026-12-06 14:13",
   "topic_name": "地震研究",
-  "last_attempt_at": "2026-11-29T15:48:06+08:00",
+  "last_attempt_at": "2026-12-06T14:13:28+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 10
     },
     "arxiv": {
       "state": "fresh",
-      "last_success_at": "2026-11-29T15:48:06+08:00",
+      "last_success_at": "2026-12-06T14:13:28+08:00",
       "count": 5
     }
   },
@@ -107,6 +107,84 @@
       "published": "2026"
     },
     {
+      "id": "10.1126/sciadv.aei0163",
+      "title": "The CUTIN SYNTHASE enzyme family mediates an ancestral and conserved polymerization mechanism for cuticle formation in land plants",
+      "url": "https://doi.org/10.1126/sciadv.aei0163",
+      "first_author": "Samuel Knosp",
+      "corr_author": "Hugues Renault",
+      "affiliation": "IBMP | Institut de biologie moléculaire des plantes, CNRS, University of Strasbourg, Strasbourg, 67084, France.",
+      "abs_zh": "",
+      "abs_original": "The plant cuticle is a key adaptation acquired during the colonization of land, but the determinants of its origin remain elusive. Here, we focus on the CUTIN SYNTHASE (CUS) enzyme family that synthesizes the lipid framework of the cuticle in flowering plants. Refined phylogenetic analysis confirms that bona fide CUS homologs are found only in bryophytes and tracheophytes, the two lineages of land plants. Using the moss Physcomitrium patens , we provide evidence that CUS function is conserved across land plants spanning 500 million years of evolution. Inactivation of CUS genes in P. patens disrupts gametophore development, the first tissue to form a cuticle during the moss life cycle, and compromises cuticle integrity. We also show that Pp CUS enzymes localize to the apoplast, where they synthesize a 10,16-dihydroxyhexadecanoic acid polyester from 2-mono-(10,16-dihydroxyhexadecanoyl)glycerol. Together, our results reveal conserved CUS catalytic and physiological functions in land plants and suggest that CUS family emergence was instrumental to cuticle establishment during terrestrialization.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220260258",
+      "title": "Global Long-Period Detection and Location Using Surface-Wave Phase Compaction at the U.S. Geological Survey National Earthquake Information Center",
+      "url": "https://doi.org/10.1785/0220260258",
+      "first_author": "William L. Yeck",
+      "corr_author": "Paul Earle",
+      "affiliation": "1U.S. Geological Survey, Geologic Hazards Science Center, Denver Federal Center, Golden, Colorado, U.S.A.",
+      "abs_zh": "",
+      "abs_original": "Real-time earthquake monitoring systems principally rely on high-frequency body-wave signals, typically observed at frequencies greater than about 0.5 Hz. Although detecting and associating events from P- and S-wave arrival-time picks enables rapid event detection, some seismic sources can be missed with this approach because they may generate a lower proportion of high-frequency energy such as volcanic eruptions, landslides, and other “exotic” seismic sources (e.g., slow ruptures and glacial earthquakes). Surface waves can aid in detecting these events because surface waves are often the largest amplitude seismic phase observed at large distances. Consequently, using them in real time can complement standard procedures to ensure a more complete automatic seismic catalog. Here, we describe an automated surface-wave-based event detection and location algorithm, neic-phase-compaction, that uses a priori mapped frequency-dependent phase velocities to condense a seismic signal into a single-detection envelope at a centroid location. A peak in the stack of backprojected source–receiver envelopes defines the location and origin time of the source. The algorithm is used both to detect events using long-period Rayleigh waves and, on a single-event basis, to estimate the location of seismic sources depleted in high-frequency energy. We first outline the theory and the algorithm and then demonstrate its capabilities using synthetic data and two “exotic” sources, the 2025 Afar, Ethiopia, volcanic diking events and the 2025 Matai’an, Taiwan, landslide. We also use the algorithm to process two years of continuous seismic data (2024 and 2025) and compare the surface-wave detections and locations with the National Earthquake Information Center’s high-frequency derived seismic catalog. Results show that the neic-phase-compaction detection and association processing improves automated detection completeness and captures atypical sources.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aef2120",
+      "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome",
+      "url": "https://doi.org/10.1126/sciadv.aef2120",
+      "first_author": "Cindy Arias Pinto",
+      "corr_author": "Adam Ben-Shem",
+      "affiliation": "Université de Strasbourg, IGBMC UMR 7104 UMR-S 1258, F-67400 Illkirch, France.",
+      "abs_zh": "",
+      "abs_original": "SWI/SNF (SWItch/Sucrose Non-Fermentable) remodelers apply adenosine 5′-triphosphate (ATP) hydrolysis to slide nucleosomes. Noncanonical BAF (ncBAF) differs from other SWI/SNFs. Its structure and sliding mechanism are unknown. We solved the structure of endogenous ncBAF bound to nucleosome. The adenosine triphosphatase motor progresses from a proximal position where it strongly binds nucleosome DNA, to a distal position where interaction with the nucleosome is maintained only by an arginine anchor. Gradual dissociation from DNA along this trajectory provides a possible basis for unidirectional DNA translocation. The SnAC (Snf2 ATP Coupling) domain peels DNA from the histone octamer to assist in sliding. The nucleosome is sandwiched between the motor and subunits BCL7 and BRD9. The bromodomain of BRD9 binds close to the tail of histone H4, whereas an amino-terminal helix strongly associates with the nucleosome acidic patch. Mutating this BRD9 helix in rhabdoid cancer cells dramatically reduces their fitness. Hence, the BRD9 helix is a previously unidentified potential therapeutic target in numerous cancers where ncBAF is synthetically lethal with perturbations of the other SWI/SNFs.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1038/s41586-026-11476-6",
+      "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+      "url": "https://doi.org/10.1038/s41586-026-11476-6",
+      "first_author": "Paola Zacchi",
+      "corr_author": "Giannino Del Sal",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Nature",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220260425",
+      "title": "<i>Erratum to</i>\n                    Seismic Source Analysis of 10 August 2025 Mw 6.1 Sındırgı and 27 October 2025 Mw 6.1 Sındırgı Earthquakes (Western Anatolia Extensional Province, Türkiye) Based on Geological, Seismological, and InSAR Data",
+      "url": "https://doi.org/10.1785/0220260425",
+      "first_author": "Hasan Sözbilir",
+      "corr_author": "Mehmet Kaplan",
+      "affiliation": "1Earthquake Research and Application Center, Dokuz Eylül University, Izmir, Türkiye",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0120260172",
+      "title": "Integrated Quantitative Geologic Paleoshaking Estimates to Constrain Earthquake Source Properties in the Cascadia Subduction Zone",
+      "url": "https://doi.org/10.1785/0120260172",
+      "first_author": "Alex R. R. Grant",
+      "corr_author": "Audrey M. Dunham",
+      "affiliation": "1U.S. Geological Survey, Earthquake Science Center, Seattle, Washington, U.S.A.",
+      "abs_zh": "",
+      "abs_original": "Seismic hazard is closely tied to earthquake rupture geometries on active faults, particularly so in subduction zones where the down-dip, or landward, extent of rupture correlates strongly with onshore shaking intensities. Therefore, constraining plausible rupture geometries is critical to informing accurate scenario and long-term seismic hazard models in subduction zones. In the Cascadia subduction zone (CSZ) off the coast of western North America, no great earthquakes (Mw ∼8 to 9) have occurred in the instrumental era; therefore, observational constraints on Cascadia megathrust earthquakes rely heavily on leveraging the geologic record. Here, we seek to constrain characteristics of past earthquake ruptures and gain insight into plausible future ruptures for hazard modeling by greatly expanding the geologic data applied to CSZ paleoearthquake source characterization. We combine 238 features from four independent sets of geologic paleoshaking constraints: lacustrine deposits, landslides, liquefaction, and fragile geologic features, to test a suite of simulated Mw 8.7–9.2 full-margin CSZ megathrust ruptures for characteristics matching the margin’s most recent earthquake in 1700 C.E. Geologic paleoshaking proxies are compared to simulated ground motions, incorporating uncertainty in paleoshaking intensity estimates and age control, to produce a novel multiproxy framework for incorporating minimum and maximum shaking constraints from geologic evidence. We find a preference in the geologic paleoshaking data for deeper (i.e., further landward) and larger magnitude, ruptures to match the 1700 C.E. earthquake. This result shows that diverse geologic paleoshaking data can be integrated to provide constraints on paleoshaking and paleorupture characteristics. We provide independent support for coastal studies that have found good agreement between deeper coseismic slip and 1700 subsidence evidence and suggest that deeper ruptures in Cascadia could be an important component of seismic hazard modeling.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Bulletin of the Seismological Society of America",
+      "published": "2026"
+    },
+    {
       "id": "10.1016/j.epsl.2026.120301",
       "title": "Mapping the Australian upper mantle flow with azimuthal anisotropy from seismic full-waveform inversion",
       "url": "https://doi.org/10.1016/j.epsl.2026.120301",
@@ -120,94 +198,16 @@
       "published": "2026"
     },
     {
-      "id": "10.1126/sciadv.aec9625",
-      "title": "Selenium isotopes uncover the mechanism of the deep plate tectonic cycle in the MORB mantle",
-      "url": "https://doi.org/10.1126/sciadv.aec9625",
-      "first_author": "Stephan König",
-      "corr_author": "Carlos J. Garrido",
-      "affiliation": "Instituto Andaluz de Ciencias de la Tierra (IACT-CSIC), CSIC, Armilla, Granada, Spain.",
+      "id": "10.1785/0120260156",
+      "title": "A Duration-Based Magnitude for Fiber-Optic Seismic Monitoring in the Northeastern Italy Seismic Network",
+      "url": "https://doi.org/10.1785/0120260156",
+      "first_author": "Giuseppe Davide Chiappetta",
+      "corr_author": "Paolo Comelli",
+      "affiliation": "1National Institute of Oceanography and Applied Geophysics – OGS, Udine, Italy",
       "abs_zh": "",
-      "abs_original": "Subduction has recycled oceanic crust into Earth’s interior for billions of years, yet how deeply subducted material evolves and contributes to mantle-derived melts, such as mid-ocean ridge basalts (MORBs), remains poorly resolved. Because subducting slab-derived dehydration fluids typically produce isotopically light selenium (Se) in residual eclogites, which is transferred to mantle melts without further fractionation, Se serves as a powerful isotope-based tracer of recycled components into the mantle. Here, we present high-precision Se isotope data for recycled crust–derived garnet pyroxenites that bridge the gap between the primitive mantle and isotopically lighter MORB. Through two-stage thermodynamic modeling, we trace the reactive infiltration of eclogite-derived melts within the convective mantle, leading to the concurrent formation of subduction-derived garnet pyroxenites that preserve residual eclogite cores, both of which contribute to the mantle source of MORBs during adiabatic decompression. Our results establish a petrologically consistent and isotope-validated framework to trace the fate of subducted crust and its long-term imprint on the MORB mantle throughout the deep plate tectonic cycle.",
+      "abs_original": "Distributed acoustic sensing (DAS) is emerging as a promising technology for seismic monitoring, enabling dense spatial sampling of ground deformation using existing fiber-optic telecommunication cables. However, quantitative magnitude estimation from DAS data remains challenging because DAS amplitudes are affected by factors such as directional sensitivity, gauge-length effects and coupling conditions, making amplitude-based estimates difficult to calibrate across different fiber deployments. In this study, we explore duration magnitude (Md) as a parameter for estimating earthquake magnitude from DAS observations and assessing the robustness of this approach. The approach is inspired by the traditional duration magnitude adopted in local seismic networks, where signal duration above a noise threshold is used instead of peak amplitudes, since duration measurements are generally less sensitive to instrumental variability. The analysis is based on data recorded by the Sistema di Monitoraggio dell’Italia Nord-Orientale (SMINO)-DAS infrastructure, a regional-scale fiber-optic seismic monitoring system operating in northeastern Italy and integrated within the National Institute of Oceanography and Applied Geophysics seismic network. The infrastructure consists of about 250 km of dark telecommunication fibers monitored by Silixa iDAS interrogators, providing continuous DAS measurements over thousands of virtual channels. Using local earthquakes recorded between 2025 and 2026, we calibrated an empirical relationship between DAS signal duration and the local magnitude (ML) reported in the regional seismic catalogue. Almost 25,000 duration measurements from 160 calibration events were analyzed using a linear mixed-effects model to account for event-, path-, and channel-dependent variability, and the calibrated relationship was validated on an independent testing dataset. The results show a good agreement between Md−DAS and catalog ML for local earthquakes within the explored magnitude range (ML≲4), demonstrating that duration-based measurements can provide stable and reproducible magnitude estimates from DAS data. These findings highlight the potential of duration magnitude as a practical tool for operational DAS seismology and for integrating DAS-derived magnitudes into regional seismic monitoring systems.",
       "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aeh1374",
-      "title": "Cryo-EM reveals a transmembrane allosteric site and activation mechanism for the SERCA calcium pump",
-      "url": "https://doi.org/10.1126/sciadv.aeh1374",
-      "first_author": "Vinh H. Nguyen",
-      "corr_author": "Howard S. Young",
-      "affiliation": "Department of Biochemistry, University of Alberta, Edmonton, Alberta T6G 2H7, Canada.",
-      "abs_zh": "",
-      "abs_original": "Impaired sarco-endoplasmic reticulum Ca 2+ -ATPase (SERCA) activity contributes to defective calcium handling and cellular dysfunction in cardiovascular and metabolic diseases, yet the structural basis of small-molecule SERCA activation has remained unknown. SERCA is a ubiquitous P-type ATPase that restores cytosolic Ca 2+ to the sarco-endoplasmic reticulum and is essential for cardiac Ca 2+ cycling and cellular energy homeostasis. Here, we used cryogenic electron microscopy to define how two chemically distinct activators, CDN1163 and UM-52, enhance SERCA function. Structures at 2.6 Å and 3.1 Å resolution show that both compounds bind the same previously unrecognized activation hotspot in the transmembrane domain, a shallow groove formed by helices M3 and M4 and capped by M1. Despite limited chemical similarity, both activators share conserved interactions with Ser265 and Trp272 and stimulate Ca 2+ -dependent ATPase activity. Activator binding promotes a catalytically competent, calcium-bound E1-like conformation of SERCA that may involve altered protein-lipid interactions. These findings establish a structural framework for rational design of potent next-generation SERCA activators.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2025jb033207",
-      "title": "Finite‐Source Characterization of Small to Moderate Earthquakes: A Bayesian Inversion Framework for Full Apparent Source Spectra Beyond Corner‐Frequency Limitations",
-      "url": "https://doi.org/10.1029/2025jb033207",
-      "first_author": "Zaiwang Liu",
-      "corr_author": "Kejie Chen",
-      "affiliation": "Department of Earth and Space Sciences Southern University of Science and Technology  Shenzhen China",
-      "abs_zh": "",
-      "abs_original": "Resolving finite‐source attributes of small to moderate earthquakes is important for constraining fault properties and earthquake physics. Time‐domain approaches based on empirical Green’s function deconvolution are often sensitive to phase alignment, regularization, and observational noise. Frequency‐domain analyses provide a complementary alternative by avoiding explicit phase alignment, although the loss of phase information limits their ability to resolve complex rupture processes. Conventional frequency‐domain methods typically infer source parameters from corner‐frequency estimates using circular‐crack or line‐source models, introducing additional model‐dependent uncertainties. Motivated by the increasing availability of dense seismic arrays, we develop a Bayesian frequency‐domain inversion framework that fits station‐dependent full apparent source spectra using a six‐parameter elliptical rupture model. The method jointly estimates rupture length, width, orientation, directivity, rupture velocity, and rise time while quantifying parameter uncertainty and trade‐offs. Synthetic tests based on kinematic and dynamic rupture models show that these parameters can be constrained for relatively coherent ruptures when signal‐to‐noise ratio, frequency bandwidth, and station coverage are sufficient. Applications to four earthquakes spanning 2–6 yield finite‐source parameters broadly consistent with independent second‐order seismic‐moment and finite‐fault estimates. By fitting the full apparent spectral shape within a single source model, the proposed approach reduces reliance on sequential assumptions used to infer rupture dimensions and stress drop from corner‐frequency estimates. Under favorable observational conditions, it provides a computationally tractable and largely automated framework for constructing internally consistent catalogs of finite‐source parameters and stress drop.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Journal of Geophysical Research: Solid Earth",
-      "published": "2026"
-    },
-    {
-      "id": "10.1093/gji/ggag508",
-      "title": "From aftershocks to fluid-influenced seismicity: Nineteen years of seismic evolution following the 2004 Les Saintes earthquake (Guadeloupe)",
-      "url": "https://doi.org/10.1093/gji/ggag508",
-      "first_author": "Marie-Paule Bouin",
-      "corr_author": "Pascal Bernard",
-      "affiliation": "Université Paris Cité, Institut de physique du globe de Paris , CNRS, Paris ,",
-      "abs_zh": "",
-      "abs_original": "Summary On 21 November 2004, the Mw 6.3 Les Saintes earthquake ruptured the NW–SE-trending Roseau Fault system south of the Les Saintes archipelago (Guadeloupe, Lesser Antilles) and generated an exceptionally intense aftershock sequence. To investigate the long-term evolution of seismicity following this event, we combine a high-resolution aftershock catalogue derived from ocean-bottom seismometer (OBS) data acquired between 25 and 66 days after the mainshock, a nineteen-year seismic catalogue (2004–2023) relocated using the NonLinLoc (NLL) probabilistic location algorithm with source-specific station terms (SSST), and an analysis of repeating earthquakes. The OBS data provide a detailed image of the structures activated immediately after the mainshock. Relocated aftershocks delineate the northeast-dipping Roseau Fault down to ∼15 km depth and reveal a persistent seismic gap along its central portion, coincident with a region of limited coseismic slip in published finite-fault models of the mainshock. Repeating earthquakes are concentrated around the margins of this gap but are absent within it, suggesting a mechanically distinct fault segment. In contrast, the long-term relocated catalogue reveals the progressive emergence of a distinct mode of seismicity. While early activity was concentrated along the Roseau Fault system, seismicity subsequently migrated toward a previously weakly active Northern Segment beneath the Les Saintes islands. This segment is characterized by a dense volumetric cluster of earthquakes, persistent repeating events, and the absence of a well-defined planar fault geometry. Combined with previously reported high Vp/Vs anomalies and evidence for post-seismic hydrothermal perturbations, these observations suggest that seismicity is sustained by fluid–fault interactions within a fractured and mechanically heterogeneous crustal volume. We propose that the 2004 earthquake not only generated a classical aftershock sequence but also triggered a secondary seismic process consistent with fluid redistribution and transient fault weakening beneath the northern part of the archipelago. In addition, the southern part of the fault system, which ruptured in 2004, experienced a transient seismic burst in 2006, possibly reflecting a hydroshear transient or, if related to slow slip, a slow-slip event (SSE) of at least Mw ∼ 5. The Les Saintes sequence therefore illustrates how a moderate-to-large earthquake in a volcanic arc environment can initiate long-lived, fluid-influenced seismicity that persists for decades after the main rupture. The persistence of the central seismic gap nevertheless raises the possibility of either aseismic creep or a locked fault patch capable of future rupture, highlighting the need to better constrain seismic hazard in the Lesser Antilles.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Journal International",
-      "published": "2026"
-    },
-    {
-      "id": "10.1093/gji/ggag520",
-      "title": "Recent Seismic Swarm Activity at Laacher See Volcano (East Eifel, Germany): Insights from Multi-Disciplinary Monitoring",
-      "url": "https://doi.org/10.1093/gji/ggag520",
-      "first_author": "G Petersen",
-      "corr_author": "H Zhang",
-      "affiliation": "GFZ Helmholtz Centre for Geosciences , Potsdam ,",
-      "abs_zh": "",
-      "abs_original": "Summary The Laacher See Volcano (LSV) is the youngest explosive centre in the East Eifel Volcanic Field (EEVF). Despite a violent eruption 13 ka BP, the current depth and state of the magma reservoir are unknown. The ongoing massive release of magma-derived CO2 at the LSV indicates an active system. Since 2013, deep low-frequency (DLF) earthquakes have been detected at ∼10-45 km depth, suggesting magmatic recharge into the lower lithosphere as well as lower and middle crust. Furthermore, earthquake swarms have been observed at depths of 7 - 12 km since mid-2017, raising questions about whether magma or magmatic fluids may feed the upper-crustal reservoirs beneath the former explosive centre. Following up on these observations, a multi-sensor monitoring network has been set up in the EEVF, integrating seismic and GNSS stations, a superconducting gravimeter, and a broad range of fluid parameters. On October 9, 2025, a short-lived (&amp;lt;12 h) microseismic swarm (Mw ≤ 1.4) occurred at 8 km depth beneath the south-western LSV caldera rim. For the first time, this swarm allowed comparison of multi-sensor data. We systematically revisit seismic activity near the LSV between 01/2017 and 01/2026, developing a high-precision earthquake and moment-tensor catalogue. The in-depth analysis of the 2025 swarm shows that earthquakes were highly self-similar, activating a small seismogenic source volume (&amp;lt;0.1 km3) with oblique transtensional strike-slip mechanisms that match the first-order regional stress field, the geometry of the caldera, and assumed magma chamber of the last eruption. Notably, the short-lived 2025 swarm occurred near previously described month-long swarm sequences close to Glees in 2017, which exhibited significantly lower rates of seismicity scattered over larger areas. Based on our microseismicity analysis, we discuss signatures of fluid-controlled seismicity beneath the EEVF. Small micro-earthquake clusters occur regularly in the Ochtendung Seismic Zone SE of the LSV, likely generated by the interaction of recently discovered reservoirs at about 14 km depth and pre-existing faults above. To date, all earthquake swarms have occurred at depths between 7 km and 12 km and have not reached the inferred depth of the shallow, zoned reservoir associated with the 13 ka LSV eruption. The proposed deeper-level recharge activity is consistent with the lack of correlated transients in GNSS, fluid, or gravity data as such signals could not be associated with the 2025 seismic swarm at the LSV caldera.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Journal International",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/science.aei0507",
-      "title": "Millisecond-scale imaging of fragmented earthquake rupture by near-source fiber-optic sensing",
-      "url": "https://doi.org/10.1126/science.aei0507",
-      "first_author": "Sangwoo Han",
-      "corr_author": "Jonathan Ajo-Franklin",
-      "affiliation": "Center for Deep-Surface Coupling of Earth, Seoul, Republic of Korea.",
-      "abs_zh": "",
-      "abs_original": "Small earthquakes [i.e., those of magnitude ( M ) &lt;3] are commonly modeled as simple circular ruptures, leaving the fine-scale spatial attributes of rupture dynamics unresolved. We used near-source distributed acoustic sensing to image the millisecond-scale rupture of an M 2 earthquake within a swarm sequence in California’s Brawley Seismic Zone. Inverting fiber-derived apparent source time functions revealed two distinct rupture episodes separated by 42 milliseconds, reflecting rupture arrest followed by dynamic renucleation. Analysis of a 3-hour sequence showed adjacent, largely nonoverlapping fault patches activated in succession, forming complementary slip partitioning. These fragmented failure patterns within the M 2 rupture and its sequence limited rupture growth, consistent with the absence of a dominant mainshock. Microearthquakes, which are now accessible by fiber-optic sensing, provide direct constraints on fault mechanics across scales bridging laboratory experiments and large earthquakes.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science",
-      "published": "2026"
-    },
-    {
-      "id": "10.1093/gji/ggag519",
-      "title": "Bayesian inversion of Dʺ discontinuity properties beneath Central America using seismic array processing of shear waves",
-      "url": "https://doi.org/10.1093/gji/ggag519",
-      "first_author": "Surya Pachhai",
-      "corr_author": "Michael S Thorne",
-      "affiliation": "University of Utah Department of Geology and Geophysics, , Salt Lake City, Utah",
-      "abs_zh": "",
-      "abs_original": "Summary The lowermost mantle beneath Central and South America shows an abrupt seismic velocity change within the lowermost few hundred kilometers above the core–mantle boundary (CMB), known as the Dʺ discontinuity. Despite extensive study of the region, its physical origin remains uncertain. Past studies have extensively utilized waveform analysis of triplicated S waves interacting with the Dʺ layer (SdS), but the results vary depending on the methods considered. This study analyzes the travel time, slowness, and amplitude differences of SdS and ScS relative to the direct S-wave. This study further develops a Bayesian inversion approach to image S-wave velocity for Dʺ discontinuity along with uncertainties, using measurements obtained from array processing. After performing feasibility tests, we applied this approach to the high-quality deep earthquake data recorded by US array stations that sample the CMB beneath the Gulf of Mexico, east Pacific Ocean, and Colombia. Results reveal that the Dʺ discontinuity height above the CMB varies moderately from ∼145 km to 250 km beneath east Pacific Ocean and Colombia to the south. The inferred increase in S-wave velocity at the Dʺ discontinuity is also a moderate 2.5-4% in these regions. We found a discontinuity that is thicker, with a larger velocity increase beneath the Gulf of Mexico, consistent with previous studies but that are more uncertain due to fewer observations in this region. Comparison of 1-D models developed for this region and their prediction to the observed data shows that models derived in this study are equal to or better than most previously developed models.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Journal International",
+      "source": "Bulletin of the Seismological Society of America",
       "published": "2026"
     }
   ]
