@@ -1,16 +1,17 @@
 {
-  "last_update": "2026-11-29 至 2026-12-06 14:13",
+  "last_update": "2026-12-06 至 2026-12-13 20:01",
   "topic_name": "分布式光纤传感",
-  "last_attempt_at": "2026-12-06T14:13:28+08:00",
+  "last_attempt_at": "2026-12-13T20:01:11+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-06T14:13:28+08:00",
+      "last_success_at": "2026-12-13T20:01:11+08:00",
       "count": 10
     },
     "arxiv": {
-      "state": "fresh",
+      "state": "stale",
       "last_success_at": "2026-12-06T14:13:28+08:00",
+      "error": "HTTP 429",
       "count": 5
     }
   },
@@ -79,6 +80,45 @@
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-12-03"
+    },
+    {
+      "id": "10.1016/j.epsl.2026.120518",
+      "title": "Validation of distributed acoustic sensing for tsunami monitoring using simultaneous pressure gauge observations: A case study of the tsunami triggered by the 2025 Kamchatka earthquake",
+      "url": "https://doi.org/10.1016/j.epsl.2026.120518",
+      "first_author": "Shun Fukushima",
+      "corr_author": "Hironori Otsuka",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Earth and Planetary Science Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.5194/tc-20-7431-2026",
+      "title": "Kilometer-scale distributed temperature sensing reveals heterogeneous permafrost warming near Arctic infrastructure",
+      "url": "https://doi.org/10.5194/tc-20-7431-2026",
+      "first_author": "Xiaohang Ji",
+      "corr_author": "Anne Jensen",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "Accelerated Arctic warming is destabilizing permafrost, threatening ecosystems, infrastructure, and northern communities. Yet, permafrost thermal dynamics remain poorly characterized and highly uncertain due to sparse observations and limited representation of fine-scale heterogeneity. Here we combine kilometer-scale fiber-optic distributed temperature sensing (FODTS) with data-driven hysteresis modeling to resolve spatiotemporal variability in permafrost temperatures across disturbed and undisturbed Arctic landscapes near Utqiaġvik, Alaska. A 2 km fiber-optic array recorded continuous ground temperatures from 2021 to 2024, revealing persistent warming associated with civil infrastructure and pronounced thermal heterogeneity in patterned tundra. Ice-wedge polygon troughs consistently exhibit lower temperatures than polygon centers, highlighting the role of subsurface ice distribution in controlling ground thermal regimes. Using these observations, we develop a multivariate hysteresis model that captures lagged ground–air temperature responses and incorporates snow, precipitation, wind, atmospheric pressure, and ground surface conditions. The model accurately reproduces observed permafrost temperatures, fills observational gaps, and enables projections under future climate scenarios. Projections indicate continued warming over a 50-year projection period, with enhanced temperature increases in infrastructure areas and ice-rich terrains. Our results demonstrate the power of FODTS to resolve permafrost thermal heterogeneity at unprecedented scales and provide a transferable framework for predicting permafrost temperature dynamics in a rapidly warming Arctic.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "The Cryosphere",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220260163",
+      "title": "Earthquake Location Using Backprojection with Distributed Acoustic Sensing with Implications for Earthquake Early Warning",
+      "url": "https://doi.org/10.1785/0220260163",
+      "first_author": "Gil Noy",
+      "corr_author": "Itzhak Lior",
+      "affiliation": "1The Fredy and Nadine Herrmann Institute of Earth Sciences, The Hebrew University, Jerusalem, Israel",
+      "abs_zh": "",
+      "abs_original": "We present a backprojection-based earthquake location method tailored to distributed acoustic sensing (DAS) arrays, using short, overlapping fiber segments and a combined P–S framework. A 66 km quasi-linear fiber in Israel was repurposed as a DAS array. We divided the fiber into overlapping 5.4 km segments and backprojected P- and S-wave strain-rate recordings using a local 1D velocity model over a regional grid of potential earthquake locations. Each grid point is assigned P- and S-phase semblance, and the corresponding phase-specific origin times, associated with the timing of maximum semblance. Segment-specific P- and S-phase semblance maps and the difference between P and S origin times were combined through a weighting scheme that favors segments with spatially compact high-semblance regions. The objective is maximizing both P- and S-wave semblance and minimizing P- and S-wave origin time discrepancies. Results for three local earthquakes with varying source–array geometries reveal robust constraints on both azimuth and epicentral distance from the fiber, and demonstrate the ability to mitigate DAS-related artifacts associated with broadside sensitivity and reduced coherency. We demonstrated the potential of the approach for real-time earthquake location and showed its performance when only P-wave recordings are available, underscoring the method’s potential for future DAS-based earthquake early warning implementation.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Seismological Research Letters",
+      "published": "2026"
     },
     {
       "id": "10.1785/0220260115",
@@ -169,45 +209,6 @@
       "abs_original": "Blind fault mapping requires dense observations over large areas, and distributed acoustic sensing (DAS) provides a viable solution using dark fibers. Seismic attenuation is sensitive to fault‐related structure but relies on reliable amplitude measurements. In DAS data, amplitudes are distorted by non‐attenuation effects, including non‐uniform coupling and small‐scale heterogeneity, limiting their direct use for attenuation imaging. Here, we propose an attenuation imaging method based on ambient noise cross‐correlation functions, in which double virtual shot gathers are used to separate attenuation‐related and non‐attenuation‐related amplitude contributions. Using 6 hr of noise data, we obtain an attenuation coefficient profile along a 7.2‐km DAS array with sub‐kilometer resolution. The image reveals three strong‐attenuation zones, two of which are likely associated with fault‐related structures characterized by strong scattered waves, while the third is more likely associated with a low‐velocity structure. These results highlight the potential of DAS‐based ambient‐noise attenuation imaging for large‐scale, high‐resolution fault exploration.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026jb034065",
-      "title": "Marine Sediment Imaging With Distributed Acoustic Sensing Offshore Central Chile",
-      "url": "https://doi.org/10.1029/2026jb034065",
-      "first_author": "Clara Vernet",
-      "corr_author": "Marie Baillet",
-      "affiliation": "Université Côte d’Azur Observatoire de la Côte d’Azur CNRS IRD Géoazur  Valbonne France",
-      "abs_zh": "",
-      "abs_original": "In subduction zones, shallow crustal faults accommodate part of the tectonic deformation and modulate the distribution of marine sediments. The interplay between active faults and sedimentary basins influences seismic hazards and submarine landslides, making imaging these structures essential to constrain their geometry, physical properties, and contributions to regional geodynamic processes. Distributed acoustic sensing (DAS) offers an opportunity to passively image offshore sediments at high spatial resolution by converting submarine telecom cables into dense seismic arrays. DAS enables ambient seismic noise tomography with a hundred‐meter resolution, revealing detailed velocity structures with strong impedance contrasts and localizing diffracting structures, such as faults and basin edges. In this study, we combine different imaging techniques that rely on both ambient noise and earthquake records from over 2 years of continuous DAS data to investigate marine sediment structures offshore central Chile. We first analyze the scattered wavefields in earthquake recordings to locate structures of strong impedance contrast along the cable at sub‐kilometer scales. We then apply autocorrelation and cross‐correlation of ambient noise to associate those features with faults and basin edges that both produce scattering patterns. Finally, we analyze high‐resolution power spectral density to investigate the relationship between high‐frequency resonances, shallow sedimentary deposits, local attenuation, and basin‐edge effects, and we validate our interpretations using numerical simulations. Together, these methods reveal sedimentary accumulations within basins and fault‐related structures, consistent with regional geological constraints, demonstrating the ability of DAS to resolve fine‐scale structures and its potential for studying offshore faults, sediment dynamics, and site effects.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Journal of Geophysical Research: Solid Earth",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260056",
-      "title": "Estimation of First Year Sea Ice Thickness from Flexural-Gravity Wave Dispersion Observed by Seafloor Distributed Acoustic Sensing",
-      "url": "https://doi.org/10.1785/0220260056",
-      "first_author": "Michael G. Baker",
-      "corr_author": "Jennifer M. Frederick",
-      "affiliation": "1Sandia National Laboratories, Albuquerque, New Mexico, U.S.A.",
-      "abs_zh": "",
-      "abs_original": "Seismic methods for estimating sea ice thickness traditionally rely on surface-sited instrumentation and, consequentially, are limited in duration and spatial extent by the inherent logistical challenges of polar field deployments. We present a novel method for measuring sea ice thickness from the seafloor, utilizing distributed acoustic sensing (DAS) on a trenched seafloor telecommunications cable in the Beaufort Sea, Alaska. We apply a frequency–slowness transformation to DAS observations of flexural-gravity (FG) waves to extract phase velocity dispersion curves, which we then invert to estimate sea ice thickness using a simple grid search across ice thickness and rigidity space. We show that this method yields equivalent results for broadband FG waves generated by windstorms, hovercraft traffic, and thermal fracturing. DAS-derived estimates obtained throughout January to March 2023 are consistent with sea ice thicknesses measured at collocated ice boreholes, and with estimates from an air temperature cumulative freezing-day model. This novel method enables continuous, high resolution, multiyear seismic monitoring of sea ice thickness without the risk or burden of annual surface deployments.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260078",
-      "title": "Near-Surface Characterization Using Localized Seismic Signals Acquired by Fiber-Optic Distributed Acoustic Sensing",
-      "url": "https://doi.org/10.1785/0220260078",
-      "first_author": "Junwei Ma",
-      "corr_author": "Lipeng He",
-      "affiliation": "1Department of Ocean Science and Engineering, Southern University of Science and Technology, Shenzhen, China",
-      "abs_zh": "",
-      "abs_original": "Distributed acoustic sensing (DAS) provides unprecedentedly dense wavefield observations for high-resolution near-surface structural imaging, yet its application often relies on specific active sources or ideal noise conditions. To address this limitation, this study proposes a workflow that leverages localized seismic signals, with human footsteps used as a representative source type. Our approach integrates an object detection algorithm to automatically identify and extract footstep signals from continuous DAS recordings. We then construct datasets from numerous events, extract and stack the dispersion spectra of subarrays using multichannel analysis of surface waves, and obtain fundamental-mode surface-wave dispersion curves. Finally, the near-surface velocity structure underneath the study area is obtained. The imaging results reveal distinct velocity variations along different cable segments that are broadly consistent with outcropped geological conditions, supporting the feasibility of the workflow. This approach provides a cost-effective and environmentally adaptive imaging solution that operates without relying on conventional sources. Although demonstrated using footstep signals, the workflow may be adapted to other suitable localized anthropogenic or controlled sources, potentially expanding DAS applicability in complex settings.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
       "published": "2026"
     }
   ]

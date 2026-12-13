@@ -1,16 +1,17 @@
 {
-  "last_update": "2026-11-29 至 2026-12-06 14:13",
+  "last_update": "2026-12-06 至 2026-12-13 20:01",
   "topic_name": "地震研究",
-  "last_attempt_at": "2026-12-06T14:13:28+08:00",
+  "last_attempt_at": "2026-12-13T20:01:11+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-06T14:13:28+08:00",
+      "last_success_at": "2026-12-13T20:01:11+08:00",
       "count": 10
     },
     "arxiv": {
-      "state": "fresh",
+      "state": "stale",
       "last_success_at": "2026-12-06T14:13:28+08:00",
+      "error": "ReadTimeout",
       "count": 5
     }
   },
@@ -81,6 +82,19 @@
       "published": "2026-07-31"
     },
     {
+      "id": "10.1016/j.epsl.2026.120518",
+      "title": "Validation of distributed acoustic sensing for tsunami monitoring using simultaneous pressure gauge observations: A case study of the tsunami triggered by the 2025 Kamchatka earthquake",
+      "url": "https://doi.org/10.1016/j.epsl.2026.120518",
+      "first_author": "Shun Fukushima",
+      "corr_author": "Hironori Otsuka",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Earth and Planetary Science Letters",
+      "published": "2026"
+    },
+    {
       "id": "10.1016/j.epsl.2026.120452",
       "title": "Miocene surface uplift and moisture-source evolution resolved by stable-isotope proxies in the southern Central Andean foreland basin ( ∼ 32∘S)",
       "url": "https://doi.org/10.1016/j.epsl.2026.120452",
@@ -107,6 +121,84 @@
       "published": "2026"
     },
     {
+      "id": "10.1126/sciadv.aek3185",
+      "title": "Magnetosensitivity of amphibian morphological pigmentation is light and eye dependent and consistent with the radical pair mechanism",
+      "url": "https://doi.org/10.1126/sciadv.aek3185",
+      "first_author": "Hadi Zadeh-Haghighi",
+      "corr_author": "Christoph Simon",
+      "affiliation": "Department of Physics and Astronomy, Institute for Quantum Science and Technology, University of Calgary, Calgary, Alberta, Canada.",
+      "abs_zh": "",
+      "abs_original": "Weak magnetic fields influence a wide range of biological processes, yet the underlying mechanisms are poorly understood. The radical pair mechanism (RPM), which involves quantum spin dynamics, is a leading hypothesis. Here, we show that weak magnetic fields modulate morphological pigmentation—specifically, the number of perioptic melanophores—in Xenopus laevis tadpoles in a field strength–dependent manner. The response is light and eye dependent. The observed field strength dependence is quantitatively consistent with a radical pair model. These properties are reminiscent of the light-dependent magnetoreception that is thought to operate in migratory birds and establish amphibian pigmentation as a tractable vertebrate system for the study of radical pair quantum biology.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1029/2026gl125778",
+      "title": "Drought Propagation Over Land as a Source of Subseasonal Predictability",
+      "url": "https://doi.org/10.1029/2026gl125778",
+      "first_author": "Sudhanshu Kumar",
+      "corr_author": "Di Tian",
+      "affiliation": "Department of Crop, Soil &amp; Environmental Sciences Auburn University  Auburn AL USA",
+      "abs_zh": "",
+      "abs_original": "Drought evolves as a cascade, yet it remains unclear how subseasonal drought propagates among meteorological, soil‐moisture, runoff, and vegetation states and whether these pathways contribute to predictability. We characterize drought propagation across the contiguous United States during 1982–2024 and evaluate its contribution to subseasonal predictability. We use event coincidence analysis to identify lagged precursor‐response pathways and incorporate the strongest local and remote precursors into out‐of‐sample prediction experiments. Drought events exhibit spatially coherent precursor‐response relationships, with short meteorological‐to‐soil‐moisture and longer soil‐moisture‐to‐vegetation lags. Remote precursors substantially improve soil‐moisture drought prediction at short precursor lags, with the largest gains across the Great Plains, Midwest, and eastern United States. For vegetation drought, predictive gains persist beyond 10‐week precursor lags, whereas remote precursors add little skill for weekly runoff drought. These results identify remote precursors as a variable‐dependent source of subseasonal predictability for drought over land.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220260287",
+      "title": "Offshore Seismic Monitoring Using Wind Power Substations: System Implementation and Performance Evaluation",
+      "url": "https://doi.org/10.1785/0220260287",
+      "first_author": "Yicheng He",
+      "corr_author": "Jian Xu",
+      "affiliation": "1Jiangsu Earthquake Agency, Nanjing, Jiangsu, China",
+      "abs_zh": "",
+      "abs_original": "Shallow continental shelves are important for understanding offshore seismicity and assessing earthquake hazards to coastal regions and marine infrastructure, yet they remain poorly constrained by land-based seismic networks. Conventional offshore monitoring is difficult to sustain as a long-term real-time system because of limitations in power supply, telemetry, deployment, and maintenance. Here, we develop an infrastructure-sharing strategy that uses offshore wind-power substations as long-term seismic observation platforms. Eight offshore seismic stations along the Jiangsu coastal margin, China, were operated with continuous power and real-time telemetry through existing wind-farm communication infrastructure. Analysis of 21 months of continuous records from August 2024 to April 2026 shows that local-earthquake recording capability is useful but nonuniform, mainly controlled by station-specific platform noise, event magnitude, and source–station distance. For 23 local earthquakes with manually verified offshore arrivals, new phases from the offshore stations reduced the azimuthal gap by 8.2%, minimum station distance by 41.5%, and vertical location uncertainty by 32.7%. The stations also recorded regional and teleseismic earthquakes: of 198 cataloged events with M ≥ 6.0, 153 had identifiable P-wave arrivals at onshore reference stations, and 28 were also identifiable at one or more offshore stations. Six pretrained deep-learning phase pickers were further evaluated using 87 manually verified offshore-station arrivals, and OBSTransformer was selected for the automated workflow. Applied to the 21-month continuous waveforms, the joint offshore–onshore workflow recovered all 45 local events listed in the routine catalog and identified 95 additional earthquakes after manual quality control, 19 of which were retained only in the joint catalog under the adopted workflow. These results show that offshore wind-power substations provide practical, real-time supplementary nodes for near-field offshore seismic monitoring as well as recording regional and teleseismic events.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.5194/tc-20-7341-2026",
+      "title": "Snow depth retrieval over pan-Arctic sea ice (2012–2021) using multi-source data and machine learning models",
+      "url": "https://doi.org/10.5194/tc-20-7341-2026",
+      "first_author": "Mengmeng Li",
+      "corr_author": "Zheng Duan",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "Snow depth is a critical climate indicator and a key parameter for Arctic sea ice retrieval. In this study, we retrieve pan-Arctic snow depth from 2012 to 2021 by integrating satellite altimetry, passive microwave brightness temperatures, and multi-source ground/airborne data. Four machine learning models,Light Gradient Boosting Machine (LGBM), Multiple Linear Regression (MLR), Random Forest (RF), and Long Short-Term Memory (LSTM), are trained using altimeter-derived snow depth (ASD) for 2018–2021 and applied to generate daily and monthly 25 km products. Permutation importance indicates that snow depth and microwave gradient and polarization ratios provide complementary predictive information, with the 89 GHz polarization ratio generally more importance over multi-year ice than over first-year ice. In independent monthly OIB comparisons, MLR shows the lowest RMSE (7.19 cm) and highest correlation ( R = 0.67), whereas daily OIB and MOSAiC evaluations show complementary model behavior; MOSAiC correlations are weak for all products and do not support a definitive ranking. The four products therefore provide complementary options rather than a universally optimal retrieval. In a sea ice thickness sensitivity experiment, replacing the Modified Warren 1999 snow depth input with the retrieved snow depth reduces mean thickness bias by nearly an order of magnitude, while RMSE remains comparable among products. The resulting observationally evaluated daily and monthly 25 km snow depth datasets support Arctic sea ice and snow studies, with uncertainties that vary across ice types, seasons, and the extrapolation period.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "The Cryosphere",
+      "published": "2026"
+    },
+    {
+      "id": "10.1038/s41586-026-11515-2",
+      "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+      "url": "https://doi.org/10.1038/s41586-026-11515-2",
+      "first_author": "Ke Wang",
+      "corr_author": "Daohua Jiang",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Nature",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220260163",
+      "title": "Earthquake Location Using Backprojection with Distributed Acoustic Sensing with Implications for Earthquake Early Warning",
+      "url": "https://doi.org/10.1785/0220260163",
+      "first_author": "Gil Noy",
+      "corr_author": "Itzhak Lior",
+      "affiliation": "1The Fredy and Nadine Herrmann Institute of Earth Sciences, The Hebrew University, Jerusalem, Israel",
+      "abs_zh": "",
+      "abs_original": "We present a backprojection-based earthquake location method tailored to distributed acoustic sensing (DAS) arrays, using short, overlapping fiber segments and a combined P–S framework. A 66 km quasi-linear fiber in Israel was repurposed as a DAS array. We divided the fiber into overlapping 5.4 km segments and backprojected P- and S-wave strain-rate recordings using a local 1D velocity model over a regional grid of potential earthquake locations. Each grid point is assigned P- and S-phase semblance, and the corresponding phase-specific origin times, associated with the timing of maximum semblance. Segment-specific P- and S-phase semblance maps and the difference between P and S origin times were combined through a weighting scheme that favors segments with spatially compact high-semblance regions. The objective is maximizing both P- and S-wave semblance and minimizing P- and S-wave origin time discrepancies. Results for three local earthquakes with varying source–array geometries reveal robust constraints on both azimuth and epicentral distance from the fiber, and demonstrate the ability to mitigate DAS-related artifacts associated with broadside sensitivity and reduced coherency. We demonstrated the potential of the approach for real-time earthquake location and showed its performance when only P-wave recordings are available, underscoring the method’s potential for future DAS-based earthquake early warning implementation.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
       "id": "10.1126/sciadv.aei0163",
       "title": "The CUTIN SYNTHASE enzyme family mediates an ancestral and conserved polymerization mechanism for cuticle formation in land plants",
       "url": "https://doi.org/10.1126/sciadv.aei0163",
@@ -117,97 +209,6 @@
       "abs_original": "The plant cuticle is a key adaptation acquired during the colonization of land, but the determinants of its origin remain elusive. Here, we focus on the CUTIN SYNTHASE (CUS) enzyme family that synthesizes the lipid framework of the cuticle in flowering plants. Refined phylogenetic analysis confirms that bona fide CUS homologs are found only in bryophytes and tracheophytes, the two lineages of land plants. Using the moss Physcomitrium patens , we provide evidence that CUS function is conserved across land plants spanning 500 million years of evolution. Inactivation of CUS genes in P. patens disrupts gametophore development, the first tissue to form a cuticle during the moss life cycle, and compromises cuticle integrity. We also show that Pp CUS enzymes localize to the apoplast, where they synthesize a 10,16-dihydroxyhexadecanoic acid polyester from 2-mono-(10,16-dihydroxyhexadecanoyl)glycerol. Together, our results reveal conserved CUS catalytic and physiological functions in land plants and suggest that CUS family emergence was instrumental to cuticle establishment during terrestrialization.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260258",
-      "title": "Global Long-Period Detection and Location Using Surface-Wave Phase Compaction at the U.S. Geological Survey National Earthquake Information Center",
-      "url": "https://doi.org/10.1785/0220260258",
-      "first_author": "William L. Yeck",
-      "corr_author": "Paul Earle",
-      "affiliation": "1U.S. Geological Survey, Geologic Hazards Science Center, Denver Federal Center, Golden, Colorado, U.S.A.",
-      "abs_zh": "",
-      "abs_original": "Real-time earthquake monitoring systems principally rely on high-frequency body-wave signals, typically observed at frequencies greater than about 0.5 Hz. Although detecting and associating events from P- and S-wave arrival-time picks enables rapid event detection, some seismic sources can be missed with this approach because they may generate a lower proportion of high-frequency energy such as volcanic eruptions, landslides, and other “exotic” seismic sources (e.g., slow ruptures and glacial earthquakes). Surface waves can aid in detecting these events because surface waves are often the largest amplitude seismic phase observed at large distances. Consequently, using them in real time can complement standard procedures to ensure a more complete automatic seismic catalog. Here, we describe an automated surface-wave-based event detection and location algorithm, neic-phase-compaction, that uses a priori mapped frequency-dependent phase velocities to condense a seismic signal into a single-detection envelope at a centroid location. A peak in the stack of backprojected source–receiver envelopes defines the location and origin time of the source. The algorithm is used both to detect events using long-period Rayleigh waves and, on a single-event basis, to estimate the location of seismic sources depleted in high-frequency energy. We first outline the theory and the algorithm and then demonstrate its capabilities using synthetic data and two “exotic” sources, the 2025 Afar, Ethiopia, volcanic diking events and the 2025 Matai’an, Taiwan, landslide. We also use the algorithm to process two years of continuous seismic data (2024 and 2025) and compare the surface-wave detections and locations with the National Earthquake Information Center’s high-frequency derived seismic catalog. Results show that the neic-phase-compaction detection and association processing improves automated detection completeness and captures atypical sources.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aef2120",
-      "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome",
-      "url": "https://doi.org/10.1126/sciadv.aef2120",
-      "first_author": "Cindy Arias Pinto",
-      "corr_author": "Adam Ben-Shem",
-      "affiliation": "Université de Strasbourg, IGBMC UMR 7104 UMR-S 1258, F-67400 Illkirch, France.",
-      "abs_zh": "",
-      "abs_original": "SWI/SNF (SWItch/Sucrose Non-Fermentable) remodelers apply adenosine 5′-triphosphate (ATP) hydrolysis to slide nucleosomes. Noncanonical BAF (ncBAF) differs from other SWI/SNFs. Its structure and sliding mechanism are unknown. We solved the structure of endogenous ncBAF bound to nucleosome. The adenosine triphosphatase motor progresses from a proximal position where it strongly binds nucleosome DNA, to a distal position where interaction with the nucleosome is maintained only by an arginine anchor. Gradual dissociation from DNA along this trajectory provides a possible basis for unidirectional DNA translocation. The SnAC (Snf2 ATP Coupling) domain peels DNA from the histone octamer to assist in sliding. The nucleosome is sandwiched between the motor and subunits BCL7 and BRD9. The bromodomain of BRD9 binds close to the tail of histone H4, whereas an amino-terminal helix strongly associates with the nucleosome acidic patch. Mutating this BRD9 helix in rhabdoid cancer cells dramatically reduces their fitness. Hence, the BRD9 helix is a previously unidentified potential therapeutic target in numerous cancers where ncBAF is synthetically lethal with perturbations of the other SWI/SNFs.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1038/s41586-026-11476-6",
-      "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-      "url": "https://doi.org/10.1038/s41586-026-11476-6",
-      "first_author": "Paola Zacchi",
-      "corr_author": "Giannino Del Sal",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Nature",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260425",
-      "title": "<i>Erratum to</i>\n                    Seismic Source Analysis of 10 August 2025 Mw 6.1 Sındırgı and 27 October 2025 Mw 6.1 Sındırgı Earthquakes (Western Anatolia Extensional Province, Türkiye) Based on Geological, Seismological, and InSAR Data",
-      "url": "https://doi.org/10.1785/0220260425",
-      "first_author": "Hasan Sözbilir",
-      "corr_author": "Mehmet Kaplan",
-      "affiliation": "1Earthquake Research and Application Center, Dokuz Eylül University, Izmir, Türkiye",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0120260172",
-      "title": "Integrated Quantitative Geologic Paleoshaking Estimates to Constrain Earthquake Source Properties in the Cascadia Subduction Zone",
-      "url": "https://doi.org/10.1785/0120260172",
-      "first_author": "Alex R. R. Grant",
-      "corr_author": "Audrey M. Dunham",
-      "affiliation": "1U.S. Geological Survey, Earthquake Science Center, Seattle, Washington, U.S.A.",
-      "abs_zh": "",
-      "abs_original": "Seismic hazard is closely tied to earthquake rupture geometries on active faults, particularly so in subduction zones where the down-dip, or landward, extent of rupture correlates strongly with onshore shaking intensities. Therefore, constraining plausible rupture geometries is critical to informing accurate scenario and long-term seismic hazard models in subduction zones. In the Cascadia subduction zone (CSZ) off the coast of western North America, no great earthquakes (Mw ∼8 to 9) have occurred in the instrumental era; therefore, observational constraints on Cascadia megathrust earthquakes rely heavily on leveraging the geologic record. Here, we seek to constrain characteristics of past earthquake ruptures and gain insight into plausible future ruptures for hazard modeling by greatly expanding the geologic data applied to CSZ paleoearthquake source characterization. We combine 238 features from four independent sets of geologic paleoshaking constraints: lacustrine deposits, landslides, liquefaction, and fragile geologic features, to test a suite of simulated Mw 8.7–9.2 full-margin CSZ megathrust ruptures for characteristics matching the margin’s most recent earthquake in 1700 C.E. Geologic paleoshaking proxies are compared to simulated ground motions, incorporating uncertainty in paleoshaking intensity estimates and age control, to produce a novel multiproxy framework for incorporating minimum and maximum shaking constraints from geologic evidence. We find a preference in the geologic paleoshaking data for deeper (i.e., further landward) and larger magnitude, ruptures to match the 1700 C.E. earthquake. This result shows that diverse geologic paleoshaking data can be integrated to provide constraints on paleoshaking and paleorupture characteristics. We provide independent support for coastal studies that have found good agreement between deeper coseismic slip and 1700 subsidence evidence and suggest that deeper ruptures in Cascadia could be an important component of seismic hazard modeling.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Bulletin of the Seismological Society of America",
-      "published": "2026"
-    },
-    {
-      "id": "10.1016/j.epsl.2026.120301",
-      "title": "Mapping the Australian upper mantle flow with azimuthal anisotropy from seismic full-waveform inversion",
-      "url": "https://doi.org/10.1016/j.epsl.2026.120301",
-      "first_author": "Ömer Bodur",
-      "corr_author": "Hejun Zhu",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Earth and Planetary Science Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0120260156",
-      "title": "A Duration-Based Magnitude for Fiber-Optic Seismic Monitoring in the Northeastern Italy Seismic Network",
-      "url": "https://doi.org/10.1785/0120260156",
-      "first_author": "Giuseppe Davide Chiappetta",
-      "corr_author": "Paolo Comelli",
-      "affiliation": "1National Institute of Oceanography and Applied Geophysics – OGS, Udine, Italy",
-      "abs_zh": "",
-      "abs_original": "Distributed acoustic sensing (DAS) is emerging as a promising technology for seismic monitoring, enabling dense spatial sampling of ground deformation using existing fiber-optic telecommunication cables. However, quantitative magnitude estimation from DAS data remains challenging because DAS amplitudes are affected by factors such as directional sensitivity, gauge-length effects and coupling conditions, making amplitude-based estimates difficult to calibrate across different fiber deployments. In this study, we explore duration magnitude (Md) as a parameter for estimating earthquake magnitude from DAS observations and assessing the robustness of this approach. The approach is inspired by the traditional duration magnitude adopted in local seismic networks, where signal duration above a noise threshold is used instead of peak amplitudes, since duration measurements are generally less sensitive to instrumental variability. The analysis is based on data recorded by the Sistema di Monitoraggio dell’Italia Nord-Orientale (SMINO)-DAS infrastructure, a regional-scale fiber-optic seismic monitoring system operating in northeastern Italy and integrated within the National Institute of Oceanography and Applied Geophysics seismic network. The infrastructure consists of about 250 km of dark telecommunication fibers monitored by Silixa iDAS interrogators, providing continuous DAS measurements over thousands of virtual channels. Using local earthquakes recorded between 2025 and 2026, we calibrated an empirical relationship between DAS signal duration and the local magnitude (ML) reported in the regional seismic catalogue. Almost 25,000 duration measurements from 160 calibration events were analyzed using a linear mixed-effects model to account for event-, path-, and channel-dependent variability, and the calibrated relationship was validated on an independent testing dataset. The results show a good agreement between Md−DAS and catalog ML for local earthquakes within the explored magnitude range (ML≲4), demonstrating that duration-based measurements can provide stable and reproducible magnitude estimates from DAS data. These findings highlight the potential of duration magnitude as a practical tool for operational DAS seismology and for integrating DAS-derived magnitudes into regional seismic monitoring systems.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Bulletin of the Seismological Society of America",
       "published": "2026"
     }
   ]

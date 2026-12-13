@@ -1,16 +1,17 @@
 {
-  "last_update": "2026-11-29 至 2026-12-06 14:13",
+  "last_update": "2026-12-06 至 2026-12-13 20:01",
   "topic_name": "人工智能",
-  "last_attempt_at": "2026-12-06T14:13:28+08:00",
+  "last_attempt_at": "2026-12-13T20:01:11+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-06T14:13:28+08:00",
+      "last_success_at": "2026-12-13T20:01:11+08:00",
       "count": 10
     },
     "arxiv": {
-      "state": "fresh",
+      "state": "stale",
       "last_success_at": "2026-12-06T14:13:28+08:00",
+      "error": "ReadTimeout",
       "count": 5
     }
   },
@@ -40,6 +41,84 @@
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-02-10"
+    },
+    {
+      "id": "10.1126/sciadv.aej4669",
+      "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
+      "url": "https://doi.org/10.1126/sciadv.aej4669",
+      "first_author": "Tang Li",
+      "corr_author": "Demetra Yancopoulos",
+      "affiliation": "Research Center of Coastal and Urban Geotechnical Engineering, Zhejiang University, Hangzhou 310058, China.",
+      "abs_zh": "",
+      "abs_original": "Predicting the El Niño–Southern Oscillation (ENSO) at multiyear lead times remains challenging, particularly because forecasts must cross several spring predictability barriers (SPBs). Although recent data-driven and physical models have substantially improved ENSO prediction, none can currently provide robust multiyear predictions across consecutive predictability barriers. Here, we introduce DeepENSO, a deep learning model that predicts three-dimensional (3D) temperature fields in the tropical oceans while incorporating the physics of the extended nonlinear recharge oscillator (XRO). DeepENSO produces skillful ENSO forecasts at lead times of up to 24 to 26 months, successfully crossing SPBs twice for all initialization seasons between 1982 and 2025. The model also accurately captures the 3D evolution of upper-ocean temperature. Furthermore, by representing interbasin coupling, the model provides long-lead predictions of other tropical climate modes, including tropical North Atlantic variability (14 months), the Atlantic Niño (6 months), and the Indian Ocean Dipole (8 months). Last, DeepENSO is able to forecast the development of El Niño conditions in 2026 two years in advance.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aej4830",
+      "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks",
+      "url": "https://doi.org/10.1126/sciadv.aej4830",
+      "first_author": "Fabiana Taglietti",
+      "corr_author": "Jack C. Gartside",
+      "affiliation": "Department of Materials Science, University of Milano-Bicocca, 20125 Milan, Italy.",
+      "abs_zh": "",
+      "abs_original": "Physical neural networks typically train linear synaptic weights while leaving device nonlinearities fixed. We show the opposite—by training the synaptic nonlinearity itself, as in Kolmogorov-Arnold network (KAN) architectures, we yield markedly higher task performance per physical resource and improved performance–parameter scaling than conventional linear weight networks. We experimentally realize physical KANs in silicon-on-insulator devices we term “synaptic nonlinear elements” (SYNEs), operating at room temperature, microampere currents, 2-megahertz speeds, and ∼750 femtojoules per single-device nonlinear operation, with no observed degradation over months-long timescales. We implement physical KAN computation in a time-multiplexed scheme across nonlinear function regression, classification, and prediction of lithium-ion battery dynamics from noisy sensor data. Physical KANs outperform equivalently parameterized multilayer perceptrons across a range of tasks, with up to two orders of magnitude fewer parameters. These results establish learned physical nonlinearity as a hardware-native computational primitive for compact and efficient learning systems and SYNE devices as effective substrates for heterogeneous nonlinear computing.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1093/gji/ggag540",
+      "title": "A two-stage machine learning framework for multimodal inversion of surface-wave dispersion curves",
+      "url": "https://doi.org/10.1093/gji/ggag540",
+      "first_author": "Xingjian Kuang",
+      "corr_author": "Lei Zhu",
+      "affiliation": "School of Earth and Space Science and Technology, Wuhan University , 430072 Wuhan ,",
+      "abs_zh": "",
+      "abs_original": "Summary The near-surface shear-wave velocity is an important parameter in environmental and engineering geophysical investigations. Conventional multimodal surface-wave inversion usually requires the mode orders to be assigned to each picked dispersion curve, while incorrect mode identification leads to incorrect inversion results. To overcome this problem, this paper proposes a two-stage machine-learning inversion framework. In the first stage, a set of fundamental-mode dispersion curves is used to predict the lower and upper bounds of the corresponding 1-D S-wave velocity models, thereby defining a model space for the second stage. In the second stage, candidate models and their synthetic multimodal dispersion curves are selected from a preconstructed database for mode identification and small-sample dataset construction. A lightweight neural network is then trained using this dataset for the estimation of final S-wave velocity models. In this way, automatic mode-order identification and inversion of multimodal surface-wave dispersion curves are achieved. Numerical examples show that the proposed method can effectively identify the mode orders of multimodal dispersion curves and obtain accurate near-surface S-wave velocity models. Field data results further verify the applicability of the method to multimodal dispersion curves. In particular, the method can also identify mode orders and maintain a stable inversion process when mode skipping occurs. Moreover, the second-stage small-sample training improves the robustness of the framework against errors in the first-stage predicted velocity bounds.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Journal International",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aei2799",
+      "title": "Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline",
+      "url": "https://doi.org/10.1126/sciadv.aei2799",
+      "first_author": "Alexandros G. Kokkosis",
+      "corr_author": "Elias Pavlopoulos",
+      "affiliation": "Velocigene, Regeneron Pharmaceuticals, Tarrytown, NY, USA.",
+      "abs_zh": "",
+      "abs_original": "Age-related memory loss is a major public health concern, yet the molecular mechanisms linking learning-dependent transcription, cellular vulnerability, and cognitive impairment remain incompletely understood. We present a single-nucleus transcriptomic atlas of ∼0.63 million cells from the hippocampal formation, enriched for learning-induced memory traces and capturing early (1 hour) and late (5 hours) learning-induced programs in young mice and in aged mice with moderate to severe memory deficits. Learning elicits discrete neuronal cell-state transitions and temporally distinct molecular programs. Aging disrupts these programs in proportion to memory-impairment severity, primarily affecting excitatory neurons, oligodendroglia, and microglia. Memory-associated genes were dysregulated at the basal state or upon learning, while a substantial, previously unrecognized subset exhibited basal-state alterations that compromised their learning-induced responsiveness. By ranking genes according to correlation with memory performance and inferring cell-cell interaction networks, we identify candidate molecular and intercellular pathways linking hippocampal aging to cognitive decline.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1029/2026gl126762",
+      "title": "Dynamic Prediction of Global ECH Waves in the Magnetosphere Using a Novel Two‐Stage Deep Learning Model",
+      "url": "https://doi.org/10.1029/2026gl126762",
+      "first_author": "Yunxiang Chen",
+      "corr_author": "Chang Yang",
+      "affiliation": "School of Physics and Electronic Sciences Changsha University of Science and Technology  Changsha China",
+      "abs_zh": "",
+      "abs_original": "Electron Cyclotron Harmonic (ECH) waves play a crucial role in magnetospheric dynamics by scattering energetic electrons and contributing to auroral precipitation. This study develops a novel two‐stage deep learning model to predict the occurrence and amplitude of these waves. The model integrates an attention‐based Long Short‐Term Memory (LSTM) network to extract temporal features from multi‐resolution geomagnetic index sequences, combined with spatial location parameters. A classification network and a regression network, sharing these feature extraction modules, were trained and tested using Van Allen Probes data from 2013 to 2019. The model demonstrated accurate classification and reliable regression. Reproduction of ECH wave activity during the geomagnetic storm in January 2015 showed that the model faithfully reproduces both its amplitude and spatial distribution throughout the storm's main and recovery phases. The proposed framework provides a generalizable approach for the modeling of space plasma waves, contributing to more accurate prediction of space weather.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.5194/tc-20-7341-2026",
+      "title": "Snow depth retrieval over pan-Arctic sea ice (2012–2021) using multi-source data and machine learning models",
+      "url": "https://doi.org/10.5194/tc-20-7341-2026",
+      "first_author": "Mengmeng Li",
+      "corr_author": "Zheng Duan",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "Snow depth is a critical climate indicator and a key parameter for Arctic sea ice retrieval. In this study, we retrieve pan-Arctic snow depth from 2012 to 2021 by integrating satellite altimetry, passive microwave brightness temperatures, and multi-source ground/airborne data. Four machine learning models,Light Gradient Boosting Machine (LGBM), Multiple Linear Regression (MLR), Random Forest (RF), and Long Short-Term Memory (LSTM), are trained using altimeter-derived snow depth (ASD) for 2018–2021 and applied to generate daily and monthly 25 km products. Permutation importance indicates that snow depth and microwave gradient and polarization ratios provide complementary predictive information, with the 89 GHz polarization ratio generally more importance over multi-year ice than over first-year ice. In independent monthly OIB comparisons, MLR shows the lowest RMSE (7.19 cm) and highest correlation ( R = 0.67), whereas daily OIB and MOSAiC evaluations show complementary model behavior; MOSAiC correlations are weak for all products and do not support a definitive ranking. The four products therefore provide complementary options rather than a universally optimal retrieval. In a sea ice thickness sensitivity experiment, replacing the Modified Warren 1999 snow depth input with the retrieved snow depth reduces mean thickness bias by nearly an order of magnitude, while RMSE remains comparable among products. The resulting observationally evaluated daily and monthly 25 km snow depth datasets support Arctic sea ice and snow studies, with uncertainties that vary across ice types, seasons, and the extrapolation period.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "The Cryosphere",
+      "published": "2026"
     },
     {
       "id": "10.1029/2026gl126485",
@@ -91,84 +170,6 @@
       "abs_original": "",
       "abstract_status": "missing",
       "source": "Earth and Planetary Science Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1016/j.epsl.2026.120368",
-      "title": "Global seamount detection using machine learning",
-      "url": "https://doi.org/10.1016/j.epsl.2026.120368",
-      "first_author": "Zhenyu Wang",
-      "corr_author": "Anthony B. Watts",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Earth and Planetary Science Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1038/d41586-026-03882-7",
-      "title": "Biologists are learning to love quantum computers. Here’s why",
-      "url": "https://doi.org/10.1038/d41586-026-03882-7",
-      "first_author": "Michael Brooks",
-      "corr_author": "Michael Brooks",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Nature",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2025jb033690",
-      "title": "Revealing a Doublet Moho Beneath the Songliao Basin Using a Physics‐Guided Deep Learning Approach for Passive Seismic Body Wave Detection",
-      "url": "https://doi.org/10.1029/2025jb033690",
-      "first_author": "Xin Fang",
-      "corr_author": "Meiwen Chen",
-      "affiliation": "State Key Laboratory of Opto‐Electronic Information Acquisition and Protection Technology Anhui University  Hefei China",
-      "abs_zh": "",
-      "abs_original": "Resolving the deep crustal architecture of the Songliao Basin is critical for understanding the mechanisms of Mesozoic lithospheric thinning, yet traditional seismic methods often fail to resolve fine‐scale structures like the Moho due to sediment reverberations or limited coverage. To overcome these limitations, we introduce SeisDualNet, a novel dual‐input deep learning framework designed to extract weak body‐wave signals from surface‐wave‐dominated passive seismic noise. By employing a physics‐guided training strategy with Hybrid data sets, the model mitigates the scarcity of high‐quality labels and improves body‐wave classification performance on field data. Applying SeisDualNet to 14.9 days of passive data from the Songke‐2 well site successfully yielded a high‐resolution deep reflection profile extending to 16 s two‐way travel time. The fidelity of this imaging method is ultimately highlighted by its revelation of a distinct “Doublet Moho” structure—two coherent reflectors at 10.5 and 11.4 s two‐way travel time which are otherwise obscured in conventional brute‐force stacks. We interpret this feature as a 3‐km‐thick Crust‐Mantle Transition Zone that may be related to magmatic underplating associated with the Cretaceous extension driven by the Paleo‐Pacific Plate rollback. This result demonstrates that our deep learning‐enhanced workflow provides a reliable, cost‐effective pathway for uncovering complex lithospheric modifications.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Journal of Geophysical Research: Solid Earth",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026jb034281",
-      "title": "Multitechnique Deep Seismic Imaging of the Petit‐Spot Volcanoes Province in the Japan Trench Area From Wide‐Angle OBS Data",
-      "url": "https://doi.org/10.1029/2026jb034281",
-      "first_author": "Andrzej Górszczyk",
-      "corr_author": "Serge Sambolian",
-      "affiliation": "Institute of Geophysics Polish Academy of Sciences  Warsaw Poland",
-      "abs_zh": "",
-      "abs_original": "Petit‐spot volcanoes form on top of bending oceanic lithosphere near subduction trenches and provide a window into melt migration and crustal‐scale deformation in intraplate settings. Despite extensive geological and geochemical studies, the deep‐crustal structures associated with petit‐spot formation remain poorly constrained. In this study, we leverage a multi‐technique seismic imaging analysis of dense wide‐angle ocean‐bottom seismometer data acquired in the outer‐rise region of the Japan Trench. Our workflow is designed to make comprehensive use of the seismic information recorded in wide‐angle data set. It integrates first‐arrival traveltime tomography, followed by full‐waveform inversion to produce a high‐resolution P‐wave velocity model of the crust and upper mantle. The velocity model is further validated and interpreted using reverse‐time migration and kinematic migration, which provide complementary reflectivity images and structural constraints. The resulting models resolve the sedimentary cover, oceanic crust, Moho discontinuity, and the uppermost mantle. In addition, we identify several faults and fault‐zone structures extending from the seafloor or abyssal hill morphology down to the Moho and below. The strong agreement among velocity anomalies, reflectivity images, and migrated reflector geometries indicates that some of these structures represent preexisting lithosphere‐scale pseudofault system associated with fossilized propagating‐spreading ridge. These structures may have provided mechanically weak pathways for fluid and magma migration, with plate‐bending–related extensional stresses potentially enhancing their permeability and facilitating petit‐spot volcanism.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Journal of Geophysical Research: Solid Earth",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aeh7643",
-      "title": "Visual learning through auditory reactivation during wakefulness and sleep",
-      "url": "https://doi.org/10.1126/sciadv.aeh7643",
-      "first_author": "Musi Xie",
-      "corr_author": "Xilin Zhang",
-      "affiliation": "Key Laboratory of Brain, Cognition and Education Sciences, Ministry of Education, South China Normal University, 510631 Guangzhou, China.",
-      "abs_zh": "",
-      "abs_original": "Visual learning, like other kinds of learning, has classically been attributed to intensive, active training; however, whether it can be achieved via effortless, passive reactivation remains unresolved. Here, we triggered targeted reactivation using auditory tones that had acquired contextual meaning through preceding visual–auditory associative learning. Re-exposure to learned tones improved subsequent visual performance during both wakefulness and slow-wave sleep. Wake reactivation matched training in both improvement and improvement per trial, whereas sleep reactivation surpassed both wake reactivation and training. By contrast, re-exposure to unlearned tones impaired performance only during slow-wave sleep. Reactivation-induced improvement and impairment were strictly orientation- and location-specific and were associated with a convergent auditory–visual coupling pathway. Beyond this shared pathway, auditory reactivation during wakefulness and sleep unfolded through distinct coupling architectures linking sensory and higher-order cortical regions. Collectively, our findings establish auditory reactivation as a highly efficient route to visual learning, identify sleep as its most potent state, and reveal a double-edged, state-dependent neuroplastic architecture.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/sciadv.aef0400",
-      "title": "Ultra-generalized hologram synthesis via domain-adaptive wavefront learning",
-      "url": "https://doi.org/10.1126/sciadv.aef0400",
-      "first_author": "Runze Zhu",
-      "corr_author": "Hong-Bo Sun",
-      "affiliation": "State Key Laboratory of Precision Measurement Technology and Instruments, Department of Precision Instrument, Tsinghua University, Beijing 100084, China.",
-      "abs_zh": "",
-      "abs_original": "Deep learning–based computer-generated holography is essential for creating lifelike three-dimensional (3D) visuals in extended reality and immersive human-digital interaction. However, current data-driven approaches predominantly rely on a 3D-solution search strategy that couples scene representation with physical parameters. This paradigm leads to physical overfitting, restricting models to fixed wavelengths and depths and preventing generalization across diverse 3D data formats. Here, we report a 2D-solution search technique, wavefront-aware neural encoding (WNE). This method is a universal framework that overcomes these limitations via domain-adaptive wavefront learning. By compensating for feature distribution shifts induced by varying data formats and physical parameters, WNE maps various wavefronts into a unified feature domain compatible with a frozen, pretrained encoder. This mechanism enables ultra-generalized hologram synthesis: A single pretrained network can encode high-fidelity phase-only holograms for diverse 3D representations, from conventional layer-based data to emerging Gaussian splatting. Outperforming previous analytical and neural encoding methods in image quality, WNE establishes a robust, plug-and-play engine for diverse holographic applications.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science Advances",
       "published": "2026"
     },
     {
