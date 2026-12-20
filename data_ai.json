@@ -1,17 +1,16 @@
 {
-  "last_update": "2026-12-06 至 2026-12-13 20:01",
+  "last_update": "2026-12-13 至 2026-12-20 11:56",
   "topic_name": "人工智能",
-  "last_attempt_at": "2026-12-13T20:01:11+08:00",
+  "last_attempt_at": "2026-12-20T11:56:34+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-13T20:01:11+08:00",
+      "last_success_at": "2026-12-20T11:56:34+08:00",
       "count": 10
     },
     "arxiv": {
-      "state": "stale",
-      "last_success_at": "2026-12-06T14:13:28+08:00",
-      "error": "ReadTimeout",
+      "state": "fresh",
+      "last_success_at": "2026-12-20T11:56:34+08:00",
       "count": 5
     }
   },
@@ -41,6 +40,71 @@
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-02-10"
+    },
+    {
+      "id": "10.1126/sciadv.aeh9050",
+      "title": "D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis",
+      "url": "https://doi.org/10.1126/sciadv.aeh9050",
+      "first_author": "Runze Chen",
+      "corr_author": "Min Liu",
+      "affiliation": "School of Artificial Intelligence and Robotics, Hunan University, Changsha, China.",
+      "abs_zh": "",
+      "abs_original": "Understanding the organizational principles of neural circuits requires quantitative mapping of neuronal morphology and connectivity across the whole brain. However, the rapid growth of petabyte-scale, submicron-resolution imaging datasets has outpaced existing semi-automated reconstruction tools, which remain labor-intensive and prone to subjective errors. Here, we present deep learning-based large-scale neuron automatic reconstruction (D-LSNAR), a fully automated framework for reconstructing continuous morphologies of individual neurons from whole-brain fluorescence microscopy images for multiscale neuroanatomical analysis. Applied to mouse whole-brain datasets, D-LSNAR achieves a skeleton-matching precision of 0.85 relative to expert manual reconstructions and a mean reconstruction throughput of 14.21 mm/h. D-LSNAR enables quantitative analysis of neuronal morphology and connectivity, revealing region-specific morphological diversity and brain-wide projection maps of neuronal somas and neurites, and providing a scalable framework for whole-brain neuroanatomical analysis.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aem9401",
+      "title": "Tree rings show global CO\n                    <sub>2</sub>\n                    -driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901",
+      "url": "https://doi.org/10.1126/sciadv.aem9401",
+      "first_author": "Marja Haagsma",
+      "corr_author": "Christopher J. Still",
+      "affiliation": "Department of Biological and Ecological Engineering, Oregon State University, Corvallis, OR 97331, USA.",
+      "abs_zh": "",
+      "abs_original": "Forests play a vital role in regulating global carbon and water cycles, but long-term physiological responses to rising carbon dioxide (CO 2 ) and climate change remain poorly quantified. Increases in water-use efficiency (WUE) have been widely reported, yet the contributions of photosynthesis and stomatal conductance remain poorly constrained. To disentangle the drivers of increasing WUE, we constrained a mechanistic photosynthesis model using tree-ring carbon isotopes and climate reanalysis to reconstruct photosynthesis, stomatal conductance, and transpiration since 1901 across 140 tree species worldwide. We find that photosynthesis increased by 25% and accounted for more than 60% of the gains in both intrinsic and actual WUE, whereas the Community Land Model 5 predicts a 3% decline in leaf-level photosynthesis. This discrepancy suggests that terrestrial biosphere models may underestimate long-term increases in leaf-level photosynthesis under rising atmospheric CO 2 , highlighting the value of isotope-derived physiological constraints for evaluating model responses.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1038/d41586-026-04106-8",
+      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "url": "https://doi.org/10.1038/d41586-026-04106-8",
+      "first_author": "Mohana Basu",
+      "corr_author": "Rachel Fieldhouse",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Nature",
+      "published": "2026"
+    },
+    {
+      "id": "10.1126/sciadv.aed1983",
+      "title": "Activity-dependent node of Ranvier shortening and myelin increases enhance thalamocortical synchrony in motor learning",
+      "url": "https://doi.org/10.1126/sciadv.aed1983",
+      "first_author": "Shouta Sugio",
+      "corr_author": "Hiroaki Wake",
+      "affiliation": "Department of Anatomy and Molecular Cell Biology, Nagoya University Graduate School of Medicine, Nagoya, Aichi 466-8550, Japan.",
+      "abs_zh": "",
+      "abs_original": "How adaptive myelination is related to synchronization of the neural activity inherent in learning and its potential underlying cellular mechanisms remain unclear. We conducted this study to test whether adaptive myelination in the cortex regulates the timing and synchrony of neural inputs that occur during learning. Using in vivo imaging, electrophysiology, and immunohistochemistry, we demonstrated that motor learning induces activity-dependent shortening of the nodes of Ranvier (NORs) in thalamocortical afferent axons, enhanced conduction speed, synchrony of afferent inputs, and greater cortical responses. We developed a molecular construct to disrupt local myelin basic protein (MBP) translation and demonstrated that activity-dependent MBP translation in oligodendrocytes drives these changes in NOR length and circuit synchrony. Our findings identify MBP-driven NOR plasticity accompanying myelin sheath thickening and represent another mechanism by which oligodendrocytes fine-tune conduction timing to support learning-related neural synchrony. Impairment of such synchrony has been shown in various psychiatric diseases.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Science Advances",
+      "published": "2026"
+    },
+    {
+      "id": "10.1029/2026gl122113",
+      "title": "Climate Warming and Drying Intensify Asian Dust Hazards: Driving Factors and Deep Learning Projections",
+      "url": "https://doi.org/10.1029/2026gl122113",
+      "first_author": "Wei Wang",
+      "corr_author": "Xin Huang",
+      "affiliation": "Nanjing‐Helsinki Institute in Atmospheric and Earth System Sciences Nanjing University  Suzhou China",
+      "abs_zh": "",
+      "abs_original": "Recent surge of Asian dust storms has raised significant public concerns, calling for a thorough mechanism understanding and predictive framework for dust activity. Long‐term observations and satellite data revealed a rise of dust events in Mongolia and northern China over past decade. Through statistical analysis, this escalation was linked to accelerated climate warming and acidification in these regions. Furthermore, the intensification of extreme climatic hazards has led to a threefold increase in the occurrence of compound events, exacerbating air quality issues in downwind cities. Projections from an integrated deep learning model suggest that the annual occurrence of dust events is expected to increase by 3.81–5.11 days in Mongolia and 2.74–4.27 days in northern China over the coming century. These findings underscore increased risks of dust activity in the context of global climate change, as well as urgent need for comprehensive policy intervention to address this emerging environmental threat.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
     },
     {
       "id": "10.1126/sciadv.aej4669",
@@ -105,71 +169,6 @@
       "abs_original": "Electron Cyclotron Harmonic (ECH) waves play a crucial role in magnetospheric dynamics by scattering energetic electrons and contributing to auroral precipitation. This study develops a novel two‐stage deep learning model to predict the occurrence and amplitude of these waves. The model integrates an attention‐based Long Short‐Term Memory (LSTM) network to extract temporal features from multi‐resolution geomagnetic index sequences, combined with spatial location parameters. A classification network and a regression network, sharing these feature extraction modules, were trained and tested using Van Allen Probes data from 2013 to 2019. The model demonstrated accurate classification and reliable regression. Reproduction of ECH wave activity during the geomagnetic storm in January 2015 showed that the model faithfully reproduces both its amplitude and spatial distribution throughout the storm's main and recovery phases. The proposed framework provides a generalizable approach for the modeling of space plasma waves, contributing to more accurate prediction of space weather.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.5194/tc-20-7341-2026",
-      "title": "Snow depth retrieval over pan-Arctic sea ice (2012–2021) using multi-source data and machine learning models",
-      "url": "https://doi.org/10.5194/tc-20-7341-2026",
-      "first_author": "Mengmeng Li",
-      "corr_author": "Zheng Duan",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "Snow depth is a critical climate indicator and a key parameter for Arctic sea ice retrieval. In this study, we retrieve pan-Arctic snow depth from 2012 to 2021 by integrating satellite altimetry, passive microwave brightness temperatures, and multi-source ground/airborne data. Four machine learning models,Light Gradient Boosting Machine (LGBM), Multiple Linear Regression (MLR), Random Forest (RF), and Long Short-Term Memory (LSTM), are trained using altimeter-derived snow depth (ASD) for 2018–2021 and applied to generate daily and monthly 25 km products. Permutation importance indicates that snow depth and microwave gradient and polarization ratios provide complementary predictive information, with the 89 GHz polarization ratio generally more importance over multi-year ice than over first-year ice. In independent monthly OIB comparisons, MLR shows the lowest RMSE (7.19 cm) and highest correlation ( R = 0.67), whereas daily OIB and MOSAiC evaluations show complementary model behavior; MOSAiC correlations are weak for all products and do not support a definitive ranking. The four products therefore provide complementary options rather than a universally optimal retrieval. In a sea ice thickness sensitivity experiment, replacing the Modified Warren 1999 snow depth input with the retrieved snow depth reduces mean thickness bias by nearly an order of magnitude, while RMSE remains comparable among products. The resulting observationally evaluated daily and monthly 25 km snow depth datasets support Arctic sea ice and snow studies, with uncertainties that vary across ice types, seasons, and the extrapolation period.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "The Cryosphere",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl126485",
-      "title": "Satellite Cloud Droplet Number Concentration Retrievals Refined by Machine Learning and In Situ Aircraft Data",
-      "url": "https://doi.org/10.1029/2026gl126485",
-      "first_author": "Min Han",
-      "corr_author": "Xinyi Zeng",
-      "affiliation": "College of Atmospheric Sciences Lanzhou University  Lanzhou China",
-      "abs_zh": "",
-      "abs_original": "Passive satellite retrievals of cloud droplet number concentration ( N d ) exhibit significant biases due to idealized physical assumptions. To address this, we integrated 18 aircraft campaigns and satellite cloud products to define an effective correction parameter ( C ) applied directly to satellite‐retrieved N d to correct biases from multiple sources, including droplet spectra and adiabaticity assumptions. Using a random forest model, we further developed a framework to predict C from aerosol and meteorological variables. Feature importance analysis showed that dust, methanesulfonic acid, sulfate, and subcloud layer stability are important predictors of C . Evaluation on held‐out test samples demonstrated good performance, with the squared Pearson correlation coefficient between corrected satellite‐retrieved (SatCORPS and MODIS) and aircraft‐observed N d increasing from 0.57/0.50 to 0.85/0.81, while the root mean square error decreased by 49%/36%. This framework reduces N d retrieval biases and provides reliable constraints on aerosol‐cloud interactions and climate modeling.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1016/j.epsl.2026.120401",
-      "title": "Diagnosing machine learning for continental heat flow prediction: Insights from synthetic experiments",
-      "url": "https://doi.org/10.1016/j.epsl.2026.120401",
-      "first_author": "Yijun Liu",
-      "corr_author": "Yufei Xi",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Earth and Planetary Science Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl125109",
-      "title": "The Impact of Deep Slow Slip on Megathrust Seismic Cycles",
-      "url": "https://doi.org/10.1029/2026gl125109",
-      "first_author": "Louise Maubant",
-      "corr_author": "William B. Frank",
-      "affiliation": "Earthquake Research Institute University of Tokyo  Tokyo Japan",
-      "abs_zh": "",
-      "abs_original": "Geodetically‐inferred plate boundary slip‐deficit rates constrain seismic hazard by mapping where megathrust faults are coupled and accumulating stress ahead of future ruptures. How transient loading from deep slow slip affects the recovered plate coupling and the seismic behavior of the megathrust remains unclear. Using rate‐ and state‐dependent seismic cycle simulations of the Guerrero segment of the Mexican subduction zone, we find that deep slow slip can simultaneously reduce seismic moment release in the updip seismogenic zone and increase it in adjacent along‐strike megathrust segments. This mechanical interaction produces a reduction in the recovered geodetic coupling of 0.25–0.50, similar to observations of the poorly coupled Guerrero margin. Despite this low coupling, the megathrust remains capable of hosting 7 earthquakes consistent with historical seismicity. Our results suggest low geodetic coupling near recurring slow slip signals persistent, rather than reduced, seismic hazard.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1016/j.epsl.2026.120308",
-      "title": "A machine learning diagnostic test for nonstationary ETAS aftershock models",
-      "url": "https://doi.org/10.1016/j.epsl.2026.120308",
-      "first_author": "Giuseppe Petrillo",
-      "corr_author": "Luca Dal Zilio",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Earth and Planetary Science Letters",
       "published": "2026"
     },
     {
