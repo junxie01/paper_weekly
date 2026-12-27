@@ -1,17 +1,17 @@
 {
-  "last_update": "2026-12-13 至 2026-12-20 11:56",
+  "last_update": "2026-12-20 至 2026-12-27 12:41",
   "topic_name": "冰川地震学",
-  "last_attempt_at": "2026-12-20T11:56:34+08:00",
+  "last_attempt_at": "2026-12-27T12:41:59+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-20T11:56:34+08:00",
+      "last_success_at": "2026-12-27T12:41:59+08:00",
       "count": 10
     },
     "arxiv": {
       "state": "stale",
       "last_success_at": "2026-12-06T14:13:28+08:00",
-      "error": "HTTP 429",
+      "error": "ReadTimeout",
       "count": 5
     }
   },

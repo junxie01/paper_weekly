@@ -1,16 +1,17 @@
 {
-  "last_update": "2026-12-13 至 2026-12-20 11:56",
+  "last_update": "2026-12-20 至 2026-12-27 12:41",
   "topic_name": "地震研究",
-  "last_attempt_at": "2026-12-20T11:56:34+08:00",
+  "last_attempt_at": "2026-12-27T12:41:59+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-20T11:56:34+08:00",
+      "last_success_at": "2026-12-27T12:41:59+08:00",
       "count": 10
     },
     "arxiv": {
-      "state": "fresh",
+      "state": "stale",
       "last_success_at": "2026-12-20T11:56:34+08:00",
+      "error": "HTTP 429",
       "count": 5
     }
   },
@@ -120,6 +121,32 @@
       "published": "2026"
     },
     {
+      "id": "10.1093/gji/ggag557",
+      "title": "Non-linear inversion of global lunar crustal thickness constrained by lunar seismic data",
+      "url": "https://doi.org/10.1093/gji/ggag557",
+      "first_author": "Zipeng Wang",
+      "corr_author": "Zhourun Ye",
+      "affiliation": "State Key Laboratory of Precision Geodesy, Innovation Academy for Precision Measurement Science and Technology, Chinese Academy of Sciences , Wuhan ,",
+      "abs_zh": "",
+      "abs_original": "Summary Lunar crustal thickness provides an important constraint on the evolution of the lunar magma ocean, impact modification and volcanic activity. We develop a spatial-domain non-linear inversion framework based on tesseroid forward modelling and derive a global lunar crustal-thickness model using the GRAIL gravity field. Before inversion, we separately remove the gravitational effects of topography, lateral variations in crustal density and mare-basalt infill. Seismic crustal thicknesses and their uncertainties beneath the Apollo 12, 15 and 16 stations are then used to constrain a discrete parameter space comprising reference Moho depth, mantle density and mean crustal porosity. Our results show that the seismic constraints effectively constrain the reference Moho depth, with the highest posterior weight occurring at D = 35 km, but do not adequately resolve the lunar mantle density or mean crustal porosity. To illustrate the characteristics of an individual inverted crustal model, we analyse the numerical maximum-a-posteriori (MAP) model, corresponding to D=35 km, ρm = 3300kgm−3, and ϕ = 0.10. This model has a mean crustal thickness of approximately 35 km and exhibits a pronounced nearside–farside dichotomy, with the farside crust being about 8 km thicker on average than the nearside crust. The farside crust also features an east–west asymmetry. Sensitivity analyses indicate that the reference Moho depth primarily controls the mean crustal thickness, whereas mean crustal porosity and mantle density scale the amplitude of crustal-thickness variations. Correcting for lateral crustal-density variations has a substantial effect on the global inversion, whereas corrections for mare-basalt infill and mare-basalt density mainly affect the inversion locally. We also calculate the posterior probability of each model using the seismic constraints and Bayes’ theorem, and construct a 68.27% highest-posterior-density (HPD) model set comprising 30 models. Collectively, these models indicate that the lunar crustal thickness obtained in this study ranges from nearly 0 to 70 km.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Journal International",
+      "published": "2026"
+    },
+    {
+      "id": "10.1093/gji/ggag556",
+      "title": "Three-Component Seismic Source Characterization from Vertical Displacements Using Reciprocity",
+      "url": "https://doi.org/10.1093/gji/ggag556",
+      "first_author": "J Melka",
+      "corr_author": "A Mesgouez",
+      "affiliation": "Avignon Université, INRAE, UMR EMMAH , F-84000 Avignon ,",
+      "abs_zh": "",
+      "abs_original": "Summary The success of waveform inversion critically depends on the accurate representation of experimental conditions. Among these, the characterization of the seismic source plays a central role. We address the specific problem of characterizing a seismic source in a near-surface configuration, with both vertical and horizontal orientations. An easily deployable experimental setup is proposed, along with a reciprocity-based characterization approach using a semi-analytical forward model. The experimental study is based on a complete data set involving five operators, three excitation directions, and five repetitions of each shot, offering a robust framework to assess both the repeatability and variability of the source. Experimental results demonstrate that the three components of the applied stress can be reliably reconstructed. Our results emphasize the need to distinguish between the excitation direction and the resulting stress field, which exhibits a dominant component aligned with the excitation direction along with weaker orthogonal contributions due to imperfect experimental control. The proposed methodology can be systematically applied to both source characterization and inverse problem solving.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Journal International",
+      "published": "2026"
+    },
+    {
       "id": "10.1093/gji/ggag548",
       "title": "The effect of noise source distributions on the cross-correlation convergence in media with attenuation",
       "url": "https://doi.org/10.1093/gji/ggag548",
@@ -182,32 +209,6 @@
       "abs_original": "Peak ground accelerations, peak ground velocities, and spectral accelerations (SAs) at 0.3, 1.0, and 3.0 s are computed at the edge (in situ at the seismic sensor) across the Community Seismic Network (CSN) to provide fast, high-resolution shaking intensity data. Consisting of &amp;gt;1200 permanent, three-component microelectromechanical systems accelerometers, the CSN uses an edge-computing architecture in which individual single-board computers located at each station site process digital acceleration time series in real time. This decentralized approach helps eliminate the large time latencies and potential single-point failures that can occur when transmitting finite-duration waveform time series to a centralized server for processing. Several recursive algorithms that solve for SAs, including methods by Newmark (1959), Nigam and Jennings (1969), and Kanamori et al. (1999), are compared to ensure the accuracy of edge-calculated metrics. The impact of this architecture, together with the high-density data, is shown by the 12 August 2024 M 4.4 Highland Park, California, earthquake ShakeMaps, which demonstrate the improvement in spatial resolution. The dense station distribution highlights the ground-motion amplification that is associated with deep sediments of the central Los Angeles basin that sparser networks might overlook.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260088",
-      "title": "Sensitivity of the Stress Parameter in Stochastic Finite-Fault Simulations to Objective Function, Source Duration, and Subfault Size",
-      "url": "https://doi.org/10.1785/0220260088",
-      "first_author": "Omkar",
-      "corr_author": "Utsav Mannu",
-      "affiliation": "1Department of Earth Sciences, Indian Institute of Technology, Gandhinagar, Gujarat, India",
-      "abs_zh": "",
-      "abs_original": "Accurate characterization of earthquake source parameters is fundamental to reliable ground-motion modeling and seismic hazard assessment, particularly in regions with limited strong-motion observations. Where such observations are sparse, stochastic simulations supply the ground motions instead, representing the earthquake source through a small number of calibrated parameters. The stress parameter (Δσ) is a key controlling parameter in stochastic ground-motion simulations, governing the high-frequency content of predicted motions, yet its value depends on how the calibration is posed. We quantify this dependence using stochastic finite-fault simulations of 190 California earthquakes (4615 Next Generation Attenuation [NGA]-West2 recordings), estimating Δσ in the response-spectral domain with two objective functions, one constraining the overall spectral level and the other its spectral shape, under two source-duration formulations and three subfault sizes. The choice of objective function changes the inferred Δσ by roughly an order of magnitude; estimates increase with magnitude as well as with depth; and the sensitivity to source duration and subfault discretization is carried almost entirely by the shape-based function. Δσ calibrated in this way is therefore a model-dependent effective parameter and should not be transferred across studies without consistency in the underlying assumptions.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0120260239",
-      "title": "Earthquake Source Parameters in Israel and Türkiye from Time-Domain Inversion with Implications for Ground-Motion Modeling",
-      "url": "https://doi.org/10.1785/0120260239",
-      "first_author": "Itzhak Lior",
-      "corr_author": "Gabriel Rubanovich",
-      "affiliation": "1The Fredy & Nadine Herrmann Institute of Earth Sciences, The Hebrew University, Jerusalem, Israel",
-      "abs_zh": "",
-      "abs_original": "Stress drop controls high-frequency seismic radiation and is therefore central to ground-motion prediction. However, in low-seismicity regions the limited magnitude range of instrumental catalogs precludes reliable stress-drop extrapolation to hazard-relevant earthquakes. We test that extrapolation by applying the time-domain root mean square inversion of Lior and Ziv (2018) to 40 earthquakes in Israel, spanning moment magnitude (MW) 3.3 to 5.1, and 472 in Türkiye, spanning a broader MW range of 3.1–5.9. We find that stress drop is magnitude-dependent: magnitude-binned averages rise by 26% in Israel (MW 3.5–4.5) and by 35% in Türkiye (MW 4–5.25) under the strain-drop-dependent formulation of Kurzon et al. (2024), equivalent to factors of 2.5 and 3.4 in the conventional formulation. Modeling peak ground motions with a single regional stress drop introduces a magnitude-dependent residual reaching a factor of two in peak acceleration, whereas event-specific stress drops substantially reduce it. A linear stress drop–moment relation does not remedy this in Türkiye, where the dependence is nonmonotonic. Within-event variabilities imply a strong negative correlation between the logarithms of seismic moment and corner frequency, so that stress-drop uncertainties computed assuming independent errors are overestimated by roughly a factor of two. The conventional formulation yields geometric mean stress drops of 1.24 and 1.57 MPa for Israel and Türkiye, and the Kurzon et al. (2024) formulation yields 6.14 and 6.52 MPa with proportionally smaller scatter; the two are related by a fixed power law and give numerically identical ground-motion predictions. We conclude that stress drops calibrated on small earthquakes should be treated as a lower bound at hazard-relevant magnitudes, not as a magnitude-independent constant.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Bulletin of the Seismological Society of America",
       "published": "2026"
     }
   ]

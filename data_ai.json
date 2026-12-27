@@ -1,16 +1,17 @@
 {
-  "last_update": "2026-12-13 至 2026-12-20 11:56",
+  "last_update": "2026-12-20 至 2026-12-27 12:41",
   "topic_name": "人工智能",
-  "last_attempt_at": "2026-12-20T11:56:34+08:00",
+  "last_attempt_at": "2026-12-27T12:41:59+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-20T11:56:34+08:00",
+      "last_success_at": "2026-12-27T12:41:59+08:00",
       "count": 10
     },
     "arxiv": {
-      "state": "fresh",
+      "state": "stale",
       "last_success_at": "2026-12-20T11:56:34+08:00",
+      "error": "ReadTimeout",
       "count": 5
     }
   },
@@ -40,6 +41,19 @@
       "abstract_status": "translation_skipped_rate_limit",
       "source": "arXiv",
       "published": "2026-02-10"
+    },
+    {
+      "id": "10.1029/2026gl125017",
+      "title": "Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealized Isca Simulations",
+      "url": "https://doi.org/10.1029/2026gl125017",
+      "first_author": "O. B. Lassen",
+      "corr_author": "F. C. Pereira",
+      "affiliation": "Technical University of Denmark  Kongens Lyngby Denmark",
+      "abs_zh": "",
+      "abs_original": "Machine‐learning emulators are increasingly used for weather prediction and have the potential to extend skill on subseasonal‐to‐seasonal timescales by learning dynamically important sources of predictability. A key challenge is whether the models can exploit predictability anchors, such as stratospheric variability, that influence tropospheric circulation beyond short lead times. We test how architectural inductive bias affects emulation of sudden stratospheric warming (SSW) dynamics using paired idealized Isca simulations that differ only in an imposed wave‐2 heating perturbation. Across convolutional, transformer, and graph‐based architectures trained for one‐step prediction, model differences are modest when the stratosphere is dynamically quiet but widen substantially when SSW‐like variability is active. Our results identify explicit three‐dimensional representation of the pressure dimension as a beneficial inductive bias for machine‐learning emulation of stratospheric dynamics. However, Eliassen–Palm flux diagnostics show that low forecast error does not guarantee physically faithful wave–mean‐flow interaction, with coherent errors remaining in stratospheric wave‐driving structure.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
     },
     {
       "id": "10.1126/sciadv.aeh9050",
@@ -156,19 +170,6 @@
       "abs_original": "Age-related memory loss is a major public health concern, yet the molecular mechanisms linking learning-dependent transcription, cellular vulnerability, and cognitive impairment remain incompletely understood. We present a single-nucleus transcriptomic atlas of ∼0.63 million cells from the hippocampal formation, enriched for learning-induced memory traces and capturing early (1 hour) and late (5 hours) learning-induced programs in young mice and in aged mice with moderate to severe memory deficits. Learning elicits discrete neuronal cell-state transitions and temporally distinct molecular programs. Aging disrupts these programs in proportion to memory-impairment severity, primarily affecting excitatory neurons, oligodendroglia, and microglia. Memory-associated genes were dysregulated at the basal state or upon learning, while a substantial, previously unrecognized subset exhibited basal-state alterations that compromised their learning-induced responsiveness. By ranking genes according to correlation with memory performance and inferring cell-cell interaction networks, we identify candidate molecular and intercellular pathways linking hippocampal aging to cognitive decline.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Science Advances",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl126762",
-      "title": "Dynamic Prediction of Global ECH Waves in the Magnetosphere Using a Novel Two‐Stage Deep Learning Model",
-      "url": "https://doi.org/10.1029/2026gl126762",
-      "first_author": "Yunxiang Chen",
-      "corr_author": "Chang Yang",
-      "affiliation": "School of Physics and Electronic Sciences Changsha University of Science and Technology  Changsha China",
-      "abs_zh": "",
-      "abs_original": "Electron Cyclotron Harmonic (ECH) waves play a crucial role in magnetospheric dynamics by scattering energetic electrons and contributing to auroral precipitation. This study develops a novel two‐stage deep learning model to predict the occurrence and amplitude of these waves. The model integrates an attention‐based Long Short‐Term Memory (LSTM) network to extract temporal features from multi‐resolution geomagnetic index sequences, combined with spatial location parameters. A classification network and a regression network, sharing these feature extraction modules, were trained and tested using Van Allen Probes data from 2013 to 2019. The model demonstrated accurate classification and reliable regression. Reproduction of ECH wave activity during the geomagnetic storm in January 2015 showed that the model faithfully reproduces both its amplitude and spatial distribution throughout the storm's main and recovery phases. The proposed framework provides a generalizable approach for the modeling of space plasma waves, contributing to more accurate prediction of space weather.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Research Letters",
       "published": "2026"
     },
     {

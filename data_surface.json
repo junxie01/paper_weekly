@@ -1,16 +1,17 @@
 {
-  "last_update": "2026-12-13 至 2026-12-20 11:56",
+  "last_update": "2026-12-20 至 2026-12-27 12:41",
   "topic_name": "面波研究",
-  "last_attempt_at": "2026-12-20T11:56:34+08:00",
+  "last_attempt_at": "2026-12-27T12:41:59+08:00",
   "source_status": {
     "crossref": {
       "state": "fresh",
-      "last_success_at": "2026-12-20T11:56:34+08:00",
+      "last_success_at": "2026-12-27T12:41:59+08:00",
       "count": 10
     },
     "arxiv": {
-      "state": "fresh",
+      "state": "stale",
       "last_success_at": "2026-12-20T11:56:34+08:00",
+      "error": "HTTP 429",
       "count": 5
     }
   },
@@ -81,6 +82,19 @@
       "published": "2026-12-13"
     },
     {
+      "id": "10.1016/j.epsl.2026.120550",
+      "title": "Stepwise surface uplift in northward growth of Tibetan Plateau",
+      "url": "https://doi.org/10.1016/j.epsl.2026.120550",
+      "first_author": "Xiaolong Tian",
+      "corr_author": "Yahui Yue",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Earth and Planetary Science Letters",
+      "published": "2026"
+    },
+    {
       "id": "10.1016/j.epsl.2026.120452",
       "title": "Miocene surface uplift and moisture-source evolution resolved by stable-isotope proxies in the southern Central Andean foreland basin ( ∼ 32∘S)",
       "url": "https://doi.org/10.1016/j.epsl.2026.120452",
@@ -107,6 +121,71 @@
       "published": "2026"
     },
     {
+      "id": "10.1029/2026gl124592",
+      "title": "Estimation of Downwelling Surface Longwave Radiation Under Overlapping Cloud Conditions From Satellite Radiometric Observations",
+      "url": "https://doi.org/10.1029/2026gl124592",
+      "first_author": "Chen Lin",
+      "corr_author": "Chuanfeng Zhao",
+      "affiliation": "College of Meteorology and Oceanography National University of Defense Technology  Changsha China",
+      "abs_zh": "",
+      "abs_original": "Accurate estimation of downwelling surface longwave radiation (DSLR) is essential for quantifying cloud radiative effects and Earth's energy budget. However, most satellite‐based DSLR algorithms adopt a single‐layer cloud assumption and neglect the influences of overlapping clouds. This study demonstrates that the single‐layer cloud assumption leads to severe DSLR underestimation under overlapping cloud conditions, mainly caused by overestimated cloud top and base heights of underlying water clouds. We present a novel DSLR retrieval algorithm that improves the quantification of radiative contributions from overlapping clouds by accurately retrieving their boundary heights. Validated against ground‐based observations from BSRN and SURFRAD networks, the new algorithm reduces the mean bias error from −23.76 W/m 2 to 0.98 W/m 2 and root‐mean‐square error from 31.49 W/m 2 to 21.00 W/m 2 for overlapping cloud pixels. This approach provides an effective way to improve DSLR estimates for overlapping clouds and helps reduce uncertainties in cloud radiative forcing and climate modeling.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.5194/tc-20-7797-2026",
+      "title": "A 10 ka ice core from Tödi (Switzerland) reveals recent surface loss and refined insight into Holocene ice persistence in the Alps",
+      "url": "https://doi.org/10.5194/tc-20-7797-2026",
+      "first_author": "Michelle M. Worek",
+      "corr_author": "Theo M. Jenk",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "Understanding whether the current decline of Alpine glaciers is unprecedented requires direct evidence of ice persistence through past warm periods. While maximum glacier extents are well constrained, for example through landmarks (moraines), minimum Holocene ice extents – particularly at high elevations – remain poorly documented. Cold, low-accumulation summit glaciers can preserve very old ice, yet these archives are increasingly threatened by recent atmospheric warming. Here we present the first ice core record from the summit glacier of Tödi at 3565 m a.s.l. (Swiss Alps). Two ice cores drilled to bedrock (∼20 m) were absolute dated with multiple radionuclides ( 210 Pb, 3 H, 39 Ar, 14 C) complemented by glaciological observations and age–depth modelling. Based on evidence for recent surface ablation, we determined that the ice surface at the time of drilling (2023) dates to 1960 ± 1 CE. An exceptionally high-resolution radiocarbon dataset reveals stratigraphically consistent preservation of basal ice dating to ∼10 ka cal BP, indicating the persistence of Early Holocene ice. The Tödi basal age deviates from the previously suggested relationship in timing of Alpine ice-free conditions around 6 ka ago at altitudes of about 3500 m a.s.l. Our results highlight the limited predictive power of elevation alone for estimating basal ice age across Alpine summit glaciers and the relevance of site-specific glaciological characteristics for long-term ice preservation. Further, our results imply that other cold-based, high-altitude glaciers in the Alps may preserve older ice than currently recognized, and underscore both the scientific value and increasing vulnerability of these disappearing climate archives.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "The Cryosphere",
+      "published": "2026"
+    },
+    {
+      "id": "10.1785/0220260284",
+      "title": "Data-Adaptive Frequency Partitioning for Coda-Wave Interferometry Using Variational Mode Decomposition and the Hilbert Transform",
+      "url": "https://doi.org/10.1785/0220260284",
+      "first_author": "Bingfei Chu",
+      "corr_author": "Guangming Luo",
+      "affiliation": "1State Key Laboratory of Lithospheric and Environmental Coevolution, Institute of Geology and Geophysics, Chinese Academy of Sciences, Beijing, China",
+      "abs_zh": "",
+      "abs_original": "Relative velocity changes (dv/v) from coda-wave interferometry are a fundamental observable for the shallow crust. Spatially heterogeneous velocity changes can produce frequency-dependent dv/v because coda waves at different frequencies have different depth sensitivities. Established estimators use prescribed frequency bands or wavelet scales, which can blur distinct spectral responses. Here, we combine variational mode decomposition and the Hilbert transform (VMD-HT) to derive a data-adaptive spectral partition, conditional on the selected mode number and bandwidth penalty. Synthetic benchmarks show low cross-band scatter and good noise robustness. A broadband synthetic test shows that VMD-HT resolves two overlapping components with opposite-sign dv/v when the weaker component has sufficient relative energy. Applied to 100 days of ambient-noise autocorrelations from a dense 88-station array across the Anninghe fault zone, China, VMD-HT recovers the documented tidal modulation of fault-zone velocity and localizes it somewhat more sharply than the Morlet wavelet method. Without prescribed sub-band boundaries, it separates the broadband coda into two modes with array-median frequencies near 1.5 and 2.6 Hz. The lower-frequency mode is anticorrelated with tidal strain, whereas the lower-energy, higher-frequency mode shows a positive correlation. This contrast may reflect different physical processes, although their origins require independent validation. Broadband processing blends the two components, incorporating the higher-frequency contribution into the tidally dominated estimate.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Seismological Research Letters",
+      "published": "2026"
+    },
+    {
+      "id": "10.1093/gji/ggag542",
+      "title": "S-wave velocity and radial anisotropy structure of the southern Italy from probabilistic tomography inversion",
+      "url": "https://doi.org/10.1093/gji/ggag542",
+      "first_author": "T Muzellec",
+      "corr_author": "G Bokelmann",
+      "affiliation": "University of Vienna Department of Meteorology and Geophysics, , Vienna 1090 ,",
+      "abs_zh": "",
+      "abs_original": "Summary Southern Italy is a tectonically active region presenting high seismic risk. The convergence between African and European plates has produced intense crustal deformation, widespread active faulting zones, and a highly complex tectonic architecture. Developing 3-D seismic tomography models in such a setting is essential for improving our understanding of the crustal structure and its impact on seismic hazard. Here we measure the dispersion properties of cross-correlation functions obtained from ambient noise interferometry for 69 broadband seismic stations during the period between 2020 and 2024. To complete the dataset, we obtained dispersion measurements from 26 regional earthquakes (M ≥ 3), using the magnitude values reported in the INGV seismic catalog. We jointly invert the earthquake and ambient-noise dispersion data to obtain 2-D Rayleigh- and Love-wave group-velocity maps at periods ranging from 5 to 23 s in a probabilistic framework. We then perform 1-D depth inversions of both surface-wave types to retrieve depth-dependent isotropic Voigt velocity (VVoigt) and radial anisotropy models. The resulting 2-D surface-wave group-velocity distributions, together with the pseudo 3-D (VVoigt) and shear-wave radial anisotropy models, reveal pronounced seismic signatures associated with the Lagonegro Basin unit, located between the Apennine chain and the Apulian carbonate platforms. These findings provide new constraints on the crustal structure of southern Italy and contribute to a more refined understanding of its tectonic and seismic behavior.",
+      "abstract_status": "translation_skipped_rate_limit",
+      "source": "Geophysical Journal International",
+      "published": "2026"
+    },
+    {
+      "id": "10.1038/s41561-026-02145-4",
+      "title": "Widespread acute exposure and health impacts of surface nitrogen dioxide",
+      "url": "https://doi.org/10.1038/s41561-026-02145-4",
+      "first_author": "Jing Wei",
+      "corr_author": "Tong Zhu",
+      "affiliation": "未知机构",
+      "abs_zh": "",
+      "abs_original": "",
+      "abstract_status": "missing",
+      "source": "Nature Geoscience",
+      "published": "2026"
+    },
+    {
       "id": "10.1785/0120260272",
       "title": "Seismological Models and Ambient Noise Tomography of the Kivu Rift, Central Africa",
       "url": "https://doi.org/10.1785/0120260272",
@@ -128,84 +207,6 @@
       "affiliation": "Department of Earth and Planetary Science Graduate School of Science The University of Tokyo  Tokyo Japan",
       "abs_zh": "",
       "abs_original": "Seismic radiation and dynamic faulting have rarely been observed concurrently, limiting observational constraints on earthquake rupture processes and seismic hazards. Here we report the first directly validated observation of both surface rupture and strong‐motion generation captured by a security camera and independently corroborated by nearby seismic records and field measurements during and after the 2026 Kumamoto, Japan, earthquake. Image‐retrieved displacement time series matched nearby seismic records. We further find that the very‐near‐fault ground motion comprised two velocity pulses generated by subsurface and surface fault rupture, respectively, with comparable amplitudes (∼1 m s −1 ) and durations (∼1 s). The pulse characteristics may reflect the depth‐dependent variations in seismic velocities and stress conditions across a sedimentary cover overlying the basement rock. These observations provide rare constraints on the coupling between dynamic faulting and seismic radiation, offering new insights into earthquake source physics and seismic hazard assessments near faults.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1126/science.aeg9511",
-      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
-      "url": "https://doi.org/10.1126/science.aeg9511",
-      "first_author": "Jeffrey I. Rose",
-      "corr_author": "Anthony E. Marks",
-      "affiliation": "Interdisciplinary Center for Archaeology and Evolution of Human Behaviour, Universidade do Algarve, Faro, Portugal.",
-      "abs_zh": "",
-      "abs_original": "Homo sapiens dispersed out of Africa repeatedly before 80,000 years ago, but as far as we know, these dispersals left no detectable genetic ancestry in living non-Africans. Why they failed is unclear. We present luminescence ages from southern Oman for Nubian Levallois, a stone tool tradition that spread from the Nile Valley (approximately 150,000 years ago) to southern Arabia and the Levant (approximately 110,000 to 80,000 years ago). Its bounded chronology and geography, as well as the absence of any indigenous substrate in southern Oman, suggest that Nubian technology tracks a discrete population dispersal. This tradition disappeared with aridification and was followed in southern Oman by a distinct miniaturized industry. These results suggest that early human dispersals out of Africa were demographically fragile, and their success depended on climate.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Science",
-      "published": "2026"
-    },
-    {
-      "id": "10.5194/tc-20-7703-2026",
-      "title": "Surface icequakes and basal stick-slip events reveal tidally driven grounding line migration at a marine-terminating glacier in East Antarctica",
-      "url": "https://doi.org/10.5194/tc-20-7703-2026",
-      "first_author": "Tifenn Le Bris",
-      "corr_author": "Armelle Bernard",
-      "affiliation": "Institut des Géosciences de l'Environnement (Saint-Martin-d'Hères, France)",
-      "abs_zh": "",
-      "abs_original": "As they reach the ocean, Antarctic outlet glaciers transition from grounded to floating at their grounding lines. This transition is known to be mechanically influenced by tides, which induce ice flexure visible at the surface from satellite and ground geodesy and often used as a proxy for grounding line position. Here, we use a dense seismic node array to study the spatial and temporal dynamics of surface, crevasse-induced icequake activity and basal, sliding-induced seismicity at the grounding zone of the Astrolabe Glacier, a fast-moving outlet glacier in East Antarctica. We observe that surface icequake activity follows a tide-induced, ice flexure pattern, as it delineates the grounding line position inferred from previous studies, and migrates landward as tides rise. We also find that the grounding line is underlined by the spatial distribution of basal sliding-induced stick-slip events, occurring on a limited number of locations. These basal events undergo tidally driven cycles of activation and de-activation, consistent with the uplift of the floating tongue and load variations at the base of the glacier over at least 3 km upstream of the grounding line. Using the spatial stability of the stick-slip clusters and their modulation by tides, we propose that the monitoring of stick-slip events could be used as an accurate means of tracking changes in basal stress regimes and therefore as a proxy for ice thinning and grounding line retreat over long timescales.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "The Cryosphere",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl126009",
-      "title": "Contrasting Shallow Magmatic Architectures Beneath Tianchi and Wangtian'e Volcanoes, Changbaishan Volcanic Field (China–DPRK), Revealed by Dense‐Array Ambient Noise Tomography",
-      "url": "https://doi.org/10.1029/2026gl126009",
-      "first_author": "Jialu Xu",
-      "corr_author": "Sheng Guan",
-      "affiliation": "Key Laboratory of Earth Exploration and Information Techniques of the China Ministry of Education Chengdu University of Technology  Chengdu China",
-      "abs_zh": "",
-      "abs_original": "The Changbaishan volcanic field (CVF) in Northeast Asia hosts several large composite volcanoes, yet the geometry of shallow magma storage remains poorly constrained. We use ambient noise tomography from 317 densely spaced seismic stations to image mid‐to upper‐crustal structure beneath the CVF. Our results reveal two vertically aligned low‐Vs zones at ∼3 and ∼10 km depth beneath Tianchi volcano, interpreted as shallow comenditic and deeper trachytic magma reservoirs, respectively, forming a connected multi‐level system. In contrast, Wangtian'e volcano is characterized by a narrow high‐Vs structure through the upper crust, suggesting a solidified magmatic conduit in a dormant state. These results provide new constraints on magma storage and transport, linking the imaged system to Tianchi volcano's 946 CE “Millennium Eruption” and recent volcanic unrest. The pronounced structural contrast between volcanoes highlights strong spatial heterogeneity in magmatic systems and has important implications for volcanic hazard assessment.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Geophysical Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1785/0220260167",
-      "title": "Ambient Seismic Noise Characteristics of Typical Stations in a Basin-Mountain Transition Zone",
-      "url": "https://doi.org/10.1785/0220260167",
-      "first_author": "Leiyu Mu",
-      "corr_author": "Guiru Zhao",
-      "affiliation": "1Institute of Geophysics, China Earthquake Administration, Beijing, China",
-      "abs_zh": "",
-      "abs_original": "Global noise models inadequately capture ambient seismic noise variability across basin-mountain transition zones with complex topography and uneven human activity. We analyzed continuous vertical-component (HHZ) records from 38 stations of the Yanqing broadband seismic array (AYQ) from January 2024 to June 2025. Noise characteristics from 50 Hz to a period of 60 s (periods of 0.02–60 s) were evaluated using probability density functions (PDFs) of power spectral density estimates. Stations were grouped by site environment and proximity to major roads to examine seasonal and day–night variability. High-frequency noise (&amp;gt;1 Hz) was spatially and temporally associated with roads and human activity. At the sampled period nearest 0.4 s, the four representative-station medians range from approximately −146 to −100 dB, and the 38-station array median is approximately −123 dB. In the microseism band (3–20 s), PDF shapes were highly consistent among stations. During the observation window, noise near 10 s differed by about 4.3 dB between winter and summer, and the all-station mean day-minus-night difference averaged about 1.45 dB over 3–20 s. Uneven seasonal sampling and spring cross-year differences limit interpretation of the seasonal contrasts. In the 1–10 Hz band, road-adjacent stations were 8–10 dB noisier than basin stations, 10–12 dB noisier than fault-proximal stations, and 15–25 dB noisier than mountain stations, with the largest differences near 10 Hz. We constructed a regional joint PDF using Voronoi cell areas as station weights to reduce spatial sampling bias and defined a data-driven low-noise model as Qϵ(T), with ϵ=0.001. Weighting changed this low-noise reference by no more than 0.75 dB but more strongly affected the Mode curve (maximum difference 28.5 dB). This workflow characterizes regional ambient noise and provides an empirical regional low-noise reference.",
-      "abstract_status": "translation_skipped_rate_limit",
-      "source": "Seismological Research Letters",
-      "published": "2026"
-    },
-    {
-      "id": "10.1038/d41586-026-03856-9",
-      "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
-      "url": "https://doi.org/10.1038/d41586-026-03856-9",
-      "first_author": "Laura Cimoli",
-      "corr_author": "Laura Cimoli",
-      "affiliation": "未知机构",
-      "abs_zh": "",
-      "abs_original": "",
-      "abstract_status": "missing",
-      "source": "Nature",
-      "published": "2026"
-    },
-    {
-      "id": "10.1029/2026gl126686",
-      "title": "Surface Energy Seasonality Links Arctic Sea‐Ice Loss Across Past and Future Climates",
-      "url": "https://doi.org/10.1029/2026gl126686",
-      "first_author": "M. Pollock",
-      "corr_author": "L. C. Sime",
-      "affiliation": "University College London  London UK",
-      "abs_zh": "",
-      "abs_original": "Orbitally forced warm paleoclimates and greenhouse‐gas‐forced future climates can produce similar Arctic summer sea‐ice area (SIA) through different surface‐energy budgets. Paleoclimate energy anomalies are highly seasonal and insolation‐driven, whereas greenhouse‐gas‐forced anomalies are broader and winter sea‐ice recovery is weaker. The CMIP6 midHolocene and lig127k experiments are contrasted to periods in 1pctCO2 simulations with similar summer SIA. Months are assigned weights by statistical optimization to reveal the importance of seasonality in relating surface‐energy anomalies to summer sea‐ice loss. The resulting weighted surface‐energy balance explains substantially more variance in summer SIA than unweighted energy ( vs. 0.28). Without refitting, it remains strongly related to SIA in reanalysis/observational data and explains inter‐model spread in ssp245 projections . The SIA response per unit weighted energy is consistent across observations and experiments, and within individual model projections. Across experiments, surface energy contains substantial information about the minimum SIA, but only when seasonality is considered.",
       "abstract_status": "translation_skipped_rate_limit",
       "source": "Geophysical Research Letters",
       "published": "2026"
